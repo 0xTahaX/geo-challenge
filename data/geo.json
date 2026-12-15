@@ -1,0 +1,1630 @@
+{
+ "continents": {
+  "asia": "آسیا",
+  "europe": "اروپا",
+  "africa": "آفریقا",
+  "namerica": "آمریکای شمالی",
+  "samerica": "آمریکای جنوبی",
+  "oceania": "اقیانوسیه"
+ },
+ "countries": [
+  {
+   "code": "IR",
+   "num": "364",
+   "name": "ایران",
+   "capital": "تهران",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "IQ",
+    "TR",
+    "AM",
+    "AZ",
+    "TM",
+    "AF",
+    "PK"
+   ],
+   "neighborNames": [
+    "عراق",
+    "ترکیه",
+    "ارمنستان",
+    "جمهوری آذربایجان",
+    "ترکمنستان",
+    "افغانستان",
+    "پاکستان"
+   ]
+  },
+  {
+   "code": "IQ",
+   "num": "368",
+   "name": "عراق",
+   "capital": "بغداد",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "IR",
+    "TR",
+    "SY",
+    "JO",
+    "SA",
+    "KW"
+   ],
+   "neighborNames": [
+    "ایران",
+    "ترکیه",
+    "سوریه",
+    "اردن",
+    "عربستان سعودی",
+    "کویت"
+   ]
+  },
+  {
+   "code": "TR",
+   "num": "792",
+   "name": "ترکیه",
+   "capital": "آنکارا",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "GR",
+    "BG",
+    "GE",
+    "AM",
+    "AZ",
+    "IR",
+    "IQ",
+    "SY"
+   ],
+   "neighborNames": [
+    "یونان",
+    "بلغارستان",
+    "گرجستان",
+    "ارمنستان",
+    "جمهوری آذربایجان",
+    "ایران",
+    "عراق",
+    "سوریه"
+   ]
+  },
+  {
+   "code": "AF",
+   "num": "004",
+   "name": "افغانستان",
+   "capital": "کابل",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "IR",
+    "TM",
+    "UZ",
+    "TJ",
+    "CN",
+    "PK"
+   ],
+   "neighborNames": [
+    "ایران",
+    "ترکمنستان",
+    "ازبکستان",
+    "تاجیکستان",
+    "چین",
+    "پاکستان"
+   ]
+  },
+  {
+   "code": "PK",
+   "num": "586",
+   "name": "پاکستان",
+   "capital": "اسلام‌آباد",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "IR",
+    "AF",
+    "CN",
+    "IN"
+   ],
+   "neighborNames": [
+    "ایران",
+    "افغانستان",
+    "چین",
+    "هند"
+   ]
+  },
+  {
+   "code": "IN",
+   "num": "356",
+   "name": "هند",
+   "capital": "دهلی نو",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "PK",
+    "CN",
+    "NP",
+    "BT",
+    "BD",
+    "MM"
+   ],
+   "neighborNames": [
+    "پاکستان",
+    "چین",
+    "نپال",
+    "بوتان",
+    "بنگلادش",
+    "میانمار (برمه)"
+   ]
+  },
+  {
+   "code": "CN",
+   "num": "156",
+   "name": "چین",
+   "capital": "پکن",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "RU",
+    "MN",
+    "KP",
+    "VN",
+    "LA",
+    "MM",
+    "IN",
+    "BT",
+    "NP",
+    "PK",
+    "AF",
+    "TJ",
+    "KG",
+    "KZ"
+   ],
+   "neighborNames": [
+    "روسیه",
+    "مغولستان",
+    "کرهٔ شمالی",
+    "ویتنام",
+    "لائوس",
+    "میانمار (برمه)",
+    "هند",
+    "بوتان",
+    "نپال",
+    "پاکستان",
+    "افغانستان",
+    "تاجیکستان",
+    "قرقیزستان",
+    "قزاقستان"
+   ]
+  },
+  {
+   "code": "JP",
+   "num": "392",
+   "name": "ژاپن",
+   "capital": "توکیو",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "SA",
+   "num": "682",
+   "name": "عربستان سعودی",
+   "capital": "ریاض",
+   "continent": "asia",
+   "level": 1,
+   "neighbors": [
+    "JO",
+    "IQ",
+    "KW",
+    "QA",
+    "AE",
+    "OM",
+    "YE"
+   ],
+   "neighborNames": [
+    "اردن",
+    "عراق",
+    "کویت",
+    "قطر",
+    "امارات متحدهٔ عربی",
+    "عمان",
+    "یمن"
+   ]
+  },
+  {
+   "code": "KR",
+   "num": "410",
+   "name": "کرهٔ جنوبی",
+   "capital": "سئول",
+   "continent": "asia",
+   "level": 2,
+   "neighbors": [
+    "KP"
+   ],
+   "neighborNames": [
+    "کرهٔ شمالی"
+   ]
+  },
+  {
+   "code": "TH",
+   "num": "764",
+   "name": "تایلند",
+   "capital": "بانکوک",
+   "continent": "asia",
+   "level": 2,
+   "neighbors": [
+    "MM",
+    "LA",
+    "KH",
+    "MY"
+   ],
+   "neighborNames": [
+    "میانمار (برمه)",
+    "لائوس",
+    "کامبوج",
+    "مالزی"
+   ]
+  },
+  {
+   "code": "ID",
+   "num": "360",
+   "name": "اندونزی",
+   "capital": "جاکارتا",
+   "continent": "asia",
+   "level": 2,
+   "neighbors": [
+    "MY",
+    "PG",
+    "TL"
+   ],
+   "neighborNames": [
+    "مالزی",
+    "پاپوا گینهٔ نو",
+    "تیمور-لسته"
+   ]
+  },
+  {
+   "code": "KZ",
+   "num": "398",
+   "name": "قزاقستان",
+   "capital": "آستانه",
+   "continent": "asia",
+   "level": 3,
+   "neighbors": [
+    "RU",
+    "CN",
+    "KG",
+    "UZ",
+    "TM"
+   ],
+   "neighborNames": [
+    "روسیه",
+    "چین",
+    "قرقیزستان",
+    "ازبکستان",
+    "ترکمنستان"
+   ]
+  },
+  {
+   "code": "UZ",
+   "num": "860",
+   "name": "ازبکستان",
+   "capital": "تاشکند",
+   "continent": "asia",
+   "level": 3,
+   "neighbors": [
+    "KZ",
+    "KG",
+    "TJ",
+    "AF",
+    "TM"
+   ],
+   "neighborNames": [
+    "قزاقستان",
+    "قرقیزستان",
+    "تاجیکستان",
+    "افغانستان",
+    "ترکمنستان"
+   ]
+  },
+  {
+   "code": "MN",
+   "num": "496",
+   "name": "مغولستان",
+   "capital": "اولان‌باتور",
+   "continent": "asia",
+   "level": 3,
+   "neighbors": [
+    "RU",
+    "CN"
+   ],
+   "neighborNames": [
+    "روسیه",
+    "چین"
+   ]
+  },
+  {
+   "code": "NP",
+   "num": "524",
+   "name": "نپال",
+   "capital": "کاتماندو",
+   "continent": "asia",
+   "level": 2,
+   "neighbors": [
+    "CN",
+    "IN"
+   ],
+   "neighborNames": [
+    "چین",
+    "هند"
+   ]
+  },
+  {
+   "code": "VN",
+   "num": "704",
+   "name": "ویتنام",
+   "capital": "هانوی",
+   "continent": "asia",
+   "level": 2,
+   "neighbors": [
+    "CN",
+    "LA",
+    "KH"
+   ],
+   "neighborNames": [
+    "چین",
+    "لائوس",
+    "کامبوج"
+   ]
+  },
+  {
+   "code": "OM",
+   "num": "512",
+   "name": "عمان",
+   "capital": "مسقط",
+   "continent": "asia",
+   "level": 2,
+   "neighbors": [
+    "AE",
+    "SA",
+    "YE"
+   ],
+   "neighborNames": [
+    "امارات متحدهٔ عربی",
+    "عربستان سعودی",
+    "یمن"
+   ]
+  },
+  {
+   "code": "FR",
+   "num": "250",
+   "name": "فرانسه",
+   "capital": "پاریس",
+   "continent": "europe",
+   "level": 1,
+   "neighbors": [
+    "BE",
+    "LU",
+    "DE",
+    "CH",
+    "IT",
+    "ES",
+    "AD",
+    "MC",
+    "BR",
+    "SR"
+   ],
+   "neighborNames": [
+    "بلژیک",
+    "لوکزامبورگ",
+    "آلمان",
+    "سوئیس",
+    "ایتالیا",
+    "اسپانیا",
+    "آندورا",
+    "موناکو",
+    "برزیل",
+    "سورینام"
+   ]
+  },
+  {
+   "code": "DE",
+   "num": "276",
+   "name": "آلمان",
+   "capital": "برلین",
+   "continent": "europe",
+   "level": 1,
+   "neighbors": [
+    "DK",
+    "PL",
+    "CZ",
+    "AT",
+    "CH",
+    "FR",
+    "LU",
+    "BE",
+    "NL"
+   ],
+   "neighborNames": [
+    "دانمارک",
+    "لهستان",
+    "چک",
+    "اتریش",
+    "سوئیس",
+    "فرانسه",
+    "لوکزامبورگ",
+    "بلژیک",
+    "هلند"
+   ]
+  },
+  {
+   "code": "IT",
+   "num": "380",
+   "name": "ایتالیا",
+   "capital": "رم",
+   "continent": "europe",
+   "level": 1,
+   "neighbors": [
+    "FR",
+    "CH",
+    "AT",
+    "SI",
+    "SM",
+    "VA"
+   ],
+   "neighborNames": [
+    "فرانسه",
+    "سوئیس",
+    "اتریش",
+    "اسلوونی",
+    "سان‌مارینو",
+    "واتیکان"
+   ]
+  },
+  {
+   "code": "ES",
+   "num": "724",
+   "name": "اسپانیا",
+   "capital": "مادرید",
+   "continent": "europe",
+   "level": 1,
+   "neighbors": [
+    "PT",
+    "FR",
+    "AD",
+    "MA",
+    "GI"
+   ],
+   "neighborNames": [
+    "پرتغال",
+    "فرانسه",
+    "آندورا",
+    "مراکش",
+    "جبل‌الطارق"
+   ]
+  },
+  {
+   "code": "GB",
+   "num": "826",
+   "name": "بریتانیا",
+   "capital": "لندن",
+   "continent": "europe",
+   "level": 1,
+   "neighbors": [
+    "IE"
+   ],
+   "neighborNames": [
+    "ایرلند"
+   ]
+  },
+  {
+   "code": "RU",
+   "num": "643",
+   "name": "روسیه",
+   "capital": "مسکو",
+   "continent": "europe",
+   "level": 1,
+   "neighbors": [
+    "NO",
+    "FI",
+    "EE",
+    "LV",
+    "LT",
+    "PL",
+    "BY",
+    "UA",
+    "GE",
+    "AZ",
+    "KZ",
+    "CN",
+    "MN",
+    "KP"
+   ],
+   "neighborNames": [
+    "نروژ",
+    "فنلاند",
+    "استونی",
+    "لتونی",
+    "لیتوانی",
+    "لهستان",
+    "بلاروس",
+    "اوکراین",
+    "گرجستان",
+    "جمهوری آذربایجان",
+    "قزاقستان",
+    "چین",
+    "مغولستان",
+    "کرهٔ شمالی"
+   ]
+  },
+  {
+   "code": "GR",
+   "num": "300",
+   "name": "یونان",
+   "capital": "آتن",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "AL",
+    "MK",
+    "BG",
+    "TR"
+   ],
+   "neighborNames": [
+    "آلبانی",
+    "مقدونیهٔ شمالی",
+    "بلغارستان",
+    "ترکیه"
+   ]
+  },
+  {
+   "code": "PT",
+   "num": "620",
+   "name": "پرتغال",
+   "capital": "لیسبون",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "ES"
+   ],
+   "neighborNames": [
+    "اسپانیا"
+   ]
+  },
+  {
+   "code": "SE",
+   "num": "752",
+   "name": "سوئد",
+   "capital": "استکهلم",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "NO",
+    "FI"
+   ],
+   "neighborNames": [
+    "نروژ",
+    "فنلاند"
+   ]
+  },
+  {
+   "code": "NO",
+   "num": "578",
+   "name": "نروژ",
+   "capital": "اسلو",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "SE",
+    "FI",
+    "RU"
+   ],
+   "neighborNames": [
+    "سوئد",
+    "فنلاند",
+    "روسیه"
+   ]
+  },
+  {
+   "code": "PL",
+   "num": "616",
+   "name": "لهستان",
+   "capital": "ورشو",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "DE",
+    "CZ",
+    "SK",
+    "UA",
+    "BY",
+    "LT",
+    "RU"
+   ],
+   "neighborNames": [
+    "آلمان",
+    "چک",
+    "اسلواکی",
+    "اوکراین",
+    "بلاروس",
+    "لیتوانی",
+    "روسیه"
+   ]
+  },
+  {
+   "code": "CH",
+   "num": "756",
+   "name": "سوئیس",
+   "capital": "برن",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "DE",
+    "FR",
+    "IT",
+    "AT",
+    "LI"
+   ],
+   "neighborNames": [
+    "آلمان",
+    "فرانسه",
+    "ایتالیا",
+    "اتریش",
+    "لیختن‌اشتاین"
+   ]
+  },
+  {
+   "code": "AT",
+   "num": "040",
+   "name": "اتریش",
+   "capital": "وین",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "DE",
+    "CZ",
+    "SK",
+    "HU",
+    "SI",
+    "IT",
+    "CH",
+    "LI"
+   ],
+   "neighborNames": [
+    "آلمان",
+    "چک",
+    "اسلواکی",
+    "مجارستان",
+    "اسلوونی",
+    "ایتالیا",
+    "سوئیس",
+    "لیختن‌اشتاین"
+   ]
+  },
+  {
+   "code": "UA",
+   "num": "804",
+   "name": "اوکراین",
+   "capital": "کی‌یف",
+   "continent": "europe",
+   "level": 2,
+   "neighbors": [
+    "RU",
+    "BY",
+    "PL",
+    "SK",
+    "HU",
+    "RO",
+    "MD"
+   ],
+   "neighborNames": [
+    "روسیه",
+    "بلاروس",
+    "لهستان",
+    "اسلواکی",
+    "مجارستان",
+    "رومانی",
+    "مولداوی"
+   ]
+  },
+  {
+   "code": "RO",
+   "num": "642",
+   "name": "رومانی",
+   "capital": "بخارست",
+   "continent": "europe",
+   "level": 3,
+   "neighbors": [
+    "UA",
+    "MD",
+    "BG",
+    "RS",
+    "HU"
+   ],
+   "neighborNames": [
+    "اوکراین",
+    "مولداوی",
+    "بلغارستان",
+    "صربستان",
+    "مجارستان"
+   ]
+  },
+  {
+   "code": "HU",
+   "num": "348",
+   "name": "مجارستان",
+   "capital": "بوداپست",
+   "continent": "europe",
+   "level": 3,
+   "neighbors": [
+    "AT",
+    "SK",
+    "UA",
+    "RO",
+    "RS",
+    "HR",
+    "SI"
+   ],
+   "neighborNames": [
+    "اتریش",
+    "اسلواکی",
+    "اوکراین",
+    "رومانی",
+    "صربستان",
+    "کرواسی",
+    "اسلوونی"
+   ]
+  },
+  {
+   "code": "EG",
+   "num": "818",
+   "name": "مصر",
+   "capital": "قاهره",
+   "continent": "africa",
+   "level": 1,
+   "neighbors": [
+    "LY",
+    "SD",
+    "IL",
+    "PS"
+   ],
+   "neighborNames": [
+    "لیبی",
+    "سودان",
+    "اسرائیل",
+    "سرزمین‌های فلسطینی"
+   ]
+  },
+  {
+   "code": "DZ",
+   "num": "012",
+   "name": "الجزایر",
+   "capital": "الجزیره",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "MA",
+    "TN",
+    "LY",
+    "NE",
+    "ML",
+    "MR",
+    "EH"
+   ],
+   "neighborNames": [
+    "مراکش",
+    "تونس",
+    "لیبی",
+    "نیجر",
+    "مالی",
+    "موریتانی",
+    "صحرای غربی"
+   ]
+  },
+  {
+   "code": "MA",
+   "num": "504",
+   "name": "مراکش",
+   "capital": "رباط",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "LY",
+   "num": "434",
+   "name": "لیبی",
+   "capital": "طرابلس",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "EG",
+    "SD",
+    "TD",
+    "NE",
+    "DZ",
+    "TN"
+   ],
+   "neighborNames": [
+    "مصر",
+    "سودان",
+    "چاد",
+    "نیجر",
+    "الجزایر",
+    "تونس"
+   ]
+  },
+  {
+   "code": "SD",
+   "num": "729",
+   "name": "سودان",
+   "capital": "خارطوم",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "EG",
+    "LY",
+    "TD",
+    "CF",
+    "SS",
+    "ET",
+    "ER"
+   ],
+   "neighborNames": [
+    "مصر",
+    "لیبی",
+    "چاد",
+    "جمهوری افریقای مرکزی",
+    "سودان جنوبی",
+    "اتیوپی",
+    "اریتره"
+   ]
+  },
+  {
+   "code": "ET",
+   "num": "231",
+   "name": "اتیوپی",
+   "capital": "آدیس‌آبابا",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "ER",
+    "DJ",
+    "SO",
+    "KE",
+    "SS",
+    "SD"
+   ],
+   "neighborNames": [
+    "اریتره",
+    "جیبوتی",
+    "سومالی",
+    "کنیا",
+    "سودان جنوبی",
+    "سودان"
+   ]
+  },
+  {
+   "code": "KE",
+   "num": "404",
+   "name": "کنیا",
+   "capital": "نایروبی",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "ET",
+    "SO",
+    "TZ",
+    "UG",
+    "SS"
+   ],
+   "neighborNames": [
+    "اتیوپی",
+    "سومالی",
+    "تانزانیا",
+    "اوگاندا",
+    "سودان جنوبی"
+   ]
+  },
+  {
+   "code": "NG",
+   "num": "566",
+   "name": "نیجریه",
+   "capital": "ابوجا",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "BJ",
+    "NE",
+    "TD",
+    "CM"
+   ],
+   "neighborNames": [
+    "بنین",
+    "نیجر",
+    "چاد",
+    "کامرون"
+   ]
+  },
+  {
+   "code": "TN",
+   "num": "788",
+   "name": "تونس",
+   "capital": "تونس",
+   "continent": "africa",
+   "level": 2,
+   "neighbors": [
+    "DZ",
+    "LY"
+   ],
+   "neighborNames": [
+    "الجزایر",
+    "لیبی"
+   ]
+  },
+  {
+   "code": "TZ",
+   "num": "834",
+   "name": "تانزانیا",
+   "capital": "دودوما",
+   "continent": "africa",
+   "level": 3,
+   "neighbors": [
+    "KE",
+    "UG",
+    "RW",
+    "BI",
+    "CD",
+    "ZM",
+    "MW",
+    "MZ"
+   ],
+   "neighborNames": [
+    "کنیا",
+    "اوگاندا",
+    "رواندا",
+    "بوروندی",
+    "کنگو - کینشاسا",
+    "زامبیا",
+    "مالاوی",
+    "موزامبیک"
+   ]
+  },
+  {
+   "code": "GH",
+   "num": "288",
+   "name": "غنا",
+   "capital": "آکرا",
+   "continent": "africa",
+   "level": 3,
+   "neighbors": [
+    "CI",
+    "BF",
+    "TG"
+   ],
+   "neighborNames": [
+    "ساحل عاج",
+    "بورکینافاسو",
+    "توگو"
+   ]
+  },
+  {
+   "code": "AO",
+   "num": "024",
+   "name": "آنگولا",
+   "capital": "لواندا",
+   "continent": "africa",
+   "level": 3,
+   "neighbors": [
+    "CD",
+    "CG",
+    "ZM",
+    "NA"
+   ],
+   "neighborNames": [
+    "کنگو - کینشاسا",
+    "کنگو - برازویل",
+    "زامبیا",
+    "نامیبیا"
+   ]
+  },
+  {
+   "code": "MG",
+   "num": "450",
+   "name": "ماداگاسکار",
+   "capital": "آنتاناناریوو",
+   "continent": "africa",
+   "level": 3,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "SN",
+   "num": "686",
+   "name": "سنگال",
+   "capital": "داکار",
+   "continent": "africa",
+   "level": 3,
+   "neighbors": [
+    "MR",
+    "ML",
+    "GN",
+    "GW",
+    "GM"
+   ],
+   "neighborNames": [
+    "موریتانی",
+    "مالی",
+    "گینه",
+    "گینهٔ بیسائو",
+    "گامبیا"
+   ]
+  },
+  {
+   "code": "US",
+   "num": "840",
+   "name": "ایالات متحده",
+   "capital": "واشینگتن دی‌سی",
+   "continent": "namerica",
+   "level": 1,
+   "neighbors": [
+    "CA",
+    "MX"
+   ],
+   "neighborNames": [
+    "کانادا",
+    "مکزیک"
+   ]
+  },
+  {
+   "code": "CA",
+   "num": "124",
+   "name": "کانادا",
+   "capital": "اتاوا",
+   "continent": "namerica",
+   "level": 1,
+   "neighbors": [
+    "US"
+   ],
+   "neighborNames": [
+    "ایالات متحده"
+   ]
+  },
+  {
+   "code": "MX",
+   "num": "484",
+   "name": "مکزیک",
+   "capital": "مکزیکوسیتی",
+   "continent": "namerica",
+   "level": 1,
+   "neighbors": [
+    "US",
+    "GT",
+    "BZ"
+   ],
+   "neighborNames": [
+    "ایالات متحده",
+    "گواتمالا",
+    "بلیز"
+   ]
+  },
+  {
+   "code": "CU",
+   "num": "192",
+   "name": "کوبا",
+   "capital": "هاوانا",
+   "continent": "namerica",
+   "level": 2,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "GT",
+   "num": "320",
+   "name": "گواتمالا",
+   "capital": "گواتمالاسیتی",
+   "continent": "namerica",
+   "level": 3,
+   "neighbors": [
+    "MX",
+    "BZ",
+    "HN",
+    "SV"
+   ],
+   "neighborNames": [
+    "مکزیک",
+    "بلیز",
+    "هندوراس",
+    "السالوادور"
+   ]
+  },
+  {
+   "code": "PA",
+   "num": "591",
+   "name": "پاناما",
+   "capital": "پاناماسیتی",
+   "continent": "namerica",
+   "level": 3,
+   "neighbors": [
+    "CR",
+    "CO"
+   ],
+   "neighborNames": [
+    "کاستاریکا",
+    "کلمبیا"
+   ]
+  },
+  {
+   "code": "CR",
+   "num": "188",
+   "name": "کاستاریکا",
+   "capital": "سن خوسه",
+   "continent": "namerica",
+   "level": 3,
+   "neighbors": [
+    "NI",
+    "PA"
+   ],
+   "neighborNames": [
+    "نیکاراگوئه",
+    "پاناما"
+   ]
+  },
+  {
+   "code": "JM",
+   "num": "388",
+   "name": "جامائیکا",
+   "capital": "کینگستون",
+   "continent": "namerica",
+   "level": 3,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "BR",
+   "num": "076",
+   "name": "برزیل",
+   "capital": "برازیلیا",
+   "continent": "samerica",
+   "level": 1,
+   "neighbors": [
+    "UY",
+    "AR",
+    "PY",
+    "BO",
+    "PE",
+    "CO",
+    "VE",
+    "GY",
+    "SR",
+    "FR"
+   ],
+   "neighborNames": [
+    "اروگوئه",
+    "آرژانتین",
+    "پاراگوئه",
+    "بولیوی",
+    "پرو",
+    "کلمبیا",
+    "ونزوئلا",
+    "گویان",
+    "سورینام",
+    "فرانسه"
+   ]
+  },
+  {
+   "code": "AR",
+   "num": "032",
+   "name": "آرژانتین",
+   "capital": "بوئنوس آیرس",
+   "continent": "samerica",
+   "level": 1,
+   "neighbors": [
+    "CL",
+    "BO",
+    "PY",
+    "BR",
+    "UY"
+   ],
+   "neighborNames": [
+    "شیلی",
+    "بولیوی",
+    "پاراگوئه",
+    "برزیل",
+    "اروگوئه"
+   ]
+  },
+  {
+   "code": "CL",
+   "num": "152",
+   "name": "شیلی",
+   "capital": "سانتیاگو",
+   "continent": "samerica",
+   "level": 2,
+   "neighbors": [
+    "PE",
+    "BO",
+    "AR"
+   ],
+   "neighborNames": [
+    "پرو",
+    "بولیوی",
+    "آرژانتین"
+   ]
+  },
+  {
+   "code": "PE",
+   "num": "604",
+   "name": "پرو",
+   "capital": "لیما",
+   "continent": "samerica",
+   "level": 2,
+   "neighbors": [
+    "EC",
+    "CO",
+    "BR",
+    "BO",
+    "CL"
+   ],
+   "neighborNames": [
+    "اکوادور",
+    "کلمبیا",
+    "برزیل",
+    "بولیوی",
+    "شیلی"
+   ]
+  },
+  {
+   "code": "CO",
+   "num": "170",
+   "name": "کلمبیا",
+   "capital": "بوگوتا",
+   "continent": "samerica",
+   "level": 2,
+   "neighbors": [
+    "PA",
+    "VE",
+    "BR",
+    "PE",
+    "EC"
+   ],
+   "neighborNames": [
+    "پاناما",
+    "ونزوئلا",
+    "برزیل",
+    "پرو",
+    "اکوادور"
+   ]
+  },
+  {
+   "code": "VE",
+   "num": "862",
+   "name": "ونزوئلا",
+   "capital": "کاراکاس",
+   "continent": "samerica",
+   "level": 2,
+   "neighbors": [
+    "CO",
+    "BR",
+    "GY"
+   ],
+   "neighborNames": [
+    "کلمبیا",
+    "برزیل",
+    "گویان"
+   ]
+  },
+  {
+   "code": "EC",
+   "num": "218",
+   "name": "اکوادور",
+   "capital": "کیتو",
+   "continent": "samerica",
+   "level": 3,
+   "neighbors": [
+    "CO",
+    "PE"
+   ],
+   "neighborNames": [
+    "کلمبیا",
+    "پرو"
+   ]
+  },
+  {
+   "code": "UY",
+   "num": "858",
+   "name": "اروگوئه",
+   "capital": "مونته‌ویدئو",
+   "continent": "samerica",
+   "level": 3,
+   "neighbors": [
+    "AR",
+    "BR"
+   ],
+   "neighborNames": [
+    "آرژانتین",
+    "برزیل"
+   ]
+  },
+  {
+   "code": "PY",
+   "num": "600",
+   "name": "پاراگوئه",
+   "capital": "آسونسیون",
+   "continent": "samerica",
+   "level": 3,
+   "neighbors": [
+    "AR",
+    "BR",
+    "BO"
+   ],
+   "neighborNames": [
+    "آرژانتین",
+    "برزیل",
+    "بولیوی"
+   ]
+  },
+  {
+   "code": "AU",
+   "num": "036",
+   "name": "استرالیا",
+   "capital": "کانبرا",
+   "continent": "oceania",
+   "level": 1,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "NZ",
+   "num": "554",
+   "name": "نیوزیلند",
+   "capital": "ولینگتن",
+   "continent": "oceania",
+   "level": 2,
+   "neighbors": [],
+   "neighborNames": []
+  },
+  {
+   "code": "PG",
+   "num": "598",
+   "name": "پاپوا گینهٔ نو",
+   "capital": "پورت مورسبی",
+   "continent": "oceania",
+   "level": 3,
+   "neighbors": [
+    "ID"
+   ],
+   "neighborNames": [
+    "اندونزی"
+   ]
+  },
+  {
+   "code": "FJ",
+   "num": "242",
+   "name": "فیجی",
+   "capital": "سووا",
+   "continent": "oceania",
+   "level": 3,
+   "neighbors": [],
+   "neighborNames": []
+  }
+ ],
+ "knowledge": [
+  {
+   "continent": "asia",
+   "level": 1,
+   "prompt": "بلندترین قلهٔ جهان کدام است؟",
+   "answer": "اورست",
+   "wrong": [
+    "کی۲",
+    "دماوند",
+    "کلیمانجارو"
+   ],
+   "explain": "اورست در رشته‌کوه هیمالیا بلندترین قله از سطح دریاست."
+  },
+  {
+   "continent": "asia",
+   "level": 1,
+   "prompt": "بلندترین قلهٔ ایران کدام است؟",
+   "answer": "دماوند",
+   "wrong": [
+    "سبلان",
+    "دنا",
+    "علم‌کوه"
+   ],
+   "explain": "دماوند در رشته‌کوه البرز است."
+  },
+  {
+   "continent": "asia",
+   "level": 2,
+   "prompt": "طولانی‌ترین رود آسیا کدام است؟",
+   "answer": "یانگ‌تسه",
+   "wrong": [
+    "گنگ",
+    "مکونگ",
+    "دجله"
+   ],
+   "explain": "یانگ‌تسه در چین جریان دارد."
+  },
+  {
+   "continent": "asia",
+   "level": 3,
+   "prompt": "عمیق‌ترین دریاچهٔ جهان کدام است؟",
+   "answer": "بایکال",
+   "wrong": [
+    "خزر",
+    "تانگانیکا",
+    "ویکتوریا"
+   ],
+   "explain": "دریاچهٔ بایکال در سیبری است."
+  },
+  {
+   "continent": "europe",
+   "level": 1,
+   "prompt": "کدام رشته‌کوه در فرانسه، سوئیس و ایتالیا کشیده شده است؟",
+   "answer": "آلپ",
+   "wrong": [
+    "آند",
+    "زاگرس",
+    "اطلس"
+   ],
+   "explain": "آلپ بزرگ‌ترین رشته‌کوه مرکز اروپاست."
+  },
+  {
+   "continent": "europe",
+   "level": 2,
+   "prompt": "طولانی‌ترین رود اروپا کدام است؟",
+   "answer": "ولگا",
+   "wrong": [
+    "دانوب",
+    "راین",
+    "سن"
+   ],
+   "explain": "ولگا در روسیه جریان دارد و به دریای خزر می‌ریزد."
+  },
+  {
+   "continent": "europe",
+   "level": 3,
+   "prompt": "اقلیم غالب سواحل جنوبی اروپا چیست؟",
+   "answer": "مدیترانه‌ای",
+   "wrong": [
+    "قطبی",
+    "استوایی",
+    "بیابانی"
+   ],
+   "explain": "تابستان گرم و خشک و زمستان ملایم و بارانی دارد."
+  },
+  {
+   "continent": "africa",
+   "level": 1,
+   "prompt": "بزرگ‌ترین بیابان گرم جهان کدام است؟",
+   "answer": "صحرا",
+   "wrong": [
+    "گبی",
+    "کالاهاری",
+    "لوت"
+   ],
+   "explain": "صحرا بخش بزرگی از شمال آفریقا را پوشانده است."
+  },
+  {
+   "continent": "africa",
+   "level": 1,
+   "prompt": "کدام رود از مصر می‌گذرد و به دریای مدیترانه می‌ریزد؟",
+   "answer": "نیل",
+   "wrong": [
+    "کنگو",
+    "نیجر",
+    "زامبزی"
+   ],
+   "explain": "رود نیل به سوی شمال جریان دارد."
+  },
+  {
+   "continent": "africa",
+   "level": 2,
+   "prompt": "بلندترین قلهٔ آفریقا کدام است؟",
+   "answer": "کلیمانجارو",
+   "wrong": [
+    "کنیا",
+    "توبقال",
+    "البروس"
+   ],
+   "explain": "کلیمانجارو در تانزانیا است."
+  },
+  {
+   "continent": "africa",
+   "level": 2,
+   "prompt": "اقلیم غالب حوضهٔ رود کنگو چیست؟",
+   "answer": "استوایی مرطوب",
+   "wrong": [
+    "بیابانی",
+    "مدیترانه‌ای",
+    "قطبی"
+   ],
+   "explain": "بارش فراوان سبب رشد جنگل‌های بارانی شده است."
+  },
+  {
+   "continent": "namerica",
+   "level": 2,
+   "prompt": "کدام رشته‌کوه در غرب آمریکای شمالی قرار دارد؟",
+   "answer": "راکی",
+   "wrong": [
+    "آپالاش",
+    "اورال",
+    "آند"
+   ],
+   "explain": "کوه‌های راکی از کانادا تا ایالات متحده کشیده شده‌اند."
+  },
+  {
+   "continent": "namerica",
+   "level": 2,
+   "prompt": "رود می‌سی‌سی‌پی به کجا می‌ریزد؟",
+   "answer": "خلیج مکزیک",
+   "wrong": [
+    "اقیانوس آرام",
+    "خلیج هادسون",
+    "دریای کارائیب"
+   ],
+   "explain": "این رود از شمال به جنوب ایالات متحده جریان دارد."
+  },
+  {
+   "continent": "samerica",
+   "level": 1,
+   "prompt": "طولانی‌ترین رشته‌کوه خشکی‌های جهان کدام است؟",
+   "answer": "آند",
+   "wrong": [
+    "هیمالیا",
+    "راکی",
+    "آلپ"
+   ],
+   "explain": "آند در امتداد غرب آمریکای جنوبی است."
+  },
+  {
+   "continent": "samerica",
+   "level": 1,
+   "prompt": "پرآب‌ترین رود جهان کدام است؟",
+   "answer": "آمازون",
+   "wrong": [
+    "نیل",
+    "یانگ‌تسه",
+    "کنگو"
+   ],
+   "explain": "حجم آب آمازون از هر رود دیگری بیشتر است."
+  },
+  {
+   "continent": "samerica",
+   "level": 3,
+   "prompt": "بیابان آتاکاما بیشتر در کدام کشور است؟",
+   "answer": "شیلی",
+   "wrong": [
+    "برزیل",
+    "ونزوئلا",
+    "اروگوئه"
+   ],
+   "explain": "آتاکاما از خشک‌ترین مناطق جهان است."
+  },
+  {
+   "continent": "oceania",
+   "level": 2,
+   "prompt": "دیوارهٔ بزرگ مرجانی در نزدیکی کدام کشور است؟",
+   "answer": "استرالیا",
+   "wrong": [
+    "نیوزیلند",
+    "فیجی",
+    "اندونزی"
+   ],
+   "explain": "این دیواره در شمال‌شرقی استرالیا قرار دارد."
+  },
+  {
+   "continent": "oceania",
+   "level": 2,
+   "prompt": "اقلیم غالب بخش مرکزی استرالیا چیست؟",
+   "answer": "خشک و بیابانی",
+   "wrong": [
+    "قطبی",
+    "استوایی مرطوب",
+    "مدیترانه‌ای"
+   ],
+   "explain": "بخش‌های داخلی استرالیا بارش کمی دارند."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.139" height="170.079" viewBox="0 0 255.139 170.079">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0.257812 0 L 254.023438 0 L 254.023438 169.164062 L 0.257812 169.164062 Z M 0.257812 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0.257812 150 L 254.023438 150 L 254.023438 169.164062 L 0.257812 169.164062 Z M 0.257812 150 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 0.257812 112 L 254.023438 112 L 254.023438 132 L 0.257812 132 Z M 0.257812 112 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 0.257812 75 L 254.023438 75 L 254.023438 94 L 0.257812 94 Z M 0.257812 75 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 0.257812 37 L 254.023438 37 L 254.023438 57 L 0.257812 57 Z M 0.257812 37 "/>
+</clipPath>
+<clipPath id="clip-5">
+<path clip-rule="nonzero" d="M 0.257812 0 L 254.023438 0 L 254.023438 19 L 0.257812 19 Z M 0.257812 0 "/>
+</clipPath>
+<clipPath id="clip-6">
+<path clip-rule="nonzero" d="M 0.257812 0 L 95 0 L 95 94 L 0.257812 94 Z M 0.257812 0 "/>
+</clipPath>
+<clipPath id="clip-7">
+<path clip-rule="nonzero" d="M 0.257812 37 L 95 37 L 95 57 L 0.257812 57 Z M 0.257812 37 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0.257812 169.164062 L 0.257812 0 L 254.023438 0 L 254.023438 169.164062 Z M 0.257812 169.164062 "/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill-rule="nonzero" fill="rgb(0%, 25.097656%, 62.745667%)" fill-opacity="1" d="M 0.257812 169.164062 L 0.257812 150.367188 L 254.023438 150.367188 L 254.023438 169.164062 Z M 0.257812 169.164062 "/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill-rule="nonzero" fill="rgb(0%, 25.097656%, 62.745667%)" fill-opacity="1" d="M 0.257812 131.570312 L 0.257812 112.777344 L 254.023438 112.777344 L 254.023438 131.570312 Z M 0.257812 131.570312 "/>
+</g>
+<g clip-path="url(#clip-3)">
+<path fill-rule="nonzero" fill="rgb(0%, 25.097656%, 62.745667%)" fill-opacity="1" d="M 0.257812 93.980469 L 0.257812 75.183594 L 254.023438 75.183594 L 254.023438 93.980469 Z M 0.257812 93.980469 "/>
+</g>
+<g clip-path="url(#clip-4)">
+<path fill-rule="nonzero" fill="rgb(0%, 25.097656%, 62.745667%)" fill-opacity="1" d="M 0.257812 56.386719 L 0.257812 37.589844 L 254.023438 37.589844 L 254.023438 56.386719 Z M 0.257812 56.386719 "/>
+</g>
+<g clip-path="url(#clip-5)">
+<path fill-rule="nonzero" fill="rgb(0%, 25.097656%, 62.745667%)" fill-opacity="1" d="M 0.257812 18.796875 L 0.257812 0 L 254.023438 0 L 254.023438 18.796875 Z M 0.257812 18.796875 "/>
+</g>
+<g clip-path="url(#clip-6)">
+<path fill-rule="nonzero" fill="rgb(0%, 25.097656%, 62.745667%)" fill-opacity="1" d="M 0.257812 93.980469 L 0.257812 0 L 94.238281 0 L 94.238281 93.980469 Z M 0.257812 93.980469 "/>
+</g>
+<g clip-path="url(#clip-7)">
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0.257812 56.386719 L 0.257812 37.589844 L 94.238281 37.589844 L 94.238281 56.386719 Z M 0.257812 56.386719 "/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 37.847656 93.980469 L 37.847656 0 L 56.644531 0 L 56.644531 93.980469 Z M 37.847656 93.980469 "/>
+</svg>

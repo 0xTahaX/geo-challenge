@@ -1,0 +1,47 @@
+:root{--sea:#d7eefb;--ink:#12314a;--teal:#087e74;--sun:#ffc43d;--coral:#c93d4c;--green:#1d8a4a;--paper:#fff;--bg:#f2f7fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 Vazirmatn,"Segoe UI",Tahoma,sans-serif}
+main{max-width:1060px;margin:auto;padding:16px}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 16px;background:var(--ink);color:#fff}
+nav strong{margin-inline-end:auto;color:var(--sun);direction:ltr}
+nav button{background:transparent;color:#fff;border-color:transparent}
+nav button[aria-current]{background:var(--teal)}
+button,input,select{font:inherit;color:inherit;border-radius:10px;border:2px solid #c5d8e4;background:var(--paper);padding:6px 14px}
+button{cursor:pointer}button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.primary{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.link{background:none;border:0;text-decoration:underline}
+.card{background:var(--paper);border-radius:16px;padding:16px;box-shadow:0 3px 12px #12314a14;margin-block:12px}
+.auth{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center;min-height:100vh}
+.auth h1{font-size:44px;direction:ltr;text-align:right;color:var(--teal)}
+form{display:flex;flex-direction:column;gap:10px}label{display:flex;flex-direction:column;gap:4px}
+.error{color:var(--coral);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.stats .card{margin:0;text-align:center}.stats b{display:block;font-size:30px;color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.mission{display:flex;flex-direction:column;align-items:start;gap:4px;text-align:start;margin:0;border:2px solid transparent}
+.mission:hover{border-color:var(--teal)}
+.badge{border-radius:99px;padding:0 10px;font-size:13px;background:#e6edf2}
+.badge.weak{background:#fde0e3}.badge.developing{background:#fff0c7}.badge.mastered{background:#d5f2e0}
+progress{width:100%;height:12px;accent-color:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.chips [aria-pressed=true]{background:var(--ink);color:#fff}
+.explorer{display:grid;grid-template-columns:minmax(0,2fr) minmax(220px,1fr);gap:12px;align-items:start}
+.explorer aside{margin:0}.explorer aside button{margin:3px}
+@media(max-width:760px){.explorer{grid-template-columns:1fr}}
+dt{font-weight:700}dd{margin:0 0 6px}
+.mapbox{position:relative;background:var(--sea);border-radius:16px;overflow:hidden;margin-bottom:10px}
+.mapbox svg{display:block;width:100%;height:auto;touch-action:none}
+.land{fill:#f7e9bd;stroke:#6f8795;stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer}
+.land:hover{fill:var(--sun)}.land.picked{fill:var(--teal)}.land.wrong{fill:var(--coral)}.land.right{fill:var(--green)}
+.zoom{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;gap:4px}.zoom button{width:40px;padding:2px}
+.notice{display:flex;flex-direction:column;gap:10px;align-items:start}
+.flag{max-width:150px;max-height:100px;border:1px solid #bbb}.flag.large{display:block;max-width:min(300px,100%);max-height:200px;width:260px;object-fit:contain;border:0;filter:drop-shadow(0 0 2px #0006);margin:12px auto}
+.playhead{display:flex;justify-content:space-between}
+.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.options button{padding:14px}
+button.right{background:#d5f2e0;border-color:var(--green)}button.wrong{background:#fde0e3;border-color:var(--coral)}
+.feedback{border-inline-start:8px solid var(--green)}.feedback.wrong{border-color:var(--coral)}
+.summary{text-align:center}.big{font-size:48px;margin:0;color:var(--teal)}
+table{width:100%;border-collapse:collapse}th,td{padding:8px 12px;text-align:start;border-bottom:1px solid #e1ebf1}tr.me{background:#fff0c7}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) minmax(0,1fr);gap:8px;align-items:center}
+@media(prefers-reduced-motion:no-preference){.feedback,.summary{animation:pop .25s ease-out}}
+@keyframes pop{from{transform:scale(.96);opacity:0}}
