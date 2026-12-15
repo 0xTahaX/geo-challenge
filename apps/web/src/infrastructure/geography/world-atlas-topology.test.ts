@@ -23,6 +23,17 @@ describe("local world-atlas topology", () => {
     );
   });
 
+  it("rejects duplicated numeric map identifiers instead of mapping them ambiguously", async () => {
+    const input = JSON.parse(await readFile(assetPath, "utf8")) as {
+      objects: { countries: { geometries: Array<{ id?: string | null }> } };
+    };
+    input.objects.countries.geometries[1].id =
+      input.objects.countries.geometries[0].id;
+    expect(() => parseWorldAtlasTopology(input)).toThrow(
+      /Duplicate ISO numeric map identifier/,
+    );
+  });
+
   it("has an ISO numeric map feature for each imported legacy record", async () => {
     const input: unknown = JSON.parse(await readFile(assetPath, "utf8"));
     const mapIds = new Set(

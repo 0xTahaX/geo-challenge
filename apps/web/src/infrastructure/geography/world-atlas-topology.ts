@@ -66,9 +66,12 @@ export function parseWorldAtlasTopology(input: unknown): RawWorldMapFeature[] {
 
   const topology = parsed.data as unknown as Topology;
   const collection = feature(topology, topology.objects.countries);
-  if (collection.type !== "FeatureCollection") {
+  if (
+    collection.type !== "FeatureCollection" ||
+    collection.features.length === 0
+  ) {
     throw new WorldMapDataError(
-      "The local world map countries object is not a feature collection.",
+      "The local world map countries object is empty or not a feature collection.",
     );
   }
 
