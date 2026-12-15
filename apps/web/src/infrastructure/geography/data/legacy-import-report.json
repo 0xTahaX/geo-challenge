@@ -1,0 +1,2071 @@
+{
+  "source": "data/geo.json",
+  "importedCount": 69,
+  "rejectedCount": 0,
+  "unverifiedCount": 69,
+  "factsWithoutSourceUrl": 621,
+  "factsWithoutVerifiedAt": 621,
+  "issues": [
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "IR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "IR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "IR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "IQ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "IQ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "IQ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "TR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "TR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "TR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "AF",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "AF",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "AF",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PK",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PK",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PK",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "IN",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "IN",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "IN",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CN",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CN",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CN",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "JP",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "JP",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "JP",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "SA",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "SA",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "SA",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "KR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "KR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "KR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "TH",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "TH",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "TH",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "ID",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "ID",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "ID",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "KZ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "KZ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "KZ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "UZ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "UZ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "UZ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "MN",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "MN",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "MN",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "NP",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "NP",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "NP",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "VN",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "VN",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "VN",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "OM",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "OM",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "OM",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "FR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "FR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "FR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "DE",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "DE",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "DE",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "IT",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "IT",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "IT",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "ES",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "ES",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "ES",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "GB",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "GB",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "GB",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "RU",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "RU",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "RU",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "GR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "GR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "GR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PT",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PT",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PT",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "SE",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "SE",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "SE",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "NO",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "NO",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "NO",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PL",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PL",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PL",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CH",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CH",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CH",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "AT",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "AT",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "AT",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "UA",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "UA",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "UA",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "RO",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "RO",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "RO",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "HU",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "HU",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "HU",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "EG",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "EG",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "EG",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "DZ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "DZ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "DZ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "MA",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "MA",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "MA",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "LY",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "LY",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "LY",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "SD",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "SD",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "SD",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "ET",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "ET",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "ET",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "KE",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "KE",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "KE",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "NG",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "NG",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "NG",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "TN",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "TN",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "TN",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "TZ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "TZ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "TZ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "GH",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "GH",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "GH",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "AO",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "AO",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "AO",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "MG",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "MG",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "MG",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "SN",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "SN",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "SN",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "US",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "US",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "US",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CA",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CA",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CA",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "MX",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "MX",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "MX",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CU",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CU",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CU",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "GT",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "GT",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "GT",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PA",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PA",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PA",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "JM",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "JM",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "JM",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "BR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "BR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "BR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "AR",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "AR",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "AR",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CL",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CL",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CL",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PE",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PE",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PE",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "CO",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "CO",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "CO",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "VE",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "VE",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "VE",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "EC",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "EC",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "EC",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "UY",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "UY",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "UY",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PY",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PY",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PY",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "AU",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "AU",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "AU",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "NZ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "NZ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "NZ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "PG",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "PG",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "PG",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "MISSING_ALPHA3",
+      "countryId": "FJ",
+      "field": "identifiers.alpha3",
+      "message": "Legacy dataset does not provide an ISO alpha-3 code."
+    },
+    {
+      "code": "MISSING_ENGLISH_NAME",
+      "countryId": "FJ",
+      "field": "names.en",
+      "message": "Legacy dataset does not provide an English country name."
+    },
+    {
+      "code": "UNVERIFIED_GEOGRAPHIC_FACTS",
+      "countryId": "FJ",
+      "message": "All imported facts remain unverified; no source URL or verification date was invented."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IR",
+      "relatedCountryId": "AM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IR",
+      "relatedCountryId": "AZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IR",
+      "relatedCountryId": "TM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IQ",
+      "relatedCountryId": "SY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IQ",
+      "relatedCountryId": "JO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IQ",
+      "relatedCountryId": "KW",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TR",
+      "relatedCountryId": "BG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TR",
+      "relatedCountryId": "GE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TR",
+      "relatedCountryId": "AM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TR",
+      "relatedCountryId": "AZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TR",
+      "relatedCountryId": "SY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AF",
+      "relatedCountryId": "TM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AF",
+      "relatedCountryId": "TJ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IN",
+      "relatedCountryId": "BT",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IN",
+      "relatedCountryId": "BD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IN",
+      "relatedCountryId": "MM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CN",
+      "relatedCountryId": "KP",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CN",
+      "relatedCountryId": "LA",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CN",
+      "relatedCountryId": "MM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CN",
+      "relatedCountryId": "BT",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CN",
+      "relatedCountryId": "TJ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CN",
+      "relatedCountryId": "KG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SA",
+      "relatedCountryId": "JO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SA",
+      "relatedCountryId": "KW",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SA",
+      "relatedCountryId": "QA",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SA",
+      "relatedCountryId": "AE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SA",
+      "relatedCountryId": "YE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "KR",
+      "relatedCountryId": "KP",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TH",
+      "relatedCountryId": "MM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TH",
+      "relatedCountryId": "LA",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TH",
+      "relatedCountryId": "KH",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TH",
+      "relatedCountryId": "MY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ID",
+      "relatedCountryId": "MY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ID",
+      "relatedCountryId": "TL",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "KZ",
+      "relatedCountryId": "KG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "KZ",
+      "relatedCountryId": "TM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "UZ",
+      "relatedCountryId": "KG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "UZ",
+      "relatedCountryId": "TJ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "UZ",
+      "relatedCountryId": "TM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "VN",
+      "relatedCountryId": "LA",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "VN",
+      "relatedCountryId": "KH",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "OM",
+      "relatedCountryId": "AE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "OM",
+      "relatedCountryId": "YE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "FR",
+      "relatedCountryId": "BE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "FR",
+      "relatedCountryId": "LU",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "FR",
+      "relatedCountryId": "AD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "FR",
+      "relatedCountryId": "MC",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "FR",
+      "relatedCountryId": "SR",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DE",
+      "relatedCountryId": "DK",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DE",
+      "relatedCountryId": "CZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DE",
+      "relatedCountryId": "LU",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DE",
+      "relatedCountryId": "BE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DE",
+      "relatedCountryId": "NL",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IT",
+      "relatedCountryId": "SI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IT",
+      "relatedCountryId": "SM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "IT",
+      "relatedCountryId": "VA",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ES",
+      "relatedCountryId": "AD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NON_RECIPROCAL_NEIGHBOR",
+      "countryId": "ES",
+      "relatedCountryId": "MA",
+      "message": "The in-dataset neighbor relationship is not reciprocal in the source data."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ES",
+      "relatedCountryId": "GI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GB",
+      "relatedCountryId": "IE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "FI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "EE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "LV",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "LT",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "BY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "GE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "AZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RU",
+      "relatedCountryId": "KP",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GR",
+      "relatedCountryId": "AL",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GR",
+      "relatedCountryId": "MK",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GR",
+      "relatedCountryId": "BG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SE",
+      "relatedCountryId": "FI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "NO",
+      "relatedCountryId": "FI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "PL",
+      "relatedCountryId": "CZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "PL",
+      "relatedCountryId": "SK",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "PL",
+      "relatedCountryId": "BY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "PL",
+      "relatedCountryId": "LT",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CH",
+      "relatedCountryId": "LI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AT",
+      "relatedCountryId": "CZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AT",
+      "relatedCountryId": "SK",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AT",
+      "relatedCountryId": "SI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AT",
+      "relatedCountryId": "LI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "UA",
+      "relatedCountryId": "BY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "UA",
+      "relatedCountryId": "SK",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "UA",
+      "relatedCountryId": "MD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RO",
+      "relatedCountryId": "MD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RO",
+      "relatedCountryId": "BG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "RO",
+      "relatedCountryId": "RS",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "HU",
+      "relatedCountryId": "SK",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "HU",
+      "relatedCountryId": "RS",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "HU",
+      "relatedCountryId": "HR",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "HU",
+      "relatedCountryId": "SI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "EG",
+      "relatedCountryId": "IL",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "EG",
+      "relatedCountryId": "PS",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NON_RECIPROCAL_NEIGHBOR",
+      "countryId": "DZ",
+      "relatedCountryId": "MA",
+      "message": "The in-dataset neighbor relationship is not reciprocal in the source data."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DZ",
+      "relatedCountryId": "NE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DZ",
+      "relatedCountryId": "ML",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DZ",
+      "relatedCountryId": "MR",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "DZ",
+      "relatedCountryId": "EH",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "LY",
+      "relatedCountryId": "TD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "LY",
+      "relatedCountryId": "NE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SD",
+      "relatedCountryId": "TD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SD",
+      "relatedCountryId": "CF",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SD",
+      "relatedCountryId": "SS",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SD",
+      "relatedCountryId": "ER",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ET",
+      "relatedCountryId": "ER",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ET",
+      "relatedCountryId": "DJ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ET",
+      "relatedCountryId": "SO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "ET",
+      "relatedCountryId": "SS",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "KE",
+      "relatedCountryId": "SO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "KE",
+      "relatedCountryId": "UG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "KE",
+      "relatedCountryId": "SS",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "NG",
+      "relatedCountryId": "BJ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "NG",
+      "relatedCountryId": "NE",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "NG",
+      "relatedCountryId": "TD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "NG",
+      "relatedCountryId": "CM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "UG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "RW",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "BI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "CD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "ZM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "MW",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "TZ",
+      "relatedCountryId": "MZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GH",
+      "relatedCountryId": "CI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GH",
+      "relatedCountryId": "BF",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GH",
+      "relatedCountryId": "TG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AO",
+      "relatedCountryId": "CD",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AO",
+      "relatedCountryId": "CG",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AO",
+      "relatedCountryId": "ZM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AO",
+      "relatedCountryId": "NA",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SN",
+      "relatedCountryId": "MR",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SN",
+      "relatedCountryId": "ML",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SN",
+      "relatedCountryId": "GN",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SN",
+      "relatedCountryId": "GW",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "SN",
+      "relatedCountryId": "GM",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "MX",
+      "relatedCountryId": "BZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GT",
+      "relatedCountryId": "BZ",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GT",
+      "relatedCountryId": "HN",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "GT",
+      "relatedCountryId": "SV",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CR",
+      "relatedCountryId": "NI",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "BR",
+      "relatedCountryId": "BO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "BR",
+      "relatedCountryId": "GY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "BR",
+      "relatedCountryId": "SR",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "AR",
+      "relatedCountryId": "BO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "CL",
+      "relatedCountryId": "BO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "PE",
+      "relatedCountryId": "BO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "VE",
+      "relatedCountryId": "GY",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    },
+    {
+      "code": "NEIGHBOR_OUTSIDE_DATASET",
+      "countryId": "PY",
+      "relatedCountryId": "BO",
+      "message": "Neighbor is referenced but is not a country record in this imported subset."
+    }
+  ]
+}

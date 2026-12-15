@@ -6,3 +6,5 @@ playwright-report
 test-results
 package-lock.json
 AGENTS.md
+public/maps/*.json
+src/infrastructure/geography/data/*.json
