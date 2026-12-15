@@ -16,5 +16,7 @@ test("foundation landing page renders Persian RTL with the expected font family"
     .locator("body")
     .evaluate((element) => getComputedStyle(element).fontFamily);
   expect(fontFamily).toContain("Vazirmatn");
-  await expect(page.getByText("Tailwind CSS")).toBeVisible();
+  await expect(
+    page.getByRole("heading", { level: 2, name: "کاوش نقشهٔ جهان" }),
+  ).toBeVisible();
 });

@@ -1,5 +1,5 @@
-import { LandingPage } from "@/ui/landing-page";
+import { GeographyMapScreen } from "./geography-map-screen";
 
 export default function HomePage() {
-  return <LandingPage />;
+  return <GeographyMapScreen />;
 }
