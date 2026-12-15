@@ -1,0 +1,6019 @@
+{
+  "formatVersion": 1,
+  "source": "data/geo.json",
+  "records": [
+    {
+      "id": "IR",
+      "identifiers": {
+        "alpha2": {
+          "value": "IR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "364",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ایران",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "تهران",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "IQ",
+          "TR",
+          "AM",
+          "AZ",
+          "TM",
+          "AF",
+          "PK"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ir.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "IQ",
+      "identifiers": {
+        "alpha2": {
+          "value": "IQ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "368",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "عراق",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "بغداد",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "IR",
+          "TR",
+          "SY",
+          "JO",
+          "SA",
+          "KW"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/iq.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "TR",
+      "identifiers": {
+        "alpha2": {
+          "value": "TR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "792",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ترکیه",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آنکارا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "GR",
+          "BG",
+          "GE",
+          "AM",
+          "AZ",
+          "IR",
+          "IQ",
+          "SY"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/tr.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "AF",
+      "identifiers": {
+        "alpha2": {
+          "value": "AF",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "004",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "افغانستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کابل",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "IR",
+          "TM",
+          "UZ",
+          "TJ",
+          "CN",
+          "PK"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/af.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PK",
+      "identifiers": {
+        "alpha2": {
+          "value": "PK",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "586",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "پاکستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "اسلام‌آباد",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "IR",
+          "AF",
+          "CN",
+          "IN"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/pk.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "IN",
+      "identifiers": {
+        "alpha2": {
+          "value": "IN",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "356",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "هند",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "دهلی نو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "PK",
+          "CN",
+          "NP",
+          "BT",
+          "BD",
+          "MM"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/in.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CN",
+      "identifiers": {
+        "alpha2": {
+          "value": "CN",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "156",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "چین",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "پکن",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "RU",
+          "MN",
+          "KP",
+          "VN",
+          "LA",
+          "MM",
+          "IN",
+          "BT",
+          "NP",
+          "PK",
+          "AF",
+          "TJ",
+          "KG",
+          "KZ"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/cn.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "JP",
+      "identifiers": {
+        "alpha2": {
+          "value": "JP",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "392",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ژاپن",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "توکیو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/jp.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "SA",
+      "identifiers": {
+        "alpha2": {
+          "value": "SA",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "682",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "عربستان سعودی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "ریاض",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "JO",
+          "IQ",
+          "KW",
+          "QA",
+          "AE",
+          "OM",
+          "YE"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/sa.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "KR",
+      "identifiers": {
+        "alpha2": {
+          "value": "KR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "410",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "کرهٔ جنوبی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "سئول",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "KP"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/kr.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "TH",
+      "identifiers": {
+        "alpha2": {
+          "value": "TH",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "764",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "تایلند",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "بانکوک",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "MM",
+          "LA",
+          "KH",
+          "MY"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/th.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "ID",
+      "identifiers": {
+        "alpha2": {
+          "value": "ID",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "360",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اندونزی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "جاکارتا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "MY",
+          "PG",
+          "TL"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/id.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "KZ",
+      "identifiers": {
+        "alpha2": {
+          "value": "KZ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "398",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "قزاقستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آستانه",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "RU",
+          "CN",
+          "KG",
+          "UZ",
+          "TM"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/kz.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "UZ",
+      "identifiers": {
+        "alpha2": {
+          "value": "UZ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "860",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ازبکستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "تاشکند",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "KZ",
+          "KG",
+          "TJ",
+          "AF",
+          "TM"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/uz.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "MN",
+      "identifiers": {
+        "alpha2": {
+          "value": "MN",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "496",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "مغولستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "اولان‌باتور",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "RU",
+          "CN"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/mn.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "NP",
+      "identifiers": {
+        "alpha2": {
+          "value": "NP",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "524",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "نپال",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کاتماندو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CN",
+          "IN"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/np.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "VN",
+      "identifiers": {
+        "alpha2": {
+          "value": "VN",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "704",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ویتنام",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "هانوی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CN",
+          "LA",
+          "KH"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/vn.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "OM",
+      "identifiers": {
+        "alpha2": {
+          "value": "OM",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "512",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "عمان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "asia",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "مسقط",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "AE",
+          "SA",
+          "YE"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/om.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "FR",
+      "identifiers": {
+        "alpha2": {
+          "value": "FR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "250",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "فرانسه",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "پاریس",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "BE",
+          "LU",
+          "DE",
+          "CH",
+          "IT",
+          "ES",
+          "AD",
+          "MC",
+          "BR",
+          "SR"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/fr.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "DE",
+      "identifiers": {
+        "alpha2": {
+          "value": "DE",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "276",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "آلمان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "برلین",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "DK",
+          "PL",
+          "CZ",
+          "AT",
+          "CH",
+          "FR",
+          "LU",
+          "BE",
+          "NL"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/de.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "IT",
+      "identifiers": {
+        "alpha2": {
+          "value": "IT",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "380",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ایتالیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "رم",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "FR",
+          "CH",
+          "AT",
+          "SI",
+          "SM",
+          "VA"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/it.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "ES",
+      "identifiers": {
+        "alpha2": {
+          "value": "ES",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "724",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اسپانیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "مادرید",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "PT",
+          "FR",
+          "AD",
+          "MA",
+          "GI"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/es.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "GB",
+      "identifiers": {
+        "alpha2": {
+          "value": "GB",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "826",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "بریتانیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "لندن",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "IE"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/gb.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "RU",
+      "identifiers": {
+        "alpha2": {
+          "value": "RU",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "643",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "روسیه",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "مسکو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "NO",
+          "FI",
+          "EE",
+          "LV",
+          "LT",
+          "PL",
+          "BY",
+          "UA",
+          "GE",
+          "AZ",
+          "KZ",
+          "CN",
+          "MN",
+          "KP"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ru.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "GR",
+      "identifiers": {
+        "alpha2": {
+          "value": "GR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "300",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "یونان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آتن",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "AL",
+          "MK",
+          "BG",
+          "TR"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/gr.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PT",
+      "identifiers": {
+        "alpha2": {
+          "value": "PT",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "620",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "پرتغال",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "لیسبون",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "ES"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/pt.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "SE",
+      "identifiers": {
+        "alpha2": {
+          "value": "SE",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "752",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "سوئد",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "استکهلم",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "NO",
+          "FI"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/se.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "NO",
+      "identifiers": {
+        "alpha2": {
+          "value": "NO",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "578",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "نروژ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "اسلو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "SE",
+          "FI",
+          "RU"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/no.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PL",
+      "identifiers": {
+        "alpha2": {
+          "value": "PL",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "616",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "لهستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "ورشو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "DE",
+          "CZ",
+          "SK",
+          "UA",
+          "BY",
+          "LT",
+          "RU"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/pl.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CH",
+      "identifiers": {
+        "alpha2": {
+          "value": "CH",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "756",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "سوئیس",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "برن",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "DE",
+          "FR",
+          "IT",
+          "AT",
+          "LI"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ch.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "AT",
+      "identifiers": {
+        "alpha2": {
+          "value": "AT",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "040",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اتریش",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "وین",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "DE",
+          "CZ",
+          "SK",
+          "HU",
+          "SI",
+          "IT",
+          "CH",
+          "LI"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/at.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "UA",
+      "identifiers": {
+        "alpha2": {
+          "value": "UA",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "804",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اوکراین",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کی‌یف",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "RU",
+          "BY",
+          "PL",
+          "SK",
+          "HU",
+          "RO",
+          "MD"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ua.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "RO",
+      "identifiers": {
+        "alpha2": {
+          "value": "RO",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "642",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "رومانی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "بخارست",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "UA",
+          "MD",
+          "BG",
+          "RS",
+          "HU"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ro.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "HU",
+      "identifiers": {
+        "alpha2": {
+          "value": "HU",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "348",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "مجارستان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "europe",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "بوداپست",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "AT",
+          "SK",
+          "UA",
+          "RO",
+          "RS",
+          "HR",
+          "SI"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/hu.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "EG",
+      "identifiers": {
+        "alpha2": {
+          "value": "EG",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "818",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "مصر",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "قاهره",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "LY",
+          "SD",
+          "IL",
+          "PS"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/eg.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "DZ",
+      "identifiers": {
+        "alpha2": {
+          "value": "DZ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "012",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "الجزایر",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "الجزیره",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "MA",
+          "TN",
+          "LY",
+          "NE",
+          "ML",
+          "MR",
+          "EH"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/dz.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "MA",
+      "identifiers": {
+        "alpha2": {
+          "value": "MA",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "504",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "مراکش",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "رباط",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ma.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "LY",
+      "identifiers": {
+        "alpha2": {
+          "value": "LY",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "434",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "لیبی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "طرابلس",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "EG",
+          "SD",
+          "TD",
+          "NE",
+          "DZ",
+          "TN"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ly.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "SD",
+      "identifiers": {
+        "alpha2": {
+          "value": "SD",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "729",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "سودان",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "خارطوم",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "EG",
+          "LY",
+          "TD",
+          "CF",
+          "SS",
+          "ET",
+          "ER"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/sd.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "ET",
+      "identifiers": {
+        "alpha2": {
+          "value": "ET",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "231",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اتیوپی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آدیس‌آبابا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "ER",
+          "DJ",
+          "SO",
+          "KE",
+          "SS",
+          "SD"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/et.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "KE",
+      "identifiers": {
+        "alpha2": {
+          "value": "KE",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "404",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "کنیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "نایروبی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "ET",
+          "SO",
+          "TZ",
+          "UG",
+          "SS"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ke.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "NG",
+      "identifiers": {
+        "alpha2": {
+          "value": "NG",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "566",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "نیجریه",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "ابوجا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "BJ",
+          "NE",
+          "TD",
+          "CM"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ng.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "TN",
+      "identifiers": {
+        "alpha2": {
+          "value": "TN",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "788",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "تونس",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "تونس",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "DZ",
+          "LY"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/tn.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "TZ",
+      "identifiers": {
+        "alpha2": {
+          "value": "TZ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "834",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "تانزانیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "دودوما",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "KE",
+          "UG",
+          "RW",
+          "BI",
+          "CD",
+          "ZM",
+          "MW",
+          "MZ"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/tz.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "GH",
+      "identifiers": {
+        "alpha2": {
+          "value": "GH",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "288",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "غنا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آکرا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CI",
+          "BF",
+          "TG"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/gh.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "AO",
+      "identifiers": {
+        "alpha2": {
+          "value": "AO",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "024",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "آنگولا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "لواندا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CD",
+          "CG",
+          "ZM",
+          "NA"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ao.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "MG",
+      "identifiers": {
+        "alpha2": {
+          "value": "MG",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "450",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ماداگاسکار",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آنتاناناریوو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/mg.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "SN",
+      "identifiers": {
+        "alpha2": {
+          "value": "SN",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "686",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "سنگال",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "africa",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "داکار",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "MR",
+          "ML",
+          "GN",
+          "GW",
+          "GM"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/sn.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "US",
+      "identifiers": {
+        "alpha2": {
+          "value": "US",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "840",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ایالات متحده",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "واشینگتن دی‌سی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CA",
+          "MX"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/us.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CA",
+      "identifiers": {
+        "alpha2": {
+          "value": "CA",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "124",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "کانادا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "اتاوا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "US"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ca.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "MX",
+      "identifiers": {
+        "alpha2": {
+          "value": "MX",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "484",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "مکزیک",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "مکزیکوسیتی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "US",
+          "GT",
+          "BZ"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/mx.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CU",
+      "identifiers": {
+        "alpha2": {
+          "value": "CU",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "192",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "کوبا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "هاوانا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/cu.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "GT",
+      "identifiers": {
+        "alpha2": {
+          "value": "GT",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "320",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "گواتمالا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "گواتمالاسیتی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "MX",
+          "BZ",
+          "HN",
+          "SV"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/gt.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PA",
+      "identifiers": {
+        "alpha2": {
+          "value": "PA",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "591",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "پاناما",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "پاناماسیتی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CR",
+          "CO"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/pa.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CR",
+      "identifiers": {
+        "alpha2": {
+          "value": "CR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "188",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "کاستاریکا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "سن خوسه",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "NI",
+          "PA"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/cr.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "JM",
+      "identifiers": {
+        "alpha2": {
+          "value": "JM",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "388",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "جامائیکا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "namerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کینگستون",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/jm.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "BR",
+      "identifiers": {
+        "alpha2": {
+          "value": "BR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "076",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "برزیل",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "برازیلیا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "UY",
+          "AR",
+          "PY",
+          "BO",
+          "PE",
+          "CO",
+          "VE",
+          "GY",
+          "SR",
+          "FR"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/br.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "AR",
+      "identifiers": {
+        "alpha2": {
+          "value": "AR",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "032",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "آرژانتین",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "بوئنوس آیرس",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CL",
+          "BO",
+          "PY",
+          "BR",
+          "UY"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ar.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CL",
+      "identifiers": {
+        "alpha2": {
+          "value": "CL",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "152",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "شیلی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "سانتیاگو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "PE",
+          "BO",
+          "AR"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/cl.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PE",
+      "identifiers": {
+        "alpha2": {
+          "value": "PE",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "604",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "پرو",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "لیما",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "EC",
+          "CO",
+          "BR",
+          "BO",
+          "CL"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/pe.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "CO",
+      "identifiers": {
+        "alpha2": {
+          "value": "CO",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "170",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "کلمبیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "بوگوتا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "PA",
+          "VE",
+          "BR",
+          "PE",
+          "EC"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/co.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "VE",
+      "identifiers": {
+        "alpha2": {
+          "value": "VE",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "862",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "ونزوئلا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کاراکاس",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CO",
+          "BR",
+          "GY"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ve.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "EC",
+      "identifiers": {
+        "alpha2": {
+          "value": "EC",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "218",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اکوادور",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کیتو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "CO",
+          "PE"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/ec.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "UY",
+      "identifiers": {
+        "alpha2": {
+          "value": "UY",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "858",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "اروگوئه",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "مونته‌ویدئو",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "AR",
+          "BR"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/uy.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PY",
+      "identifiers": {
+        "alpha2": {
+          "value": "PY",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "600",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "پاراگوئه",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "samerica",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "آسونسیون",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "AR",
+          "BR",
+          "BO"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/py.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "AU",
+      "identifiers": {
+        "alpha2": {
+          "value": "AU",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "036",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "استرالیا",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "oceania",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "کانبرا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/au.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "NZ",
+      "identifiers": {
+        "alpha2": {
+          "value": "NZ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "554",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "نیوزیلند",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "oceania",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "ولینگتن",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/nz.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "PG",
+      "identifiers": {
+        "alpha2": {
+          "value": "PG",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "598",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "پاپوا گینهٔ نو",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "oceania",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "پورت مورسبی",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [
+          "ID"
+        ],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/pg.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    },
+    {
+      "id": "FJ",
+      "identifiers": {
+        "alpha2": {
+          "value": "FJ",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "alpha3": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "numeric": {
+          "value": "242",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "names": {
+        "fa": {
+          "value": "فیجی",
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        },
+        "en": {
+          "value": null,
+          "provenance": {
+            "status": "unverified",
+            "sourceUrl": null,
+            "verifiedAt": null
+          }
+        }
+      },
+      "region": {
+        "value": "oceania",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "capital": {
+        "value": "سووا",
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "neighbors": {
+        "value": [],
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      },
+      "flagAsset": {
+        "value": {
+          "kind": "legacy-reference",
+          "path": "public/flags/fj.svg"
+        },
+        "provenance": {
+          "status": "unverified",
+          "sourceUrl": null,
+          "verifiedAt": null
+        }
+      }
+    }
+  ]
+}
