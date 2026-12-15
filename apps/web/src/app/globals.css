@@ -1,0 +1,28 @@
+@import "@fontsource-variable/vazirmatn";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn Variable", Vazirmatn, sans-serif;
+  --color-geo-ink: #12314a;
+  --color-geo-teal: #087e74;
+  --color-geo-sun: #ffc43d;
+  --color-geo-sea: #d7eefb;
+  --color-geo-paper: #ffffff;
+  --color-geo-background: #f2f7fa;
+}
+
+:root {
+  color-scheme: light;
+  background: var(--color-geo-background);
+  color: var(--color-geo-ink);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
