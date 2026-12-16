@@ -209,7 +209,10 @@ export function StudentProfilesPage() {
               pattern="[0-9۰-۹٠-٩]{4}"
               dir="ltr"
               value={pin}
-              onChange={(event) => setPin(event.target.value)}
+              onChange={(event) => {
+                setPin(event.target.value);
+                setPinError("");
+              }}
               aria-describedby="pin-feedback"
             />
             <p
