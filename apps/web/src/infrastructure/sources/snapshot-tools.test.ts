@@ -64,11 +64,16 @@ describe("source snapshot tools", () => {
   it("scopes synthetic query templates to exactly their supplied IDs", () => {
     const query = applyAlpha2Scope(
       `PREFIX ex: <https://example.invalid/>
-# INJECT_LEGACY_ALPHA2_SCOPE
-SELECT ?id WHERE {}`,
+SELECT ?id WHERE {
+  # INJECT_LEGACY_ALPHA2_SCOPE
+  ?id ex:code ?scopeAlpha2 .
+}`,
       ["ZZ", "XY"],
     );
     expect(query).toContain('VALUES ?scopeAlpha2 { "XY" "ZZ" }');
+    expect(query.indexOf("WHERE {")).toBeLessThan(
+      query.indexOf('VALUES ?scopeAlpha2 { "XY" "ZZ" }'),
+    );
     expect(() => applyAlpha2Scope("# missing marker", ["ZZ"])).toThrow();
     expect(() =>
       applyAlpha2Scope("# INJECT_LEGACY_ALPHA2_SCOPE", ["ZZ", "ZZ"]),
