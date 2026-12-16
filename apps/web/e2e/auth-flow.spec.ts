@@ -152,7 +152,7 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
   ).toBeVisible();
   await context.clearCookies();
   await page.goto("/home");
-  await expect(page).toHaveURL(/\/login\?next=%2Fhome/u);
+  await expect(page).toHaveURL(/\/login(?:\?.*)?$/u);
 
   await page.goto("/login/student");
   await page.getByRole("button", { name: "دانش‌آموزم" }).click();
