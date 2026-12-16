@@ -218,3 +218,209 @@ test("passport redirects visitors without a student session", async ({
   await page.goto("/passport");
   await expect(page).toHaveURL(/\/login$/u, { timeout: 20_000 });
 });
+
+async function seedRewardsFixture(page: Page, xp: number) {
+  await page.evaluate(
+    async ({ xp }) => {
+      const sessionResponse = await fetch("/api/session", {
+        cache: "no-store",
+      });
+      const identity = (await sessionResponse.json()) as { profileId: string };
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        const request = indexedDB.open("geo-challenge-v1");
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+      const now = Date.now();
+      const timestamp = new Date(now).toISOString();
+      const transaction = db.transaction(
+        ["stats", "wallets", "itemStates"],
+        "readwrite",
+      );
+      transaction.objectStore("stats").put({
+        profileId: identity.profileId,
+        schemaVersion: 1,
+        updatedAt: timestamp,
+        completedLevels: 0,
+        answersTotal: 94,
+        answersCorrect: 90,
+        bestCorrectRun: 9,
+        correctRunCurrent: 4,
+        noHintLevels: 4,
+        successfulDueReviews: 99,
+        streakCurrent: 29,
+        streakBest: 29,
+        lastActiveDay: "2026-12-15",
+      });
+      transaction.objectStore("wallets").put({
+        id: `fixture-wallet-${identity.profileId}`,
+        profileId: identity.profileId,
+        xp,
+        coins: 0,
+        createdAt: timestamp,
+        updatedAt: timestamp,
+        schemaVersion: 1,
+      });
+      const skills = [
+        "locate",
+        "identify",
+        "capital-to-country",
+        "country-to-capital",
+      ];
+      for (let number = 1; number <= 12; number += 1) {
+        const entityId = `fixture-entity-${number}`;
+        for (const skill of skills) {
+          const key = { entityId, skill };
+          const state = {
+            key,
+            box: 1,
+            dueAt: 0,
+            correctStreak: 1,
+            lapses: 0,
+            lastSeenAt: 0,
+            updatedAt: 0,
+            schemaVersion: 1,
+          };
+          transaction.objectStore("itemStates").put({
+            id: `fixture-state-${number}-${skill}`,
+            profileId: identity.profileId,
+            itemKeyId: JSON.stringify([entityId, skill]),
+            state,
+            createdAt: new Date(0).toISOString(),
+            updatedAt: new Date(0).toISOString(),
+            schemaVersion: 1,
+          });
+        }
+      }
+      await new Promise<void>((resolve, reject) => {
+        transaction.oncomplete = () => resolve();
+        transaction.onerror = () => reject(transaction.error);
+        transaction.onabort = () => reject(transaction.error);
+      });
+      db.close();
+    },
+    { xp },
+  );
+}
+
+async function setFixtureWalletXp(page: Page, xp: number) {
+  await page.evaluate(
+    async ({ xp }) => {
+      const sessionResponse = await fetch("/api/session", {
+        cache: "no-store",
+      });
+      const identity = (await sessionResponse.json()) as { profileId: string };
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        const request = indexedDB.open("geo-challenge-v1");
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+      const transaction = db.transaction("wallets", "readwrite");
+      const store = transaction.objectStore("wallets");
+      const request = store.get(identity.profileId);
+      request.onsuccess = () =>
+        store.put({
+          ...request.result,
+          xp,
+          updatedAt: new Date().toISOString(),
+        });
+      await new Promise<void>((resolve, reject) => {
+        transaction.oncomplete = () => resolve();
+        transaction.onerror = () => reject(transaction.error);
+        transaction.onabort = () => reject(transaction.error);
+      });
+      db.close();
+    },
+    { xp },
+  );
+}
+
+async function completeLevelLearningAnswers(page: Page) {
+  let actions = 0;
+  while (
+    !(await page.getByRole("heading", { name: "مرحله تمام شد!" }).count()) &&
+    actions < 16
+  ) {
+    const feedback = page.locator(".answer-feedback");
+    if (await feedback.count()) {
+      await page.getByRole("button", { name: "ادامه", exact: true }).click();
+      continue;
+    }
+    const prompt = await page
+      .locator('section[aria-label="چالش مرحله"] .body-copy')
+      .innerText();
+    const locatedName = prompt.match(/^کدام گزینه سرزمین «(.+)» است؟$/u)?.[1];
+    const capitalNumber = prompt.match(/پایتخت آزمایشی (\d+)/u)?.[1];
+    const countryNumber = prompt.match(/کشور آزمایشی (\d+)/u)?.[1];
+    const expectedLabel = locatedName
+      ? locatedName
+      : prompt.startsWith("پایتخت ساختگی") && countryNumber
+        ? `پایتخت آزمایشی ${countryNumber}`
+        : capitalNumber
+          ? `کشور آزمایشی ${capitalNumber}`
+          : (() => {
+              throw new Error(`Unknown fictional fixture prompt: ${prompt}`);
+            })();
+    const options = page.locator(".choice-option");
+    if (await options.count()) {
+      await options
+        .filter({ hasText: expectedLabel })
+        .first()
+        .locator("input[type=radio]")
+        .check();
+    } else {
+      await page.getByLabel("پاسخ").fill(expectedLabel);
+    }
+    await page.getByRole("button", { name: "ثبت پاسخ" }).click();
+    actions += 1;
+  }
+  await expect(
+    page.getByRole("heading", { name: "مرحله تمام شد!" }),
+  ).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByText("پیشرفت ذخیره شد.")).toBeVisible({
+    timeout: 20_000,
+  });
+  await expectNoSevereAxe(page);
+}
+
+test("fixture gameplay unlocks the complete achievement catalog and every title", async ({
+  page,
+}) => {
+  test.skip(
+    process.env.NEXT_PUBLIC_CONTENT_MODE === "verified",
+    "fictional fixture rewards are hidden in verified mode",
+  );
+  test.setTimeout(240_000);
+  await page.clock.install({ time: new Date("2026-12-16T21:30:00") });
+  await createAndEnterProfile(page);
+  await page.getByRole("link", { name: "گذرنامهٔ دستاوردها" }).click();
+  await expect(page.getByText("شب‌زنده‌دار")).toHaveCount(0);
+  await expectNoSevereAxe(page);
+  await page.getByRole("link", { name: "بازگشت به خانه" }).click();
+  await seedRewardsFixture(page, 99);
+
+  const xpBeforeTitles = [99, 299, 699, 1499];
+  const upgradedTitles = ["کاوشگر", "ناخدا", "نقشه‌خوان", "جهان‌گرد"];
+  for (let attempt = 0; attempt < upgradedTitles.length; attempt += 1) {
+    const day = new Date(Date.UTC(2026, 11, 16 + attempt * 36, 21, 30));
+    await page.clock.setFixedTime(day);
+    if (attempt < xpBeforeTitles.length)
+      await setFixtureWalletXp(page, xpBeforeTitles[attempt]!);
+    await page.getByRole("link", { name: "شروع مرحله" }).first().click();
+    await completeLevelLearningAnswers(page);
+    if (attempt < upgradedTitles.length) {
+      await expect(
+        page.getByText(`عنوان تازه: ${upgradedTitles[attempt]}`),
+      ).toBeVisible();
+    }
+    await page.getByRole("link", { name: "بازگشت به فهرست مرحله‌ها" }).click();
+    await page.getByRole("link", { name: "گذرنامهٔ دستاوردها" }).click();
+    if (attempt < upgradedTitles.length - 1)
+      await page.getByRole("link", { name: "بازگشت به خانه" }).click();
+  }
+  await expect(page.locator(".achievement-tile.is-unlocked")).toHaveCount(9);
+  await expect(page.getByText("شب‌زنده‌دار")).toBeVisible();
+  await expectNoSevereAxe(page);
+  await page.reload();
+  await expect(page.locator(".achievement-tile.is-unlocked")).toHaveCount(9);
+});

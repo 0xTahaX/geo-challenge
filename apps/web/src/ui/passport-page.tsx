@@ -111,7 +111,7 @@ export function PassportPage() {
             const secretLocked = achievement.secret && !record;
             return (
               <li
-                className={`achievement-tile${record ? "is-unlocked" : "is-locked"}`}
+                className={`achievement-tile ${record ? "is-unlocked" : "is-locked"}`}
                 key={achievement.id}
               >
                 <span className="achievement-mark" aria-hidden="true">
