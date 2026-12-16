@@ -108,9 +108,11 @@ test("supports zoom controls and pointer panning", async ({ page }) => {
   expect(bounds).not.toBeNull();
   if (!bounds) return;
 
-  await page.mouse.move(bounds.x + 30, bounds.y + 30);
+  const startX = bounds.x + bounds.width / 2;
+  const startY = bounds.y + bounds.height / 2;
+  await page.mouse.move(startX, startY);
   await page.mouse.down();
-  await page.mouse.move(bounds.x + 90, bounds.y + 65, { steps: 4 });
+  await page.mouse.move(startX + 80, startY + 60, { steps: 4 });
   await page.mouse.up();
   await expect
     .poll(() => mapGroup.getAttribute("transform"))

@@ -20,6 +20,7 @@ type DragStart = {
   x: number;
   y: number;
   view: MapView;
+  feature: PreparedWorldMapFeature | null;
   moved: boolean;
 };
 
@@ -146,11 +147,16 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
   function startPan(event: React.PointerEvent<SVGSVGElement>) {
     if (event.button !== 0 && event.pointerType !== "touch") return;
     event.currentTarget.setPointerCapture(event.pointerId);
+    const target = event.target;
+    const mapId =
+      target instanceof SVGPathElement ? target.dataset.mapId : undefined;
     dragStart.current = {
       pointerId: event.pointerId,
       x: event.clientX,
       y: event.clientY,
       view: viewRef.current,
+      feature:
+        features.find((feature) => feature.properties.mapId === mapId) ?? null,
       moved: false,
     };
   }
@@ -172,7 +178,8 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
   function finishPan(event: React.PointerEvent<SVGSVGElement>) {
     const start = dragStart.current;
     if (!start || start.pointerId !== event.pointerId) return;
-    if (start.moved) {
+    if (!start.moved && start.feature) selectFeature(start.feature);
+    if (start.moved || start.feature) {
       suppressNextClick.current = true;
       window.setTimeout(() => {
         suppressNextClick.current = false;
