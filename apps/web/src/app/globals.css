@@ -583,6 +583,90 @@ a {
   color: #344a5a;
   font-size: 1.25rem;
 }
+.practice-card {
+  max-width: 68rem;
+}
+.practice-map-scroll {
+  overflow-x: auto;
+  border: 1px solid #9bbac9;
+  border-radius: 1rem;
+  padding: 0.5rem;
+  background: #d7eefb;
+}
+.fictional-practice-map {
+  display: block;
+  width: 100%;
+  min-width: 42rem;
+  height: auto;
+}
+.practice-map-water {
+  fill: #d7eefb;
+}
+.fictional-map-tile {
+  cursor: pointer;
+}
+.fictional-map-island {
+  fill: #fff0c2;
+  stroke: #345d8d;
+  stroke-width: 3;
+  transition: fill 120ms ease;
+}
+.fictional-map-label {
+  fill: #12314a;
+  font-family: "Vazirmatn Variable", Vazirmatn, sans-serif;
+  font-size: 14px;
+  pointer-events: none;
+}
+.fictional-map-tile:hover .fictional-map-island,
+.fictional-map-tile:focus-visible .fictional-map-island {
+  fill: #ffe08a;
+  stroke: #9a4c00;
+  stroke-width: 5;
+}
+.fictional-map-tile.is-correct .fictional-map-island,
+.fictional-map-tile.is-answer .fictional-map-island {
+  fill: #a9e5bf;
+  stroke: #185b35;
+}
+.fictional-map-tile.is-incorrect .fictional-map-island {
+  fill: #ffd4cb;
+  stroke: #8c2b1d;
+}
+.practice-progress,
+.practice-score {
+  font-weight: 800;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fictional-map-island {
+    transition: none;
+  }
+}
+.practice-prompt {
+  margin-block: 0.75rem 1rem;
+  font-size: 1.3rem;
+}
+.practice-feedback,
+.practice-result {
+  display: grid;
+  gap: 0.75rem;
+  margin-block-start: 1.25rem;
+  border: 1px solid #9bbac9;
+  border-radius: 1rem;
+  padding: 1rem;
+  background: #f2f7fa;
+}
+.practice-feedback .section-title,
+.practice-result .section-title {
+  margin: 0;
+}
+.practice-answer-summary {
+  font-weight: 700;
+}
+.practice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
 .fixture-banner {
   margin-block-end: 1.25rem;
   border: 2px solid #8d4b00;

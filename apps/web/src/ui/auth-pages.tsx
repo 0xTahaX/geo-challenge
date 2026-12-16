@@ -773,6 +773,11 @@ export function HomePage() {
           <h2 id="journey-title" className="section-title">
             {messages.home.journey}
           </h2>
+          {mode === "fixture" ? (
+            <Link className="button-secondary" href="/practice">
+              {messages.home.mapPractice}
+            </Link>
+          ) : null}
           {mode === "verified" ? (
             <p className="empty-state">{messages.play.verifiedSoon}</p>
           ) : journey.length === 0 ? (

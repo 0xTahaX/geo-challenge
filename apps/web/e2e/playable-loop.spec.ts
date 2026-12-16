@@ -466,3 +466,111 @@ test("fictional journey unlocks the next route node after a completed level", as
     /journey-node-available/u,
   );
 });
+
+async function readFictionalLocateStateCount(page: Page) {
+  return page.evaluate(async () => {
+    const response = await fetch("/api/session", { cache: "no-store" });
+    const identity = (await response.json()) as { profileId: string };
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open("geo-challenge-v1");
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+    });
+    const transaction = db.transaction("itemStates", "readonly");
+    const request = transaction.objectStore("itemStates").getAll();
+    const records = await new Promise<unknown[]>((resolve, reject) => {
+      request.onsuccess = () => resolve(request.result as unknown[]);
+      request.onerror = () => reject(request.error);
+    });
+    db.close();
+    return records.filter((value) => {
+      if (typeof value !== "object" || value === null) return false;
+      const record = value as {
+        profileId?: unknown;
+        state?: { key?: { skill?: unknown }; box?: unknown };
+      };
+      return (
+        record.profileId === identity.profileId &&
+        record.state?.key?.skill === "locate" &&
+        typeof record.state.box === "number" &&
+        record.state.box > 0
+      );
+    }).length;
+  });
+}
+
+test("fictional map practice answers, saves locate review, and survives reload", async ({
+  page,
+}) => {
+  test.skip(
+    process.env.NEXT_PUBLIC_CONTENT_MODE === "verified",
+    "fictional map practice is intentionally hidden in verified mode",
+  );
+  await createAndEnterProfile(page);
+  await page.getByRole("link", { name: "تمرین نقشه" }).click();
+  await expect(
+    page.getByRole("heading", { name: "تمرین نقشهٔ خیالی" }),
+  ).toBeVisible();
+  await expectNoSevereAxe(page);
+
+  for (let question = 0; question < 6; question += 1) {
+    const prompt = await page.locator(".practice-prompt").innerText();
+    const targetName = prompt.match(/«(.+)»/u)?.[1];
+    if (!targetName)
+      throw new Error(`Cannot read fictional map prompt: ${prompt}`);
+    const target = page.getByRole("button", {
+      name: `سرزمین ساختگی ${targetName}`,
+      exact: true,
+    });
+    if (question === 0) {
+      await target.focus();
+      await page.keyboard.press("Enter");
+    } else {
+      await target.click();
+    }
+    await expect(
+      page.getByText("آفرین! جایگاه را درست پیدا کردی."),
+    ).toBeVisible();
+    await expectNoSevereAxe(page);
+    await page.getByRole("button", { name: "پرسش بعدی" }).click();
+  }
+
+  await expect(
+    page.getByRole("heading", { name: "تمرین به پایان رسید" }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("تمرین ذخیره شد و مرور جایگاه‌ها به‌روز شد."),
+  ).toBeVisible();
+  await expect(page.getByText("پاسخ درست: ۶ از ۶")).toBeVisible();
+  const savedBeforeReload = await readFictionalLocateStateCount(page);
+  expect(savedBeforeReload).toBe(6);
+  await expectNoSevereAxe(page);
+  await page.reload();
+  await expect(page.locator(".practice-prompt")).toBeVisible();
+  await expect(await readFictionalLocateStateCount(page)).toBe(
+    savedBeforeReload,
+  );
+  await expectNoSevereAxe(page);
+});
+
+test("map practice requires a student session", async ({ page }) => {
+  await page.goto("/practice");
+  await expect(page).toHaveURL(/\/login$/u, { timeout: 20_000 });
+});
+
+test("verified mode keeps fictional map practice unavailable", async ({
+  page,
+}) => {
+  test.skip(
+    process.env.NEXT_PUBLIC_CONTENT_MODE !== "verified",
+    "requires verified content mode",
+  );
+  await createAndEnterProfile(page);
+  await page.goto("/practice");
+  await expect(page.getByText("به‌زودی", { exact: true })).toBeVisible();
+  await expect(
+    page.getByRole("group", { name: "نقشهٔ داستانی سرزمین‌های خیالی" }),
+  ).toHaveCount(0);
+  await expect(page.getByText(/سرزمین خیالی/u)).toHaveCount(0);
+  await expectNoSevereAxe(page);
+});
