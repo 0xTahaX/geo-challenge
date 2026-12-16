@@ -612,7 +612,7 @@ export function HomePage() {
   const [stats, setStats] = useState<ProfileStats | null>(null);
   const numberFormat = useMemo(() => new Intl.NumberFormat("fa"), []);
   const [journey, setJourney] = useState<ReturnType<typeof selectJourney>>([]);
-  const { mode, content } = useGameContent();
+  const { mode, content, isFictionalDemo } = useGameContent();
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
@@ -659,7 +659,7 @@ export function HomePage() {
     return () => {
       active = false;
     };
-  }, [content, loading, mode, router, stores]);
+  }, [content, isFictionalDemo, loading, mode, router, stores]);
 
   async function switchProfile() {
     await fetch("/api/session", { method: "DELETE" });
@@ -687,6 +687,11 @@ export function HomePage() {
     );
   return (
     <main className="page-frame">
+      {isFictionalDemo ? (
+        <aside className="fixture-banner" role="note">
+          {messages.home.fictionalDemoBanner}
+        </aside>
+      ) : null}
       <section className="content-card home-card" aria-labelledby="home-title">
         <header className="home-header">
           <div className="profile-summary">
@@ -706,6 +711,22 @@ export function HomePage() {
             {messages.home.switchProfile}
           </button>
         </header>
+        {mode === "verified" ? (
+          <aside
+            className="fictional-demo-entry"
+            aria-labelledby="fictional-demo-title"
+          >
+            <div>
+              <h2 id="fictional-demo-title" className="section-title">
+                {messages.home.fictionalDemoTitle}
+              </h2>
+              <p>{messages.home.fictionalDemoDescription}</p>
+            </div>
+            <Link className="button-primary" href="/demo">
+              {messages.home.fictionalDemoAction}
+            </Link>
+          </aside>
+        ) : null}
         <dl className="wallet-grid">
           <div>
             <dt>{messages.home.xp}</dt>
@@ -834,7 +855,7 @@ export function HomePage() {
                                 ) : (
                                   <Link
                                     className="button-primary"
-                                    href={`/play/${level.id}`}
+                                    href={`${isFictionalDemo ? "/demo/play" : "/play"}/${level.id}`}
                                   >
                                     {messages.play.start}
                                   </Link>

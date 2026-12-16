@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useParams, useRouter } from "next/navigation";
+import { useParams, usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { completeLevel } from "@/application/storage/complete-level";
 import {
@@ -24,6 +24,7 @@ import {
   type SessionState,
 } from "@/domain/game";
 import { useGameContent } from "./game-content-context";
+import { FictionalPracticeMap } from "./fictional-practice-map";
 import type { Profile } from "@/domain/storage/records";
 import { useStores } from "./stores-context";
 import { messages } from "./messages";
@@ -37,6 +38,8 @@ function randomSeed() {
 
 export function PlayLevelScreen() {
   const params = useParams<{ levelId: string }>();
+  const pathname = usePathname();
+  const homeHref = pathname.startsWith("/demo/") ? "/demo" : "/home";
   const router = useRouter();
   const { stores, loading, persistent } = useStores();
   const [profileId, setProfileId] = useState<string | null>(null);
@@ -62,7 +65,7 @@ export function PlayLevelScreen() {
     "pending" | "saving" | "saved" | "error"
   >("pending");
   const saving = useRef(false);
-  const { mode, content } = useGameContent();
+  const { mode, content, isFictionalDemo } = useGameContent();
   const level = content.levels.find(({ id }) => id === params.levelId) ?? null;
   const fixtureNotice =
     mode === "fixture" ? (
@@ -76,6 +79,11 @@ export function PlayLevelScreen() {
     [entities, question],
   );
   const target = question ? entityForQuestion(question, entities) : null;
+  const mapItems = useMemo(
+    () => entities.map(({ id, names }) => ({ id, label: names.fa })),
+    [entities],
+  );
+  const isMapPlacement = isFictionalDemo && question?.skill === "locate";
 
   useEffect(() => {
     if (loading || !stores) return;
@@ -126,7 +134,6 @@ export function PlayLevelScreen() {
         const states = stored
           .filter(({ state }) => eligibleIds.has(state.key.entityId))
           .map(({ state }) => state);
-        const seed = randomSeed();
         const clock = { now: () => Date.now() };
         const engineEntities = levelEntities.map(
           ({ id, names, capital, region, difficulty }) => ({
@@ -137,15 +144,28 @@ export function PlayLevelScreen() {
             difficulty,
           }),
         );
-        const initial = startSession(
-          {
-            entities: engineEntities,
-            tier: currentProfile.tier,
-            itemStates: states,
-            count: level.entityIds.length,
-          },
-          createGameContext(createSeededRng(seed), clock),
+        const sessionInput = {
+          entities: engineEntities,
+          tier: currentProfile.tier,
+          itemStates: states,
+          count: level.entityIds.length,
+        };
+        let initial = startSession(
+          sessionInput,
+          createGameContext(createSeededRng(randomSeed()), clock),
         );
+        for (
+          let attempt = 0;
+          isFictionalDemo &&
+          !initial.queue.some(({ skill }) => skill === "locate") &&
+          attempt < 32;
+          attempt += 1
+        ) {
+          initial = startSession(
+            sessionInput,
+            createGameContext(createSeededRng(randomSeed()), clock),
+          );
+        }
         if (active) {
           setProfileId(currentProfile.id);
           setProfile(currentProfile);
@@ -159,7 +179,7 @@ export function PlayLevelScreen() {
     return () => {
       active = false;
     };
-  }, [content, level, loading, router, stores]);
+  }, [content, isFictionalDemo, level, loading, router, stores]);
 
   async function commit(result: LevelResult) {
     if (!stores || !profileId || saving.current || commitStatus === "saved")
@@ -237,7 +257,7 @@ export function PlayLevelScreen() {
         <section className="content-card">
           <p className="eyebrow">{messages.auth.brand}</p>
           <h1 className="section-title">{messages.play.verifiedSoon}</h1>
-          <Link href="/home" className="button-primary">
+          <Link href={homeHref} className="button-primary">
             {messages.play.backHome}
           </Link>
         </section>
@@ -249,7 +269,7 @@ export function PlayLevelScreen() {
         {fixtureNotice}
         <section className="content-card">
           <h1 className="section-title">{messages.play.levelMissing}</h1>
-          <Link href="/home" className="button-primary">
+          <Link href={homeHref} className="button-primary">
             {messages.play.backHome}
           </Link>
         </section>
@@ -264,7 +284,7 @@ export function PlayLevelScreen() {
             {messages.play.levelLockedTitle}
           </h1>
           <p>{messages.play.levelLockedDescription}</p>
-          <Link href="/home" className="button-primary">
+          <Link href={homeHref} className="button-primary">
             {messages.play.backHome}
           </Link>
         </section>
@@ -278,7 +298,7 @@ export function PlayLevelScreen() {
           <p className="empty-state" role="alert">
             {messages.play.empty}
           </p>
-          <Link href="/home" className="button-secondary">
+          <Link href={homeHref} className="button-secondary">
             {messages.play.backHome}
           </Link>
         </section>
@@ -292,7 +312,7 @@ export function PlayLevelScreen() {
           <p className="loading-copy" role="status">
             {messages.play.loading}
           </p>
-          <Link href="/home" className="button-secondary">
+          <Link href={homeHref} className="button-secondary">
             {messages.play.backHome}
           </Link>
         </section>
@@ -394,7 +414,15 @@ export function PlayLevelScreen() {
               </p>
             ) : null}
             <form onSubmit={submit}>
-              {shown.mode === "multiple-choice" ? (
+              {isMapPlacement ? (
+                <FictionalPracticeMap
+                  items={mapItems}
+                  targetId={null}
+                  selectedId={answer || null}
+                  disabled={false}
+                  onSelect={setAnswer}
+                />
+              ) : shown.mode === "multiple-choice" ? (
                 <fieldset className="choice-list">
                   <legend className="field-label">
                     {messages.play.answerLabel}
@@ -449,7 +477,11 @@ export function PlayLevelScreen() {
                 >
                   {messages.play.hint}
                 </button>
-                <button type="submit" className="button-primary">
+                <button
+                  type="submit"
+                  className="button-primary"
+                  disabled={!answer.trim()}
+                >
                   {messages.play.submit}
                 </button>
               </div>
@@ -535,7 +567,7 @@ export function PlayLevelScreen() {
               >
                 {messages.play.retryLevel}
               </button>
-              <Link className="button-secondary" href="/home">
+              <Link className="button-secondary" href={homeHref}>
                 {messages.play.backHome}
               </Link>
             </div>
@@ -562,7 +594,7 @@ export function PlayLevelScreen() {
             >
               {messages.play.stay}
             </button>
-            <Link className="button-danger" href="/home">
+            <Link className="button-danger" href={homeHref}>
               {messages.play.confirmLeave}
             </Link>
           </div>

@@ -184,6 +184,12 @@ export const messages = {
     journeyAvailable: "آمادهٔ بازی",
     journeyCompleted: "این مرحله را با موفقیت گذرانده‌ای.",
     mapPractice: "تمرین نقشه",
+    fictionalDemoTitle: "بازی داستانی آمادهٔ بازی است",
+    fictionalDemoDescription:
+      "در یک ماجرای جداگانه با سرزمین‌های کاملاً خیالی بازی کن؛ این محتوا جغرافیای واقعی را آموزش نمی‌دهد.",
+    fictionalDemoAction: "شروع دموی داستانی",
+    fictionalDemoBanner:
+      "دموی داستانی: همهٔ سرزمین‌ها و اطلاعات ساختگی‌اند؛ پیشرفت و پاداش‌های بازی در همین پروفایل ذخیره می‌شوند.",
     dailyPuzzle: "معمای روزانه",
     detective: "کارآگاه جغرافیا",
     loadError: "پروفایل یا پیشرفت پیدا نشد. دوباره وارد شو.",

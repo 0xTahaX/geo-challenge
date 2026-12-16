@@ -168,7 +168,7 @@ export function PracticeMapScreen() {
             {messages.home.mapPractice}
           </h1>
           <p className="empty-state">{messages.play.verifiedSoon}</p>
-          <Link href="/home" className="button-primary">
+          <Link href="/demo" className="button-primary">
             {messages.practice.backHome}
           </Link>
         </section>
@@ -184,7 +184,7 @@ export function PracticeMapScreen() {
             {messages.practice.title}
           </h1>
           <p className="empty-state">{messages.practice.noItems}</p>
-          <Link href="/home" className="button-primary">
+          <Link href="/demo" className="button-primary">
             {messages.practice.backHome}
           </Link>
         </section>
@@ -260,7 +260,7 @@ export function PracticeMapScreen() {
               >
                 {messages.practice.restart}
               </button>
-              <Link href="/home" className="button-secondary">
+              <Link href="/demo" className="button-secondary">
                 {messages.practice.backHome}
               </Link>
             </div>

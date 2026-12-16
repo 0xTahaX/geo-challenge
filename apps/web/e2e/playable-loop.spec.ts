@@ -140,6 +140,43 @@ test("verified mode displays no fixture entities or levels", async ({
     page.getByText(/کشور آزمایشی|پایتخت آزمایشی|منطقهٔ خیالی/u),
   ).toHaveCount(0);
   await expect(page.getByRole("link", { name: "شروع مرحله" })).toHaveCount(0);
+  const demoLink = page.getByRole("link", { name: "شروع دموی داستانی" });
+  await expect(demoLink).toBeVisible();
+  await expectNoSevereAxe(page);
+
+  await demoLink.click();
+  await expect(page).toHaveURL(/\/demo$/u);
+  await expect(
+    page.getByText(
+      "دموی داستانی: همهٔ سرزمین‌ها و اطلاعات ساختگی‌اند؛ پیشرفت و پاداش‌های بازی در همین پروفایل ذخیره می‌شوند.",
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "شروع مرحله", exact: true }),
+  ).toHaveCount(1);
+  await expectNoSevereAxe(page);
+  await page.getByRole("link", { name: "شروع مرحله", exact: true }).click();
+  await expect(page).toHaveURL(/\/demo\/play\/level-clouds$/u);
+  await expect(page.getByText("نسخهٔ آزمایشی: محتوای ساختگی")).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "چالش ۱ از ۶" }),
+  ).toBeVisible();
+  await expectNoSevereAxe(page);
+  const challengeCoverage = await completeLevelLearningAnswers(page);
+  expect(challengeCoverage.mapPlacements).toBeGreaterThan(0);
+  expect(challengeCoverage.answerChoices).toBeGreaterThan(0);
+  await page.getByRole("link", { name: "بازگشت به فهرست مرحله‌ها" }).click();
+  await expect(page).toHaveURL(/\/demo$/u);
+  await expect(page.locator(".journey-node-available")).toHaveCount(1);
+  await expect(page.locator(".journey-node-completed")).toHaveCount(1);
+
+  await page.goto("/practice");
+  await expect(
+    page.getByRole("heading", { name: "تمرین نقشهٔ خیالی" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("group", { name: "نقشهٔ داستانی سرزمین‌های خیالی" }),
+  ).toBeVisible();
   await expectNoSevereAxe(page);
 });
 
@@ -337,6 +374,8 @@ async function setFixtureWalletXp(page: Page, xp: number) {
 
 async function completeLevelLearningAnswers(page: Page) {
   let actions = 0;
+  let mapPlacements = 0;
+  let answerChoices = 0;
   while (
     !(await page.getByRole("heading", { name: "مرحله تمام شد!" }).count()) &&
     actions < 16
@@ -361,15 +400,24 @@ async function completeLevelLearningAnswers(page: Page) {
           : (() => {
               throw new Error(`Unknown fictional fixture prompt: ${prompt}`);
             })();
-    const options = page.locator(".choice-option");
-    if (await options.count()) {
-      await options
-        .filter({ hasText: expectedLabel })
-        .first()
-        .locator("input[type=radio]")
-        .check();
+    const mapTiles = page.locator(".fictional-practice-map [role=button]");
+    if (await mapTiles.count()) {
+      mapPlacements += 1;
+      await page
+        .getByRole("button", { name: `سرزمین ساختگی ${expectedLabel}` })
+        .click();
     } else {
-      await page.getByLabel("پاسخ").fill(expectedLabel);
+      const options = page.locator(".choice-option");
+      if (await options.count()) {
+        answerChoices += 1;
+        await options
+          .filter({ hasText: expectedLabel })
+          .first()
+          .locator("input[type=radio]")
+          .check();
+      } else {
+        await page.getByLabel("پاسخ").fill(expectedLabel);
+      }
     }
     await page.getByRole("button", { name: "ثبت پاسخ" }).click();
     actions += 1;
@@ -381,6 +429,7 @@ async function completeLevelLearningAnswers(page: Page) {
     timeout: 20_000,
   });
   await expectNoSevereAxe(page);
+  return { mapPlacements, answerChoices };
 }
 
 test("fixture gameplay unlocks the complete achievement catalog and every title", async ({
@@ -502,11 +551,11 @@ async function readFictionalLocateStateCount(page: Page) {
 test("fictional map practice answers, saves locate review, and survives reload", async ({
   page,
 }) => {
-  test.skip(
-    process.env.NEXT_PUBLIC_CONTENT_MODE === "verified",
-    "fictional map practice is intentionally hidden in verified mode",
-  );
   await createAndEnterProfile(page);
+  if (process.env.NEXT_PUBLIC_CONTENT_MODE === "verified") {
+    await page.getByRole("link", { name: "شروع دموی داستانی" }).click();
+    await expect(page).toHaveURL(/\/demo$/u);
+  }
   await page.getByRole("link", { name: "تمرین نقشه" }).click();
   await expect(
     page.getByRole("heading", { name: "تمرین نقشهٔ خیالی" }),
@@ -553,24 +602,11 @@ test("fictional map practice answers, saves locate review, and survives reload",
   await expectNoSevereAxe(page);
 });
 
-test("map practice requires a student session", async ({ page }) => {
-  await page.goto("/practice");
-  await expect(page).toHaveURL(/\/login$/u, { timeout: 20_000 });
-});
-
-test("verified mode keeps fictional map practice unavailable", async ({
+test("fictional demo and map practice require a student session", async ({
   page,
 }) => {
-  test.skip(
-    process.env.NEXT_PUBLIC_CONTENT_MODE !== "verified",
-    "requires verified content mode",
-  );
-  await createAndEnterProfile(page);
+  await page.goto("/demo");
+  await expect(page).toHaveURL(/\/login$/u, { timeout: 20_000 });
   await page.goto("/practice");
-  await expect(page.getByText("به‌زودی", { exact: true })).toBeVisible();
-  await expect(
-    page.getByRole("group", { name: "نقشهٔ داستانی سرزمین‌های خیالی" }),
-  ).toHaveCount(0);
-  await expect(page.getByText(/سرزمین خیالی/u)).toHaveCount(0);
-  await expectNoSevereAxe(page);
+  await expect(page).toHaveURL(/\/login$/u, { timeout: 20_000 });
 });

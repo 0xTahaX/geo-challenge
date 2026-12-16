@@ -10,6 +10,11 @@ describe("student route access decision", () => {
     expect(decideStudentRouteAccess("/play/level-clouds", false)).toBe(
       "redirect-login",
     );
+    expect(decideStudentRouteAccess("/demo", false)).toBe("redirect-login");
+    expect(decideStudentRouteAccess("/demo/play/level-clouds", false)).toBe(
+      "redirect-login",
+    );
+    expect(decideStudentRouteAccess("/practice", false)).toBe("redirect-login");
     for (const route of [
       "/",
       "/login",
