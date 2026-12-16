@@ -105,7 +105,7 @@ test("supports zoom controls, wheel zoom, and pointer panning", async ({
   const zoomedTransform = await mapGroup.getAttribute("transform");
   expect(zoomedTransform).not.toBe(initialTransform);
 
-  const map = page.locator("svg");
+  const map = page.locator('svg[id$="-svg"]');
   const bounds = await map.boundingBox();
   expect(bounds).not.toBeNull();
   if (!bounds) return;
@@ -161,10 +161,11 @@ test("shows a map load error and retries successfully", async ({ page }) => {
   });
 
   await page.goto("/");
-  await expect(page.getByRole("alert")).toContainText(
+  const mapError = page.locator("[data-map-error]");
+  await expect(mapError).toContainText(
     "نقشه بارگذاری نشد. لطفاً دوباره تلاش کنید.",
   );
-  await page.getByRole("button", { name: "تلاش دوباره" }).click();
+  await mapError.getByRole("button", { name: "تلاش دوباره" }).click();
   await expectMapReady(page);
   expect(attempts).toBeGreaterThanOrEqual(2);
 });
