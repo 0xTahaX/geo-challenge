@@ -38,4 +38,8 @@ jobs:
       - run: npm test
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - name: Verify production content mode has no fixtures
+        run: npx playwright test e2e/playable-loop.spec.ts --grep "verified mode"
+        env:
+          NEXT_PUBLIC_CONTENT_MODE: verified
       - run: npm run build

@@ -17,6 +17,8 @@ import { AVATAR_IDS, Avatar } from "./avatar";
 import { useStores } from "./stores-context";
 import { messages } from "./messages";
 import { suggestNickname } from "@/domain/auth/suggest-nickname";
+import { useGameContent } from "./game-content-context";
+import { selectLevels } from "@/application/game/level-view";
 
 function LoadingState() {
   return (
@@ -171,7 +173,7 @@ export function StudentProfilesPage() {
                   type="button"
                   onClick={() => void chooseProfile(profile)}
                 >
-                  {messages.auth.studentTitle}
+                  {messages.auth.selectProfile}
                 </button>
                 <button
                   className="button-danger-outline"
@@ -606,6 +608,16 @@ export function HomePage() {
   const [wallet, setWallet] = useState<{ xp: number; coins: number } | null>(
     null,
   );
+  const [levels, setLevels] = useState<
+    Array<{
+      id: string;
+      titleFa: string;
+      descriptionFa: string;
+      regionNameFa: string;
+      bestStars: number;
+    }>
+  >([]);
+  const { mode, content } = useGameContent();
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
@@ -634,12 +646,14 @@ export function HomePage() {
           setFailed(true);
           return;
         }
-        const currentWallet = await stores.progress.getWallet(
-          currentProfile.id,
-        );
+        const [currentWallet, results] = await Promise.all([
+          stores.progress.getWallet(currentProfile.id),
+          stores.progress.getLevelResults(currentProfile.id),
+        ]);
         if (active) {
           setProfile(currentProfile);
           setWallet({ xp: currentWallet.xp, coins: currentWallet.coins });
+          setLevels(selectLevels(content, results));
         }
       } catch {
         if (active) setFailed(true);
@@ -648,7 +662,7 @@ export function HomePage() {
     return () => {
       active = false;
     };
-  }, [loading, router, stores]);
+  }, [content, loading, mode, router, stores]);
 
   async function switchProfile() {
     await fetch("/api/session", { method: "DELETE" });
@@ -661,7 +675,7 @@ export function HomePage() {
         <LoadingState />
       </main>
     );
-  if (failed || !profile || !wallet) {
+  if (failed || !profile || !wallet)
     return (
       <main className="page-frame">
         <section className="content-card">
@@ -674,14 +688,6 @@ export function HomePage() {
         </section>
       </main>
     );
-  }
-
-  const tiles = [
-    messages.home.journey,
-    messages.home.mapPractice,
-    messages.home.dailyPuzzle,
-    messages.home.detective,
-  ];
   return (
     <main className="page-frame">
       <section className="content-card home-card" aria-labelledby="home-title">
@@ -713,14 +719,41 @@ export function HomePage() {
             <dd>{wallet.coins}</dd>
           </div>
         </dl>
-        <div className="mode-grid" aria-label={messages.home.title}>
-          {tiles.map((title) => (
-            <button className="mode-tile" type="button" disabled key={title}>
-              <strong>{title}</strong>
-              <span>{messages.home.comingSoon}</span>
-            </button>
-          ))}
-        </div>
+        <section aria-labelledby="journey-title">
+          <h2 id="journey-title" className="section-title">
+            {messages.home.journey}
+          </h2>
+          {mode === "verified" ? (
+            <p className="empty-state">{messages.play.verifiedSoon}</p>
+          ) : levels.length === 0 ? (
+            <p className="empty-state">{messages.play.noLevels}</p>
+          ) : (
+            <ul className="level-list">
+              {levels.map((level) => (
+                <li className="level-card" key={level.id}>
+                  <div>
+                    <h3>{level.titleFa}</h3>
+                    <p>
+                      {level.regionNameFa} · {level.descriptionFa}
+                    </p>
+                    <p>
+                      {messages.play.bestStars}:{" "}
+                      <span
+                        aria-label={`${level.bestStars} ${messages.play.stars}`}
+                      >
+                        {"★".repeat(level.bestStars)}
+                        {"☆".repeat(3 - level.bestStars)}
+                      </span>
+                    </p>
+                  </div>
+                  <Link className="button-primary" href={`/play/${level.id}`}>
+                    {messages.play.start}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       </section>
     </main>
   );
