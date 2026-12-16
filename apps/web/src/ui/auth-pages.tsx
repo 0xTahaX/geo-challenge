@@ -19,6 +19,7 @@ import { messages } from "./messages";
 import { suggestNickname } from "@/domain/auth/suggest-nickname";
 import { useGameContent } from "./game-content-context";
 import { selectLevels } from "@/application/game/level-view";
+import { progressToNextTitle, type ProfileStats } from "@/domain/rewards";
 
 function LoadingState() {
   return (
@@ -608,6 +609,8 @@ export function HomePage() {
   const [wallet, setWallet] = useState<{ xp: number; coins: number } | null>(
     null,
   );
+  const [stats, setStats] = useState<ProfileStats | null>(null);
+  const numberFormat = useMemo(() => new Intl.NumberFormat("fa"), []);
   const [levels, setLevels] = useState<
     Array<{
       id: string;
@@ -646,13 +649,15 @@ export function HomePage() {
           setFailed(true);
           return;
         }
-        const [currentWallet, results] = await Promise.all([
+        const [currentWallet, results, currentStats] = await Promise.all([
           stores.progress.getWallet(currentProfile.id),
           stores.progress.getLevelResults(currentProfile.id),
+          stores.progress.getStats(currentProfile.id),
         ]);
         if (active) {
           setProfile(currentProfile);
           setWallet({ xp: currentWallet.xp, coins: currentWallet.coins });
+          setStats(currentStats);
           setLevels(selectLevels(content, results));
         }
       } catch {
@@ -675,7 +680,7 @@ export function HomePage() {
         <LoadingState />
       </main>
     );
-  if (failed || !profile || !wallet)
+  if (failed || !profile || !wallet || !stats)
     return (
       <main className="page-frame">
         <section className="content-card">
@@ -712,13 +717,66 @@ export function HomePage() {
         <dl className="wallet-grid">
           <div>
             <dt>{messages.home.xp}</dt>
-            <dd>{wallet.xp}</dd>
+            <dd>{numberFormat.format(wallet.xp)}</dd>
           </div>
           <div>
             <dt>{messages.home.coins}</dt>
-            <dd>{wallet.coins}</dd>
+            <dd>{numberFormat.format(wallet.coins)}</dd>
           </div>
         </dl>
+        {(() => {
+          const titleProgress = progressToNextTitle(wallet.xp);
+          return (
+            <section
+              className="traveler-progress"
+              aria-label={messages.home.titleLabel}
+            >
+              <h2 className="section-title">
+                {messages.home.titleLabel}: {titleProgress.current}
+              </h2>
+              {titleProgress.next ? (
+                <>
+                  <p>
+                    {messages.home.nextTitle}: {titleProgress.next} ·{" "}
+                    {numberFormat.format(wallet.xp - titleProgress.currentXp)} /{" "}
+                    {numberFormat.format(
+                      (titleProgress.nextXp ?? titleProgress.currentXp) -
+                        titleProgress.currentXp,
+                    )}
+                  </p>
+                  <progress
+                    className="title-progress"
+                    max={100}
+                    value={titleProgress.progress * 100}
+                    aria-label={messages.home.nextTitle}
+                  />
+                </>
+              ) : null}
+              <dl className="streak-grid">
+                <div>
+                  <dt>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      className="streak-flame"
+                    >
+                      <path d="M12 2c1.2 4.2-2.8 5.1-1.6 8.3.5 1.3 1.7 1.8 2.7 1.3 1.1-.6 1.3-2.1.8-3.5 3.8 2.2 5.6 5.2 4.6 8.4-.9 3-3.4 5-6.7 5s-6.1-2.2-6.6-5.4C4.7 12.3 8.4 9.2 12 2Z" />
+                    </svg>
+                    {messages.home.streakCurrent}
+                  </dt>
+                  <dd>{numberFormat.format(stats.streakCurrent)}</dd>
+                </div>
+                <div>
+                  <dt>{messages.home.streakBest}</dt>
+                  <dd>{numberFormat.format(stats.streakBest)}</dd>
+                </div>
+              </dl>
+              <Link className="button-secondary" href="/passport">
+                {messages.home.passport}
+              </Link>
+            </section>
+          );
+        })()}
         <section aria-labelledby="journey-title">
           <h2 id="journey-title" className="section-title">
             {messages.home.journey}

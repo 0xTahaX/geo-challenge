@@ -1,5 +1,9 @@
 import { z } from "zod";
 import {
+  profileStatsSchema,
+  type ProfileStats,
+} from "../rewards/profile-stats";
+import {
   itemKeyId,
   itemStateSchema,
   tierSchema,
@@ -175,6 +179,8 @@ export const achievementUnlockSchema = z.strictObject({
 export type AchievementUnlock = z.infer<typeof achievementUnlockSchema>;
 
 export const profileBackupSchema = profileSchema.omit({ pin: true });
+export const storedProfileStatsSchema = profileStatsSchema;
+export type StoredProfileStats = ProfileStats;
 export type ProfileBackup = z.infer<typeof profileBackupSchema>;
 
 export const backupV1Schema = z
@@ -239,6 +245,21 @@ export const backupV1Schema = z
     }
   });
 export type BackupV1 = z.infer<typeof backupV1Schema>;
+export const backupV2Schema = z
+  .strictObject({
+    ...backupV1Schema.shape,
+    version: z.literal(2),
+    stats: storedProfileStatsSchema,
+  })
+  .superRefine((backup, context) => {
+    if (backup.stats.profileId !== backup.profile.id)
+      context.addIssue({
+        code: "custom",
+        path: ["stats", "profileId"],
+        message: "Stats profile mismatch.",
+      });
+  });
+export type BackupV2 = z.infer<typeof backupV2Schema>;
 
 export type StoredItemKey = ItemKey;
 export type StoredEngineItemState = ItemState;

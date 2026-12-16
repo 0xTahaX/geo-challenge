@@ -20,14 +20,17 @@ import {
   profileUpdateSchema,
   storedItemStateSchema,
   walletDeltaSchema,
+  storedProfileStatsSchema,
   type AchievementUnlock,
   type LevelResult,
   type Profile,
   type ProfileCreate,
   type ProfileUpdate,
   type StoredItemState,
+  type StoredProfileStats,
   type Wallet,
 } from "@/domain/storage/records";
+import { createDefaultProfileStats } from "@/domain/rewards/profile-stats";
 import {
   chooseBestLevelResult,
   isNewerOrEqual,
@@ -39,6 +42,7 @@ import {
   parseItemRecord,
   parseLevelResult,
   parseProfile,
+  parseStatsRecord,
   parseWallet,
   systemClock,
   uuidGenerator,
@@ -61,6 +65,7 @@ interface RawData {
   levelResults: Map<string, unknown>;
   wallets: Map<string, unknown>;
   achievements: Map<string, unknown>;
+  stats: Map<string, unknown>;
 }
 
 const newRawData = (): RawData => ({
@@ -69,7 +74,37 @@ const newRawData = (): RawData => ({
   levelResults: new Map(),
   wallets: new Map(),
   achievements: new Map(),
+  stats: new Map(),
 });
+
+function mergeStats(
+  left: StoredProfileStats,
+  incoming: StoredProfileStats,
+): StoredProfileStats {
+  const right = incoming;
+  const latest =
+    (right.lastActiveDay ?? "").localeCompare(left.lastActiveDay ?? "") >= 0
+      ? right
+      : left;
+  return storedProfileStatsSchema.parse({
+    ...latest,
+    completedLevels: Math.max(left.completedLevels, right.completedLevels),
+    answersTotal: Math.max(left.answersTotal, right.answersTotal),
+    answersCorrect: Math.max(left.answersCorrect, right.answersCorrect),
+    bestCorrectRun: Math.max(left.bestCorrectRun, right.bestCorrectRun),
+    correctRunCurrent: Math.max(
+      left.correctRunCurrent,
+      right.correctRunCurrent,
+    ),
+    noHintLevels: Math.max(left.noHintLevels, right.noHintLevels),
+    successfulDueReviews: Math.max(
+      left.successfulDueReviews,
+      right.successfulDueReviews,
+    ),
+    streakBest: Math.max(left.streakBest, right.streakBest),
+    streakCurrent: latest.streakCurrent,
+  });
+}
 
 const compoundKey = (profileId: string, key: string) =>
   JSON.stringify([profileId, key]);
@@ -199,6 +234,7 @@ class MemoryAdapters implements ProfileStore, ProgressStore {
         "levelResults",
         "wallets",
         "achievements",
+        "stats",
       ] as const) {
         const records = new Map(this.data[table]);
         for (const [key, value] of records) {
@@ -288,6 +324,25 @@ class MemoryAdapters implements ProfileStore, ProgressStore {
     });
   }
 
+  async getStats(profileId: string) {
+    return this.exclusive(() => {
+      this.requireProfile(this.data, profileId);
+      const raw = this.data.stats.get(profileId);
+      if (raw === undefined)
+        return createDefaultProfileStats(
+          profileId,
+          new Date(this.deps.clock.now()).toISOString(),
+        );
+      return (
+        parseStatsRecord(raw, profileId, this.deps.onCorruptRecord) ??
+        createDefaultProfileStats(
+          profileId,
+          new Date(this.deps.clock.now()).toISOString(),
+        )
+      );
+    });
+  }
+
   async getWallet(profileId: string): Promise<Wallet> {
     return this.exclusive(() => {
       this.requireProfile(this.data, profileId);
@@ -339,14 +394,35 @@ class MemoryAdapters implements ProfileStore, ProgressStore {
   async commitLevelCompletion(
     profileId: string,
     input: LevelCompletionCommit,
-  ): Promise<{ levelResult: LevelResult; wallet: Wallet }> {
-    const parsed: LevelCompletionCommit = {
+  ): Promise<{
+    levelResult: LevelResult;
+    wallet: Wallet;
+    stats: StoredProfileStats;
+  }> {
+    const parsed = {
       levelResult: levelResultInputSchema.parse(input.levelResult),
       itemStates: z.array(itemStateSchema).parse(input.itemStates),
       walletDelta: walletDeltaSchema.parse(input.walletDelta),
+      achievementCoins: z
+        .number()
+        .int()
+        .nonnegative()
+        .parse(input.achievementCoins ?? 0),
+      stats: storedProfileStatsSchema.parse(
+        input.stats ??
+          createDefaultProfileStats(
+            profileId,
+            new Date(this.deps.clock.now()).toISOString(),
+          ),
+      ),
+      newAchievements: z
+        .array(z.string().min(1).max(128))
+        .parse(input.newAchievements ?? []),
     };
     return this.exclusive(() => {
       this.requireProfile(this.data, profileId);
+      if (parsed.stats.profileId !== profileId)
+        throw new Error("Stats profile mismatch.");
       const nextItems = new Map(this.data.itemStates);
       for (const state of parsed.itemStates) {
         const key = compoundKey(profileId, itemKeyId(state.key));
@@ -373,25 +449,56 @@ class MemoryAdapters implements ProfileStore, ProgressStore {
       nextLevels.set(levelKey, result);
       this.deps.onCommitStage?.("after-level-result");
 
+      const newlyInsertedAchievementIds = parsed.newAchievements.filter(
+        (achievementId) =>
+          !this.safeAchievement(
+            this.data,
+            compoundKey(profileId, achievementId),
+          ),
+      );
+      const achievementCoinValue = parsed.newAchievements.length
+        ? parsed.achievementCoins / parsed.newAchievements.length
+        : 0;
+      const earnedAchievementCoins =
+        achievementCoinValue * newlyInsertedAchievementIds.length;
       const currentWallet = this.safeWallet(this.data, profileId);
       const wallet = makeWallet(profileId, this.deps, {
         ...(currentWallet ?? makeWallet(profileId, this.deps)),
         xp: (currentWallet?.xp ?? 0) + parsed.walletDelta.xp,
         coins:
           (currentWallet?.coins ?? 0) +
-          (existingLevel ? 0 : parsed.walletDelta.coins),
+          (existingLevel ? 0 : parsed.walletDelta.coins) +
+          earnedAchievementCoins,
       });
       const nextWallets = new Map(this.data.wallets);
       nextWallets.set(profileId, wallet);
       this.deps.onCommitStage?.("after-wallet");
+      const nextStats = new Map(this.data.stats).set(profileId, parsed.stats);
+      const nextAchievements = new Map(this.data.achievements);
+      for (const achievementId of newlyInsertedAchievementIds) {
+        const key = compoundKey(profileId, achievementId);
+        if (!this.safeAchievement(this.data, key))
+          nextAchievements.set(
+            key,
+            makeAchievement(
+              profileId,
+              achievementId,
+              parsed.levelResult.completedAt,
+              this.deps,
+            ),
+          );
+      }
+      this.deps.onCommitStage?.("after-rewards");
 
       this.data = {
         ...this.data,
         itemStates: nextItems,
         levelResults: nextLevels,
         wallets: nextWallets,
+        stats: nextStats,
+        achievements: nextAchievements,
       };
-      return { levelResult: result, wallet };
+      return { levelResult: result, wallet, stats: parsed.stats };
     });
   }
 
@@ -409,9 +516,18 @@ class MemoryAdapters implements ProfileStore, ProgressStore {
         })
         .parse(input.wallet),
       achievements: z.array(achievementUnlockSchema).parse(input.achievements),
+      stats: storedProfileStatsSchema.parse(
+        input.stats ??
+          createDefaultProfileStats(
+            profileId,
+            new Date(this.deps.clock.now()).toISOString(),
+          ),
+      ),
     };
     return this.exclusive(() => {
       this.requireProfile(this.data, profileId);
+      if (parsed.stats.profileId !== profileId)
+        throw new Error("Backup stats profile mismatch.");
       const items = new Map(this.data.itemStates);
       for (const incoming of parsed.itemStates) {
         if (incoming.profileId !== profileId)
@@ -468,25 +584,41 @@ class MemoryAdapters implements ProfileStore, ProgressStore {
           achievements.set(key, incoming);
       }
 
+      const nextStats = new Map(this.data.stats);
+      const rawStats = this.data.stats.get(profileId);
+      if (rawStats === undefined) nextStats.set(profileId, parsed.stats);
+      else {
+        const existingStats = parseStatsRecord(
+          rawStats,
+          profileId,
+          this.deps.onCorruptRecord,
+        );
+        if (existingStats)
+          nextStats.set(profileId, mergeStats(existingStats, parsed.stats));
+      }
       this.data = {
         ...this.data,
         itemStates: items,
         levelResults: levels,
         wallets: new Map(this.data.wallets).set(profileId, wallet),
         achievements,
+        stats: nextStats,
       };
     });
   }
 
   injectCorruptRecord(table: StorageTable, value: unknown): void {
     const key = String(
-      objectField(value, table === "wallets" ? "profileId" : "id") ??
-        `bad-${this.deps.idGenerator.generate()}`,
+      objectField(
+        value,
+        table === "wallets" || table === "stats" ? "profileId" : "id",
+      ) ?? `bad-${this.deps.idGenerator.generate()}`,
     );
     if (table === "profiles") this.data.profiles.set(key, value);
     else if (table === "wallets") this.data.wallets.set(key, value);
     else if (table === "itemStates") this.data.itemStates.set(key, value);
     else if (table === "levelResults") this.data.levelResults.set(key, value);
+    else if (table === "stats") this.data.stats.set(key, value);
     else this.data.achievements.set(key, value);
   }
 }

@@ -26,6 +26,7 @@ import { useGameContent } from "./game-content-context";
 import type { Profile } from "@/domain/storage/records";
 import { useStores } from "./stores-context";
 import { messages } from "./messages";
+import { ACHIEVEMENTS } from "@/domain/rewards";
 
 function randomSeed() {
   const seed = new Uint32Array(1);
@@ -51,6 +52,10 @@ export function PlayLevelScreen() {
   const [leaving, setLeaving] = useState(false);
   const [loadFailed, setLoadFailed] = useState(false);
   const [finalResult, setFinalResult] = useState<LevelResult | null>(null);
+  const [completion, setCompletion] = useState<Awaited<
+    ReturnType<typeof completeLevel>
+  > | null>(null);
+  const numberFormat = useMemo(() => new Intl.NumberFormat("fa"), []);
   const [commitStatus, setCommitStatus] = useState<
     "pending" | "saving" | "saved" | "error"
   >("pending");
@@ -147,10 +152,11 @@ export function PlayLevelScreen() {
     saving.current = true;
     setCommitStatus("saving");
     try {
-      await completeLevel(
+      const saved = await completeLevel(
         { profileId, levelId: params.levelId, result },
         { progressStore: stores.progress, clock: { now: () => Date.now() } },
       );
+      setCompletion(saved);
       setCommitStatus("saved");
     } catch {
       setCommitStatus("error");
@@ -428,7 +434,7 @@ export function PlayLevelScreen() {
           >
             <p
               className="result-stars"
-              aria-label={`${finalResult.stars} ${messages.play.stars}`}
+              aria-label={`${numberFormat.format(finalResult.stars)} ${messages.play.stars}`}
             >
               {"★".repeat(finalResult.stars)}
               {"☆".repeat(3 - finalResult.stars)}
@@ -436,13 +442,41 @@ export function PlayLevelScreen() {
             <dl className="result-grid">
               <div>
                 <dt>{messages.play.accuracy}</dt>
-                <dd>{Math.round(finalResult.accuracy * 100)}٪</dd>
+                <dd>
+                  {numberFormat.format(Math.round(finalResult.accuracy * 100))}٪
+                </dd>
               </div>
               <div>
                 <dt>{messages.play.xpEarned}</dt>
-                <dd>{finalResult.xp}</dd>
+                <dd>{numberFormat.format(finalResult.xp)}</dd>
               </div>
             </dl>
+            {completion ? (
+              <section
+                className="completion-rewards"
+                aria-label={messages.home.achievements}
+              >
+                {completion.titleBefore !== completion.titleAfter ? (
+                  <h2>{messages.home.titleUpgrade(completion.titleAfter)}</h2>
+                ) : null}
+                <p>
+                  {messages.home.coinsEarned(
+                    numberFormat.format(completion.coinsEarned),
+                  )}
+                </p>
+                {completion.newAchievements.length ? (
+                  <ul className="new-achievements">
+                    {ACHIEVEMENTS.filter(({ id }) =>
+                      completion.newAchievements.includes(id),
+                    ).map((achievement) => (
+                      <li key={achievement.id}>
+                        {messages.achievements[achievement.id].title}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+              </section>
+            ) : null}
             <p role={commitStatus === "error" ? "alert" : "status"}>
               {commitStatus === "error"
                 ? messages.play.commitError

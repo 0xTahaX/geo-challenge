@@ -4,10 +4,12 @@ import type { ProfileStore } from "@/domain/ports/profile-store";
 import type { ProgressStore } from "@/domain/ports/progress-store";
 import {
   backupV1Schema,
+  backupV2Schema,
   profileBackupSchema,
-  type BackupV1,
+  type BackupV2,
 } from "@/domain/storage/records";
 import { STORAGE_USE_CASE_CONFIG } from "./config";
+import { createDefaultProfileStats } from "@/domain/rewards/profile-stats";
 
 export class BackupImportError extends Error {
   constructor(message: string) {
@@ -37,14 +39,16 @@ export async function exportBackup(
 ): Promise<string> {
   const profile = await dependencies.profileStore.get(profileId);
   if (!profile) throw new Error(`Profile not found: ${profileId}`);
-  const [itemStates, levelResults, wallet, achievements] = await Promise.all([
-    dependencies.progressStore.getItemStates(profileId),
-    dependencies.progressStore.getLevelResults(profileId),
-    dependencies.progressStore.getWallet(profileId),
-    dependencies.progressStore.getUnlockedAchievements(profileId),
-  ]);
-  const backup: BackupV1 = backupV1Schema.parse({
-    version: 1,
+  const [itemStates, levelResults, wallet, achievements, stats] =
+    await Promise.all([
+      dependencies.progressStore.getItemStates(profileId),
+      dependencies.progressStore.getLevelResults(profileId),
+      dependencies.progressStore.getWallet(profileId),
+      dependencies.progressStore.getUnlockedAchievements(profileId),
+      dependencies.progressStore.getStats(profileId),
+    ]);
+  const backup: BackupV2 = backupV2Schema.parse({
+    version: 2,
     profile: profileBackupSchema.parse({
       id: profile.id,
       nickname: profile.nickname,
@@ -59,6 +63,7 @@ export async function exportBackup(
     levelResults,
     wallet,
     achievements,
+    stats,
     exportedAt: new Date(dependencies.clock.now()).toISOString(),
   });
   const json = JSON.stringify(backup);
@@ -66,7 +71,7 @@ export async function exportBackup(
   return json;
 }
 
-function parseBackupJson(json: string): BackupV1 {
+function parseBackupJson(json: string): BackupV2 {
   assertJsonSize(json);
   let input: unknown;
   try {
@@ -74,10 +79,19 @@ function parseBackupJson(json: string): BackupV1 {
   } catch {
     throw new BackupImportError("Backup is not valid JSON.");
   }
-  const parsed = backupV1Schema.safeParse(input);
-  if (!parsed.success)
+  const current = backupV2Schema.safeParse(input);
+  if (current.success) return current.data;
+  const legacy = backupV1Schema.safeParse(input);
+  if (!legacy.success)
     throw new BackupImportError("Backup failed schema validation.");
-  return parsed.data;
+  return backupV2Schema.parse({
+    ...legacy.data,
+    version: 2,
+    stats: createDefaultProfileStats(
+      legacy.data.profile.id,
+      legacy.data.exportedAt,
+    ),
+  });
 }
 
 export async function importBackup(
@@ -106,6 +120,7 @@ export async function importBackup(
     levelResults: backup.levelResults,
     wallet: { xp: backup.wallet.xp, coins: backup.wallet.coins },
     achievements: backup.achievements,
+    stats: backup.stats,
   });
 }
 
