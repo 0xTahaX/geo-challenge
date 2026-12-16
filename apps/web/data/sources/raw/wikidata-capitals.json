@@ -1,0 +1,1319 @@
+{
+  "head" : {
+    "vars" : [ "alpha2", "capital", "capitalFa", "capitalEn" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5838"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kabul"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کابل"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3897"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luanda"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "لوآندا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1486"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Buenos Aires"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بوئنوس آیرس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1741"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vienna"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "وین"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3114"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Canberra"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کانبرا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2844"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brasília"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "برازیلیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1930"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ottawa"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اتاوا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q70"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bern"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "برن"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2887"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Santiago"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سانتیاگو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q956"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Beijing"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پکن"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2841"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bogotá"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بوگوتا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3070"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "San José"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سان خوزه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1563"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Havana"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "هاوانا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CU"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Berlin"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "برلین"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3561"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Algiers"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "الجزیره"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2900"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Quito"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کیتو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EC"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cairo"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "قاهره"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Madrid"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مادرید"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3624"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Addis Ababa"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آدیس آبابا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38807"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Suva"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سووا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FJ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q90"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paris"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پاریس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q84"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "London"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "لندن"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3761"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Accra"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آکرا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GH"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1524"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Athens"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آتن"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1555"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Guatemala City"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "گواتمالاسیتی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1781"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Budapest"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بوداپست"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3630"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jakarta"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "جاکارتا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q987"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "New Delhi"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "دهلی نو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1530"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Baghdad"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بغداد"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3616"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tehran"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "تهران"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q220"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rome"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "رم"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34692"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kingston"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کینگستون"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JM"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1490"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tokyo"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "توکیو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3870"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nairobi"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "نایروبی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8684"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Seoul"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سئول"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1520"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Astana"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آستانه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3579"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tripoli"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "طرابلس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3551"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rabat"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "رباط"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3915"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Antananarivo"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آنتاناناریوو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MG"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23430"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ulaanbaatar"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اولانباتور"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MN"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1489"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mexico City"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مکزیکو سیتی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3787"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abuja"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آبوجا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q585"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Oslo"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اسلو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3037"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kathmandu"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کاتماندو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NP"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23661"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wellington"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ولینگتون"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NZ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3826"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Muscat"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مسقط"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3306"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Panama City"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پاناماسیتی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2868"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lima"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "لیما"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36526"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Port Moresby"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پورت مورسبی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1362"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Islamabad"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اسلامآباد"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q270"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Warsaw"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ورشو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q597"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lisbon"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "لیسبون"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PT"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2933"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Asunción"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آسونسیون"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19660"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bucharest"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بخارست"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q649"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moscow"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مسکو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3692"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Riyadh"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ریاض"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1963"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Khartoum"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "خارطوم"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1754"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stockholm"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "استکهلم"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3718"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dakar"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "داکار"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1861"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bangkok"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بانکوک"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3572"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tunis"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "تونس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TN"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3640"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ankara"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آنکارا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3866"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dodoma"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "دودوما"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1899"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kyiv"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کییف"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Washington, D.C."
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "واشینگتن، دی. سی."
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1335"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Montevideo"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مونتهویدئو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UY"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q269"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tashkent"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "تاشکند"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1533"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Caracas"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کاراکاس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      }
+    }, {
+      "capital" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1858"
+      },
+      "capitalEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hanoi"
+      },
+      "capitalFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "هانوی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      }
+    } ]
+  }
+}

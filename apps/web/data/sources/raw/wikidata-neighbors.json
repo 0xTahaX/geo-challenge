@@ -1,0 +1,3770 @@
+{
+  "head" : {
+    "vars" : [ "alpha2", "neighborAlpha2" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TJ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ZM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TJ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ML"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EC"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EC"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DJ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ER"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FJ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "HN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SV"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "HR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "JO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "QA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JM"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BJ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ST"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NP"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "YE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PT"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LV"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "JO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "QA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "YE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ER"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "EE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LV"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ML"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RW"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "UG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "ZM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "SK"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "HT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KI"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "WS"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UY"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KG"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TJ"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DM"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "DO"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GD"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "GY"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "NL"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "TT"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "VC"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "KH"
+      }
+    }, {
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      },
+      "neighborAlpha2" : {
+        "type" : "literal",
+        "value" : "LA"
+      }
+    } ]
+  }
+}
