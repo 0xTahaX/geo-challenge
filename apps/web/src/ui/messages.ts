@@ -101,7 +101,8 @@ export const messages = {
     doneTitle: "پروفایل آماده است!",
     doneDescription: "حالا می‌توانی آن را از فهرست انتخاب کنی.",
     chooseProfile: "رفتن به فهرست پروفایل‌ها",
-    avatarLabel: (index: number) => `آواتار ${index}`,
+    avatarLabel: (index: number) =>
+      `آواتار ${new Intl.NumberFormat("fa-IR").format(index)}`,
   },
   home: {
     title: "خانهٔ بازی",
