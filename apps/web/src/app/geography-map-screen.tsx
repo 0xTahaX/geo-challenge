@@ -3,6 +3,7 @@
 import { useCallback } from "react";
 import { prepareWorldMapFeatures } from "@/application/geography/map-features";
 import { loadLegacyCountryReference } from "@/infrastructure/geography/legacy-country-reference";
+import { loadMapInclusionList } from "@/infrastructure/geography/map-inclusion-list";
 import { loadWorldAtlasTopology } from "@/infrastructure/geography/world-atlas-topology";
 import { GameMap } from "@/ui/game-map";
 import { messages } from "@/ui/messages";
@@ -13,7 +14,11 @@ export function GeographyMapScreen() {
       loadWorldAtlasTopology(),
       Promise.resolve(loadLegacyCountryReference()),
     ]);
-    return prepareWorldMapFeatures(rawFeatures, countryRecords);
+    return prepareWorldMapFeatures(
+      rawFeatures,
+      countryRecords,
+      loadMapInclusionList(),
+    );
   }, []);
 
   return (

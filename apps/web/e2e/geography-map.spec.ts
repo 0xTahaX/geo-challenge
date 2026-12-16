@@ -54,11 +54,14 @@ async function expectMapReady(page: Page) {
   await expect(iranButton).toBeVisible();
 }
 
-test("renders the map, highlights hover, and selects a country by pointer", async ({
+test("renders only the DRAFT inclusion-list geometries and selects by pointer", async ({
   page,
 }) => {
   await page.goto("/");
   await expectMapReady(page);
+  const mapSvg = page.locator('svg[id$="-svg"]');
+  await expect(mapSvg.locator("path")).toHaveCount(174);
+  await expect(mapSvg.locator("path:not([data-map-id])")).toHaveCount(0);
 
   const iran = page.getByRole("button", { name: "ایران" });
   const defaultFill = await iran.evaluate(
