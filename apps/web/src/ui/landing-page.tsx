@@ -1,9 +1,4 @@
-const foundationChecks = [
-  "Next.js App Router",
-  "چیدمان راست‌به‌چپ",
-  "فونت وزیرمتن",
-  "Tailwind CSS",
-];
+import { messages } from "@/ui/messages";
 
 export function LandingPage() {
   return (
@@ -13,28 +8,27 @@ export function LandingPage() {
         className="border-geo-ink/10 bg-geo-paper shadow-geo-ink/5 mx-auto w-full max-w-3xl rounded-3xl border p-6 shadow-xl sm:p-10 md:p-14"
       >
         <p className="bg-geo-sea text-geo-ink mb-5 inline-flex rounded-full px-4 py-2 text-sm font-semibold">
-          مرحلهٔ صفر · زیرساخت وب
+          {messages.landing.phase}
         </p>
         <h1
           id="page-title"
           dir="ltr"
           className="text-geo-teal text-4xl font-extrabold tracking-tight sm:text-5xl"
         >
-          Geo Challenge
+          {messages.screen.brand}
         </h1>
         <h2 className="mt-6 text-2xl leading-relaxed font-bold sm:text-3xl">
-          پایهٔ تازهٔ پروژه آماده است
+          {messages.landing.heading}
         </h2>
         <p className="text-geo-ink/75 mt-4 max-w-2xl text-base leading-8 sm:text-lg">
-          این برنامه در پوشه‌ای جدا از نسخهٔ مرجع ساخته شده است. فعلاً هیچ قابلیت
-          بازی، حساب کاربری یا اتصال پایگاه داده‌ای در آن پیاده‌سازی نشده است.
+          {messages.landing.introduction}
         </p>
 
         <ul
           className="mt-8 grid gap-3 sm:grid-cols-2"
-          aria-label="بررسی‌های زیرساخت"
+          aria-label={messages.landing.checksLabel}
         >
-          {foundationChecks.map((check) => (
+          {messages.landing.foundationChecks.map((check) => (
             <li
               key={check}
               className="bg-geo-background flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold sm:text-base"

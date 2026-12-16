@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { messages } from "@/ui/messages";
 
 export const metadata: Metadata = {
-  title: "Geo Challenge",
-  description: "زیرساخت تازهٔ Geo Challenge",
+  title: messages.metadata.title,
+  description: messages.metadata.description,
 };
 
 export default function RootLayout({

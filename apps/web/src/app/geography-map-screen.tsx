@@ -5,6 +5,7 @@ import { prepareWorldMapFeatures } from "@/application/geography/map-features";
 import { loadLegacyCountryReference } from "@/infrastructure/geography/legacy-country-reference";
 import { loadWorldAtlasTopology } from "@/infrastructure/geography/world-atlas-topology";
 import { GameMap } from "@/ui/game-map";
+import { messages } from "@/ui/messages";
 
 export function GeographyMapScreen() {
   const loadFeatures = useCallback(async () => {
@@ -20,14 +21,13 @@ export function GeographyMapScreen() {
       <div className="mx-auto max-w-6xl">
         <header className="bg-geo-ink mb-6 rounded-3xl px-5 py-6 text-white sm:px-8 sm:py-8">
           <p className="text-geo-sun text-sm font-semibold">
-            مرحلهٔ یک · پایهٔ جغرافیا
+            {messages.screen.phase}
           </p>
           <h1 dir="ltr" className="mt-2 text-3xl font-extrabold sm:text-4xl">
-            Geo Challenge
+            {messages.screen.brand}
           </h1>
           <p className="mt-4 max-w-3xl leading-8 text-white/85">
-            نقشهٔ محلی جهان آماده است. اطلاعات واردشده از نسخهٔ مرجع برای نمایش و
-            اتصال شناسه‌هاست و تا بررسی منبع معتبر، تأییدشده محسوب نمی‌شود.
+            {messages.screen.introduction}
           </p>
         </header>
 
@@ -37,13 +37,10 @@ export function GeographyMapScreen() {
         >
           <div className="mb-4">
             <h2 id="map-heading" className="text-xl font-bold sm:text-2xl">
-              کاوش نقشهٔ جهان
+              {messages.screen.heading}
             </h2>
             <p className="text-geo-ink/75 mt-2 text-sm leading-7">
-              شناسه‌های نقشه از کد عددی ISO 3166-1 به رکوردهای موجود متصل
-              می‌شوند؛ کشورهایی که هنوز رکورد ندارند فقط با نام منبع نقشه شناخته
-              می‌شوند. نمایش مرزها بازتاب منبع داده است و تصمیم یا موضع سیاسی
-              پروژه دربارهٔ مرزها نیست.
+              {messages.screen.mapExplanation}
             </p>
           </div>
           <GameMap loadFeatures={loadFeatures} />
