@@ -87,6 +87,34 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
       ).toBeVisible();
     }
   }
+  const persistedAttempts = await page.evaluate(
+    () =>
+      new Promise<{ failures: number; lockedUntil: string | null }>(
+        (resolve, reject) => {
+          const openRequest = indexedDB.open("geo-challenge-v1");
+          openRequest.onerror = () => reject(openRequest.error);
+          openRequest.onsuccess = () => {
+            const database = openRequest.result;
+            const readRequest = database
+              .transaction("profiles", "readonly")
+              .objectStore("profiles")
+              .getAll();
+            readRequest.onerror = () => reject(readRequest.error);
+            readRequest.onsuccess = () => {
+              const profiles = readRequest.result as Array<{
+                pinAttempts: { failures: number; lockedUntil: string | null };
+              }>;
+              database.close();
+              const attempts = profiles[0]?.pinAttempts;
+              if (attempts) resolve(attempts);
+              else reject(new Error("Profile lockout state was not persisted"));
+            };
+          };
+        },
+      ),
+  );
+  expect(persistedAttempts.failures).toBe(5);
+  expect(persistedAttempts.lockedUntil).not.toBeNull();
   await expect(page.locator("#pin-feedback")).toContainText(/زمان باقی‌مانده/u);
   await expectNoSevereAxe(page);
   await page.clock.fastForward(30_100);
