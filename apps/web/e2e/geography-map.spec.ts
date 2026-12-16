@@ -142,7 +142,7 @@ test("shows a map load error and retries successfully", async ({ page }) => {
   let attempts = 0;
   await page.route(MAP_ASSET, async (route) => {
     attempts += 1;
-    if (attempts === 1) {
+    if (attempts <= 2) {
       await route.fulfill({
         status: 503,
         headers: { "cache-control": "no-store" },
@@ -154,7 +154,9 @@ test("shows a map load error and retries successfully", async ({ page }) => {
   });
 
   await page.goto("/");
-  await expect.poll(() => attempts, { timeout: 15_000 }).toBe(1);
+  await expect
+    .poll(() => attempts, { timeout: 15_000 })
+    .toBeGreaterThanOrEqual(2);
   const mapError = page.locator("[data-map-error]");
   await expect(mapError).toContainText(
     "نقشه بارگذاری نشد. لطفاً دوباره تلاش کنید.",

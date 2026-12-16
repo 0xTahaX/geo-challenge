@@ -89,44 +89,6 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
     };
   }, [loadFeatures, retry]);
 
-  useEffect(() => {
-    function onPointerMove(event: PointerEvent) {
-      const start = dragStart.current;
-      if (!start || start.pointerId !== event.pointerId) return;
-      const svg = document.getElementById(`${id}-svg`);
-      const bounds = svg?.getBoundingClientRect();
-      if (!bounds || bounds.width === 0 || bounds.height === 0) return;
-
-      const dx = ((event.clientX - start.x) * WIDTH) / bounds.width;
-      const dy = ((event.clientY - start.y) * HEIGHT) / bounds.height;
-      if (Math.hypot(dx, dy) > 5) start.moved = true;
-      if (start.moved) {
-        setView({ ...start.view, x: start.view.x + dx, y: start.view.y + dy });
-      }
-    }
-
-    function onPointerUp(event: PointerEvent) {
-      const start = dragStart.current;
-      if (!start || start.pointerId !== event.pointerId) return;
-      if (start.moved) {
-        suppressNextClick.current = true;
-        window.setTimeout(() => {
-          suppressNextClick.current = false;
-        }, 0);
-      }
-      dragStart.current = null;
-    }
-
-    window.addEventListener("pointermove", onPointerMove);
-    window.addEventListener("pointerup", onPointerUp);
-    window.addEventListener("pointercancel", onPointerUp);
-    return () => {
-      window.removeEventListener("pointermove", onPointerMove);
-      window.removeEventListener("pointerup", onPointerUp);
-      window.removeEventListener("pointercancel", onPointerUp);
-    };
-  }, [id]);
-
   const collection = useMemo<FeatureCollection>(
     () => ({
       type: "FeatureCollection",
@@ -183,6 +145,7 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
 
   function startPan(event: React.PointerEvent<SVGSVGElement>) {
     if (event.button !== 0 && event.pointerType !== "touch") return;
+    event.currentTarget.setPointerCapture(event.pointerId);
     dragStart.current = {
       pointerId: event.pointerId,
       x: event.clientX,
@@ -190,6 +153,32 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
       view: viewRef.current,
       moved: false,
     };
+  }
+
+  function movePan(event: React.PointerEvent<SVGSVGElement>) {
+    const start = dragStart.current;
+    if (!start || start.pointerId !== event.pointerId) return;
+    const bounds = event.currentTarget.getBoundingClientRect();
+    if (bounds.width === 0 || bounds.height === 0) return;
+
+    const dx = ((event.clientX - start.x) * WIDTH) / bounds.width;
+    const dy = ((event.clientY - start.y) * HEIGHT) / bounds.height;
+    if (Math.hypot(dx, dy) > 5) start.moved = true;
+    if (start.moved) {
+      setView({ ...start.view, x: start.view.x + dx, y: start.view.y + dy });
+    }
+  }
+
+  function finishPan(event: React.PointerEvent<SVGSVGElement>) {
+    const start = dragStart.current;
+    if (!start || start.pointerId !== event.pointerId) return;
+    if (start.moved) {
+      suppressNextClick.current = true;
+      window.setTimeout(() => {
+        suppressNextClick.current = false;
+      }, 0);
+    }
+    dragStart.current = null;
   }
 
   function chooseFromPointer(feature: PreparedWorldMapFeature) {
@@ -244,6 +233,9 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
               className="block h-auto w-full touch-none select-none"
               aria-labelledby={`${id}-title ${id}-description`}
               onPointerDown={startPan}
+              onPointerMove={movePan}
+              onPointerUp={finishPan}
+              onPointerCancel={finishPan}
               onWheel={(event) => {
                 event.preventDefault();
                 zoom(event.deltaY < 0 ? 1.2 : 1 / 1.2);
