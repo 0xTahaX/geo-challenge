@@ -1,3 +1,84 @@
 {
-  "files": []
+  "files": [
+    {
+      "sourceName": "UN Statistics Division M49 overview page (raw HTML; parsing deferred)",
+      "file": "un-m49-overview.html",
+      "url": "https://unstats.un.org/unsd/methodology/m49/",
+      "retrievedAt": "2026-12-16T17:01:33.790Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://www.un.org/en/about-us/terms-of-use",
+      "sha256": "4d5cabcb10ad9ef184553b5e64c0a34ba8deeb20dab2e02cd0be3599b93bb01d",
+      "byteSize": 2051368
+    },
+    {
+      "sourceName": "United Nations terms of use (license evidence)",
+      "file": "un-terms-of-use.html",
+      "url": "https://www.un.org/en/about-us/terms-of-use",
+      "retrievedAt": "2026-12-16T17:01:33.954Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://www.un.org/en/about-us/terms-of-use",
+      "sha256": "5d6f705e4030dff8a4ab7f907f22c11a767be13facc8db9b0199c0ac9b504709",
+      "byteSize": 94168
+    },
+    {
+      "sourceName": "Wikidata Query Service",
+      "file": "wikidata-capitals.json",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX%20wdt%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fqualifier%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0A%0ASELECT%20%3Falpha2%20%3Fcapital%20%3FcapitalFa%20%3FcapitalEn%20WHERE%20%7B%0A%20%20VALUES%20%3FscopeAlpha2%20%7B%20%22AF%22%20%22AO%22%20%22AR%22%20%22AT%22%20%22AU%22%20%22BR%22%20%22CA%22%20%22CH%22%20%22CL%22%20%22CN%22%20%22CO%22%20%22CR%22%20%22CU%22%20%22DE%22%20%22DZ%22%20%22EC%22%20%22EG%22%20%22ES%22%20%22ET%22%20%22FJ%22%20%22FR%22%20%22GB%22%20%22GH%22%20%22GR%22%20%22GT%22%20%22HU%22%20%22ID%22%20%22IN%22%20%22IQ%22%20%22IR%22%20%22IT%22%20%22JM%22%20%22JP%22%20%22KE%22%20%22KR%22%20%22KZ%22%20%22LY%22%20%22MA%22%20%22MG%22%20%22MN%22%20%22MX%22%20%22NG%22%20%22NO%22%20%22NP%22%20%22NZ%22%20%22OM%22%20%22PA%22%20%22PE%22%20%22PG%22%20%22PK%22%20%22PL%22%20%22PT%22%20%22PY%22%20%22RO%22%20%22RU%22%20%22SA%22%20%22SD%22%20%22SE%22%20%22SN%22%20%22TH%22%20%22TN%22%20%22TR%22%20%22TZ%22%20%22UA%22%20%22US%22%20%22UY%22%20%22UZ%22%20%22VE%22%20%22VN%22%20%7D%0A%20%20%3Fcountry%20p%3AP297%20%3Falpha2Statement%20%3B%20wdt%3AP36%20%3Fcapital%20.%0A%20%20%3Falpha2Statement%20ps%3AP297%20%3Falpha2%20.%0A%20%20FILTER(%3Falpha2%20%3D%20%3FscopeAlpha2)%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Falpha2Statement%20pq%3AP582%20%3Falpha2EndTime%20.%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fcountry%20wdt%3AP576%20%3FdissolvedAt%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fcapital%20rdfs%3Alabel%20%3FcapitalFa%20.%20FILTER(LANG(%3FcapitalFa)%20%3D%20%22fa%22)%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fcapital%20rdfs%3Alabel%20%3FcapitalEn%20.%20FILTER(LANG(%3FcapitalEn)%20%3D%20%22en%22)%20%7D%0A%7D%0AORDER%20BY%20%3Falpha2%20%3Fcapital%0A&format=json",
+      "queryFile": "capitals.sparql",
+      "retrievedAt": "2026-12-16T17:01:48.229Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "sha256": "017941e231ce72f67a7d2958887bd302d634b3fe8d923303e621fda4efe3a4b2",
+      "byteSize": 29830
+    },
+    {
+      "sourceName": "Wikidata Query Service",
+      "file": "wikidata-identifiers-labels.json",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX%20wd%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX%20wdt%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fqualifier%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0A%0ASELECT%20%3Fitem%20%3Falpha2%20%3Falpha3%20%3Fnumeric%20%3FlabelFa%20%3FlabelEn%20WHERE%20%7B%0A%20%20VALUES%20%3FscopeAlpha2%20%7B%20%22AF%22%20%22AO%22%20%22AR%22%20%22AT%22%20%22AU%22%20%22BR%22%20%22CA%22%20%22CH%22%20%22CL%22%20%22CN%22%20%22CO%22%20%22CR%22%20%22CU%22%20%22DE%22%20%22DZ%22%20%22EC%22%20%22EG%22%20%22ES%22%20%22ET%22%20%22FJ%22%20%22FR%22%20%22GB%22%20%22GH%22%20%22GR%22%20%22GT%22%20%22HU%22%20%22ID%22%20%22IN%22%20%22IQ%22%20%22IR%22%20%22IT%22%20%22JM%22%20%22JP%22%20%22KE%22%20%22KR%22%20%22KZ%22%20%22LY%22%20%22MA%22%20%22MG%22%20%22MN%22%20%22MX%22%20%22NG%22%20%22NO%22%20%22NP%22%20%22NZ%22%20%22OM%22%20%22PA%22%20%22PE%22%20%22PG%22%20%22PK%22%20%22PL%22%20%22PT%22%20%22PY%22%20%22RO%22%20%22RU%22%20%22SA%22%20%22SD%22%20%22SE%22%20%22SN%22%20%22TH%22%20%22TN%22%20%22TR%22%20%22TZ%22%20%22UA%22%20%22US%22%20%22UY%22%20%22UZ%22%20%22VE%22%20%22VN%22%20%7D%0A%20%20%3Fitem%20p%3AP297%20%3Falpha2Statement%20.%0A%20%20%3Falpha2Statement%20ps%3AP297%20%3Falpha2%20.%0A%20%20FILTER(%3Falpha2%20%3D%20%3FscopeAlpha2)%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Falpha2Statement%20pq%3AP582%20%3Falpha2EndTime%20.%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fitem%20wdt%3AP576%20%3FdissolvedAt%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP298%20%3Falpha3%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP299%20%3Fnumeric%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20rdfs%3Alabel%20%3FlabelFa%20.%20FILTER(LANG(%3FlabelFa)%20%3D%20%22fa%22)%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20rdfs%3Alabel%20%3FlabelEn%20.%20FILTER(LANG(%3FlabelEn)%20%3D%20%22en%22)%20%7D%0A%7D%0AORDER%20BY%20%3Falpha2%0A&format=json",
+      "queryFile": "identifiers-labels.sparql",
+      "retrievedAt": "2026-12-16T17:01:42.890Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "sha256": "b456c917193a18175dd74b24b8be8503aff751dc8ce6b018af5e0d8ac036e50e",
+      "byteSize": 40452
+    },
+    {
+      "sourceName": "Wikidata licensing page (license evidence)",
+      "file": "wikidata-license.html",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "retrievedAt": "2026-12-16T17:01:34.013Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "sha256": "de702cb91057fd65c0170009da5ed5601a3d8dbaabc2ca64f8d40b071290530a",
+      "byteSize": 66259
+    },
+    {
+      "sourceName": "Wikidata Query Service",
+      "file": "wikidata-neighbors.json",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX%20wdt%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fqualifier%2F%3E%0A%0ASELECT%20%3Falpha2%20%3FneighborAlpha2%20WHERE%20%7B%0A%20%20VALUES%20%3FscopeAlpha2%20%7B%20%22AF%22%20%22AO%22%20%22AR%22%20%22AT%22%20%22AU%22%20%22BR%22%20%22CA%22%20%22CH%22%20%22CL%22%20%22CN%22%20%22CO%22%20%22CR%22%20%22CU%22%20%22DE%22%20%22DZ%22%20%22EC%22%20%22EG%22%20%22ES%22%20%22ET%22%20%22FJ%22%20%22FR%22%20%22GB%22%20%22GH%22%20%22GR%22%20%22GT%22%20%22HU%22%20%22ID%22%20%22IN%22%20%22IQ%22%20%22IR%22%20%22IT%22%20%22JM%22%20%22JP%22%20%22KE%22%20%22KR%22%20%22KZ%22%20%22LY%22%20%22MA%22%20%22MG%22%20%22MN%22%20%22MX%22%20%22NG%22%20%22NO%22%20%22NP%22%20%22NZ%22%20%22OM%22%20%22PA%22%20%22PE%22%20%22PG%22%20%22PK%22%20%22PL%22%20%22PT%22%20%22PY%22%20%22RO%22%20%22RU%22%20%22SA%22%20%22SD%22%20%22SE%22%20%22SN%22%20%22TH%22%20%22TN%22%20%22TR%22%20%22TZ%22%20%22UA%22%20%22US%22%20%22UY%22%20%22UZ%22%20%22VE%22%20%22VN%22%20%7D%0A%20%20%3Fcountry%20p%3AP297%20%3Falpha2Statement%20%3B%20p%3AP47%20%3FneighborStatement%20.%0A%20%20%3FneighborStatement%20ps%3AP47%20%3Fneighbor%20.%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3FneighborStatement%20pq%3AP582%20%3FborderEndTime%20.%20%7D%0A%20%20%3Falpha2Statement%20ps%3AP297%20%3Falpha2%20.%0A%20%20FILTER(%3Falpha2%20%3D%20%3FscopeAlpha2)%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Falpha2Statement%20pq%3AP582%20%3Falpha2EndTime%20.%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fcountry%20wdt%3AP576%20%3FdissolvedAt%20.%20%7D%0A%20%20%3Fneighbor%20p%3AP297%20%3FneighborAlpha2Statement%20.%0A%20%20%3FneighborAlpha2Statement%20ps%3AP297%20%3FneighborAlpha2%20.%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3FneighborAlpha2Statement%20pq%3AP582%20%3FneighborAlpha2EndTime%20.%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fneighbor%20wdt%3AP576%20%3FneighborDissolvedAt%20.%20%7D%0A%7D%0AORDER%20BY%20%3Falpha2%20%3FneighborAlpha2%0A&format=json",
+      "queryFile": "neighbors.sparql",
+      "retrievedAt": "2026-12-16T17:01:53.830Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "sha256": "b600d34571bb68f71c752cb966976759788cfc6f7009d81aeb5bfdd11edc16ab",
+      "byteSize": 72837
+    },
+    {
+      "sourceName": "Wikimedia Foundation terms of use (terms evidence)",
+      "file": "wikimedia-terms-of-use.html",
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "retrievedAt": "2026-12-16T17:01:34.122Z",
+      "httpStatus": 200,
+      "license": "unknown",
+      "licenseUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "sha256": "c8aac9053878aac1d127578275c85542479a6ed2238caa29c09b51f945fe6e4f",
+      "byteSize": 153111
+    }
+  ]
 }

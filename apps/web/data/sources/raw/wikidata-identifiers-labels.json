@@ -1,0 +1,1871 @@
+{
+  "head" : {
+    "vars" : [ "item", "alpha2", "alpha3", "numeric", "labelFa", "labelEn" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q889"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Afghanistan"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "افغانستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "AFG"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "004"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q916"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Angola"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آنگولا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "AGO"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "024"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q414"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Argentina"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آرژانتین"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "ARG"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "032"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Austria"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اتریش"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "AUT"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "040"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q408"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Australia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "استرالیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "AUS"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "036"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brazil"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "برزیل"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "076"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Canada"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کانادا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CA"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "CAN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "124"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Switzerland"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سوئیس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "CHE"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "756"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q298"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chile"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "شیلی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CL"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "CHL"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "152"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "People's Republic of China"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "جمهوری خلق چین"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "CHN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "156"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Colombia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کلمبیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "COL"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "170"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q800"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Costa Rica"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کاستاریکا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "CRI"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "188"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cuba"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کوبا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "CU"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "CUB"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "192"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Germany"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "آلمان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "DEU"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "276"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Algeria"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "الجزایر"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "DZA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "012"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q736"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ecuador"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اکوادور"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EC"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "ECU"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "218"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Egypt"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مصر"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "EG"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "EGY"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "818"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Spain"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اسپانیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "724"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ethiopia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اتیوپی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "ETH"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "231"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q712"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fiji"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "فیجی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FJ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "FJI"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "242"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "France"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "فرانسه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "250"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q145"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United Kingdom"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "بریتانیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "GBR"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "826"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ghana"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "غنا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GH"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "GHA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "288"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Greece"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "یونان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "GRC"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "300"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q774"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Guatemala"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "گواتمالا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "GT"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "GTM"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "320"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hungary"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مجارستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "HUN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "348"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q252"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Indonesia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اندونزی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "IDN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "360"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q668"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "India"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "هند"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "IND"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "356"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q796"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Iraq"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "عراق"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "IRQ"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "368"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q794"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Iran"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ایران"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "IRN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "364"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Italy"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ایتالیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "ITA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "380"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q766"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jamaica"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "جامائیکا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JM"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "JAM"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "388"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Japan"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ژاپن"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "JPN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "392"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kenya"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کنیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "KEN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "404"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q884"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "South Korea"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "کره جنوبی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "410"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q232"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kazakhstan"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "قزاقستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "KAZ"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "398"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1016"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Libya"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "لیبی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "LBY"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "434"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1028"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Morocco"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مراکش"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MA"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "MAR"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "504"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1019"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Madagascar"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ماداگاسکار"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MG"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "MDG"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "450"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q711"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mongolia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مغولستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MN"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "MNG"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "496"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mexico"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "مکزیک"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "MX"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "MEX"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "484"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1033"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nigeria"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "نیجریه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "NGA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "566"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Norway"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "نروژ"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "NOR"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "578"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q837"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nepal"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "نپال"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NP"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "NPL"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "524"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q664"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "New Zealand"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "نیوزیلند"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "NZ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "NZL"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "554"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Oman"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "عمان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "OM"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "OMN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "512"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q804"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Panama"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پاناما"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PA"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "PAN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "591"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q419"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peru"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پرو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "PER"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "604"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q691"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Papua New Guinea"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پاپوآ گینه نو"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PG"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "PNG"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "598"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q843"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pakistan"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پاکستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PK"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "PAK"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "586"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Poland"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "لهستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "POL"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "616"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Portugal"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پرتغال"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PT"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "PRT"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "620"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q733"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paraguay"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "پاراگوئه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "PY"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "PRY"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "600"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q218"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Romania"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "رومانی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "ROU"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "642"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q159"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Russia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "روسیه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "RUS"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "643"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q851"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Saudi Arabia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "عربستان سعودی"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "SAU"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "682"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1049"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sudan"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سودان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "SDN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "729"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sweden"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سوئد"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "SWE"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "752"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1041"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Senegal"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "سنگال"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "SEN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "686"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q869"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Thailand"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "تایلند"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TH"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "THA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "764"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q948"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tunisia"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "تونس"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TN"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "TUN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "788"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Turkey"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ترکیه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "792"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q924"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tanzania"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "تانزانیا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "TZA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "834"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ukraine"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اوکراین"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "UKR"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "804"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ایالات متحده آمریکا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "USA"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "840"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q77"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Uruguay"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "اروگوئه"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UY"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "URY"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "858"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q265"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Uzbekistan"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ازبکستان"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "UZB"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "860"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q717"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Venezuela"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ونزوئلا"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "VEN"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "862"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q881"
+      },
+      "labelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vietnam"
+      },
+      "labelFa" : {
+        "xml:lang" : "fa",
+        "type" : "literal",
+        "value" : "ویتنام"
+      },
+      "alpha2" : {
+        "type" : "literal",
+        "value" : "VN"
+      },
+      "alpha3" : {
+        "type" : "literal",
+        "value" : "VNM"
+      },
+      "numeric" : {
+        "type" : "literal",
+        "value" : "704"
+      }
+    } ]
+  }
+}
