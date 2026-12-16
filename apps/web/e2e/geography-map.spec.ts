@@ -1,15 +1,34 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import type { Page } from "@playwright/test";
 
 const MAP_ASSET = "**/maps/countries-110m.json";
+
+async function expectMapReady(page: Page) {
+  const iranFeature = page.locator('path[data-country-id="IR"]');
+  const iranButton = page.getByRole("button", { name: "ایران" });
+  const alert = page.getByRole("alert");
+  await expect
+    .poll(
+      async () => {
+        if ((await iranFeature.count()) > 0) return "ready";
+        const error = await alert.getAttribute("data-map-error");
+        return error ? `load-error: ${error}` : "loading";
+      },
+      { timeout: 15_000 },
+    )
+    .toBe("ready");
+  await expect(iranFeature).toBeVisible();
+  await expect(iranButton).toBeVisible();
+}
 
 test("renders the map, highlights hover, and selects a country by pointer", async ({
   page,
 }) => {
   await page.goto("/");
+  await expectMapReady(page);
 
   const iran = page.getByRole("button", { name: "ایران" });
-  await expect(iran).toBeVisible();
   const defaultFill = await iran.evaluate(
     (element) => getComputedStyle(element).fill,
   );
@@ -29,6 +48,7 @@ test("supports keyboard focus and keyboard country selection", async ({
   page,
 }) => {
   await page.goto("/");
+  await expectMapReady(page);
 
   const iran = page.getByRole("button", { name: "ایران" });
   await iran.focus();
@@ -45,6 +65,7 @@ test("supports zoom controls, wheel zoom, and pointer panning", async ({
   page,
 }) => {
   await page.goto("/");
+  await expectMapReady(page);
 
   const mapGroup = page.locator("svg g").first();
   const initialTransform = await mapGroup.getAttribute("transform");
@@ -89,7 +110,7 @@ test("announces loading until the local map asset is available", async ({
   );
   releaseAsset?.();
   await navigation;
-  await expect(page.getByRole("button", { name: "ایران" })).toBeVisible();
+  await expectMapReady(page);
 });
 
 test("shows a map load error and retries successfully", async ({ page }) => {
@@ -112,7 +133,7 @@ test("shows a map load error and retries successfully", async ({ page }) => {
     "نقشه بارگذاری نشد. لطفاً دوباره تلاش کنید.",
   );
   await page.getByRole("button", { name: "تلاش دوباره" }).click();
-  await expect(page.getByRole("button", { name: "ایران" })).toBeVisible();
+  await expectMapReady(page);
   expect(attempts).toBeGreaterThanOrEqual(2);
 });
 
@@ -120,7 +141,7 @@ test("has no serious or critical axe accessibility violations on the map page", 
   page,
 }) => {
   await page.goto("/");
-  await expect(page.getByRole("button", { name: "ایران" })).toBeVisible();
+  await expectMapReady(page);
 
   const results = await new AxeBuilder({ page }).analyze();
   const severeViolations = results.violations.filter(

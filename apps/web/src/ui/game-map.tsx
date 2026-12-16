@@ -222,6 +222,7 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
       {error && (
         <div
           role="alert"
+          data-map-error={error}
           className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-red-900"
         >
           <p>{messages.map.loadError}</p>
