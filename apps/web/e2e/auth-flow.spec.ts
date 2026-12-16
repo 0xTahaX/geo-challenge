@@ -87,6 +87,7 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
       ).toBeVisible();
     }
   }
+  await expect(page.locator("#pin-feedback")).toContainText(/زمان باقی‌مانده/u);
   const persistedAttempts = await page.evaluate(
     () =>
       new Promise<{ failures: number; lockedUntil: string | null }>(
@@ -115,7 +116,6 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
   );
   expect(persistedAttempts.failures).toBe(5);
   expect(persistedAttempts.lockedUntil).not.toBeNull();
-  await expect(page.locator("#pin-feedback")).toContainText(/زمان باقی‌مانده/u);
   await expectNoSevereAxe(page);
   await page.clock.fastForward(30_100);
   await pinInput.focus();
