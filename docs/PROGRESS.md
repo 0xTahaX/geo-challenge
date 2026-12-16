@@ -2,7 +2,7 @@
 
 # PROGRESS.md — وضعیت زندهٔ پروژهٔ Geo Challenge
 
-> **نسخهٔ پروگرس:** ۰٫۶ | **آخرین به‌روزرسانی:** ۲۰۲۶-۱۲-۱۶
+> **نسخهٔ پروگرس:** ۰٫۶ | **آخرین به‌روزرسانی:** ۲۰۲۶-۱۲-۱۵
 > این فایل «الان کجاییم» را نگه می‌دارد. پلن (`geo-challenge-plan.md`) می‌گوید _چه بسازیم و چرا_؛ این فایل می‌گوید _چه ساخته‌ایم و بعدش چیست_.
 
 ### قواعد به‌روزرسانی این فایل
@@ -20,15 +20,15 @@
 
 | مورد                    | مقدار                                                                                      |
 | ----------------------- | ------------------------------------------------------------------------------------------ |
-| فازهای فعال             | **فاز ۱: محتوا و نقشه** (باقی‌مانده)؛ **فاز ۲: هستهٔ بازی و پروفایل** (شروع‌شده)            |
-| مرحلهٔ فعلی              | GC-P2-004 — حلقهٔ نخست بازی؛ PR #8 باز، CI و Preview سبز؛ در انتظار بازبینی/ادغام مالک |
+| فازهای فعال             | **فاز ۱: محتوا و نقشه** (باقی‌مانده)؛ **فاز ۲: هستهٔ بازی و پروفایل** (تکمیل حلقهٔ نخست)؛ **فاز ۳: پاداش‌ها** (شروع‌شده) |
+| مرحلهٔ فعلی              | GC-P3-001 — streak، عنوان‌ها و گذرنامه؛ PR #9 باز؛ Vercel Preview موفق؛ CI run `49817226958` در E2E ناموفق و در حال رفع |
 | مخزن (Repo)             | `0xTahaX/geo-challenge`                                                                    |
 | آدرس Vercel             | بررسی Vercel Preview موفق؛ تأیید ورود تعاملی پس از تنظیم secret و Redeploy لازم است            |
 | نسخهٔ پلن در حال استفاده | ۱٫۲                                                                                        |
-| آخرین گزارش ایجنت       | GC-P2-004؛ PR #8 با CI سبز (run `49807303698`) و Vercel Preview آماده              |
-| مسدودی‌های فعال         | بازبینی و ادغام مالک PR #8؛ اجرای دستی workflow منابع پس از ادغام PR #7؛ اقدام مالک برای secret و بررسی ورود مستقر |
+| آخرین گزارش ایجنت       | GC-P3-001؛ PR #9 باز، commit `02aa484`؛ گزارش آزمون و رفع CI در بخش ۸ |
+| مسدودی‌های فعال         | رفع شکست E2E در CI PR #9؛ اجرای دستی workflow منابع پس از PR #7؛ اقدام مالک برای secret و بررسی ورود مستقر |
 
-**گام بعدی پیشنهادی:** مالک PR #8 را بازبینی و در صورت پذیرش ادغام کند؛ ایجنت PR را ادغام نمی‌کند. اقدام‌های مستقل باقی‌مانده: اجرای owner workflow دریافت snapshot پس از ادغام PR #7 و تنظیم `SESSION_SECRET` در Vercel Production/Preview، Redeploy و بررسی ورود مستقر.
+**گام بعدی پیشنهادی:** رفع/تأیید E2E در PR #9 و اجرای دوبارهٔ CI؛ پس از سبزشدن، بازبینی مالک (ایجنت PR را ادغام نمی‌کند). اقدام‌های مستقل باقی‌مانده: اجرای owner workflow دریافت snapshot پس از ادغام PR #7 و تنظیم `SESSION_SECRET` در Vercel Production/Preview، Redeploy و بررسی ورود مستقر.
 
 ---
 
@@ -65,17 +65,18 @@
 - [x] ۲-۲ درگاه‌های ذخیره‌سازی + `Local*Store` (Dexie) + تست‌های قرارداد — GC-P2-002؛ PR #5 ادغام‌شده با CI سبز
 - [x] ۲-۳ صفحهٔ ورود (دو کارت)، «چه کسی بازی می‌کند؟»، ساخت پروفایل، پین، نشست — GC-P2-003؛ PR #6 در `28ead3ebbb52b6a771190a0a0c530ff2ebf79e3a` ادغام شد، CI run `49795173236` سبز
 - [ ] ۲-۴ آزمون جایابی و انتخاب لایه
-- [~] ۲-۵ GC-P2-004 — حلقهٔ نخست قابل‌بازی UI؛ PR #8 باز، CI و Vercel Preview سبز؛ منتظر بازبینی مالک
+- [x] ۲-۵ GC-P2-004 — حلقهٔ نخست قابل‌بازی UI؛ PR #8 در `main` ادغام شد و CI سبز بود (run `49807303698`)
 - **معیار پذیرش فاز:** ساخت پروفایل و بازی یک مرحلهٔ کامل با ثبت پیشرفت و ستاره.
 
 ### فاز ۳ — نسخهٔ اول قابل‌انتشار
 
 - [ ] ۳-۱ مسیر سفر: جهان‌های «آسیا» و «ایران من»
 - [ ] ۳-۲ تمرین نقشه
-- [ ] ۳-۳ XP، سطح، سکه، استریک، ستاره، مهر گذرنامه
-- [ ] ۳-۴ دستاوردها (v1) و مأموریت‌های روزانه
+- [~] ۳-۳ XP، سطح، سکه، استریک، ستاره، مهر گذرنامه؛ بخش پاداش‌ها در PR #9، هنوز ادغام نشده
+- [~] ۳-۴ دستاوردها (v1) در PR #9؛ مأموریت‌های روزانه خارج از GC-P3-001 و شروع‌نشده
 - [ ] ۳-۵ پروفایل، کیف، نقشهٔ تسلط
 - [ ] ۳-۶ PWA و آفلاین، دسترس‌پذیری، E2E
+- **یادداشت محتوا:** دستاوردهای وابسته به تسلط جغرافیایی، پرچم، پایتخت و «ایران» تا ورود محتوای تأییدشده پیاده‌سازی نمی‌شوند.
 - **معیار پذیرش فاز:** انتشار عمومی، روان روی گوشی میان‌رده، بدون خطای بحرانی axe.
 
 ### فاز ۴ — حالت‌های بیشتر
@@ -188,19 +189,23 @@
 
 ## ۸. آخرین گزارش ایجنت
 
-### GC-P2-004 — First playable level loop (UI)
+### GC-P3-001 — Streaks, titles, achievements, and passport
 
-- **وضعیت:** پیاده‌سازی تکمیل؛ PR #8 باز علیه `main` روی شاخهٔ platform-assigned فعلی؛ CI run `49807303698` سبز شد و Vercel Preview و Preview Comments موفق‌اند. PR عمداً ادغام نشده است.
-- **تغییرات:** درگاه خالص `GameContentSource` و schemaهای Zod؛ دوازده موجودیت، سه ناحیهٔ ساختگی و دو مرحلهٔ شش‌چالشی با واقعیت‌های داستانی ساختگی؛ پیش‌فرض امن `verified` در Production و `fixture` در dev/test، با اجازهٔ fixture فقط در Preview؛ صفحهٔ خانه/کیف/مرحله‌ها و مسیر محافظت‌شدهٔ بازی؛ نشست engine با seed/clock تزریقی، پاسخ/راهنما/بازخورد/تلاش مجدد و commit اتمیک؛ تأیید ترک بدون ذخیرهٔ نشست؛ اصلاح دکمه به «انتخاب».
-- **مستندات:** `docs/playable-loop.md`، این گزارش task و `docs/tasks/GC-P2-004.md`. ردیف ۲-۵ `[~]` با PR #8 است؛ ردیف ۲-۴ و D-017 دست‌نخورده‌اند.
-- **بررسی محلی:** `npm run lint`, `npm run typecheck`, `npm run format:check`, `npm test` (۲۶ فایل، ۱۴۶ تست) و build تولیدی موفق. اجرای E2E محلی به‌دلیل نبودن executable مرورگر Playwright در sandbox اجرا نشد؛ CI Chromium را نصب و E2E را اجرا کرد.
-- **شواهد CI/Preview:** run `49807303698` روی SHA `0a1aa639dcddce0263ab975320d47fa588822a09` شامل `npm run test:e2e` (fixture + axe)، آزمون E2E حالت verified، و build بود؛ همهٔ گام‌ها موفق. Vercel Preview آماده: https://geo-challenge-git-arena-c25f4018-geo-challenge-taha-b23c.vercel.app .
-- **معیارهای پذیرش:** ۱) GameContentSource/Zod و بستهٔ محتوایی ساختگی: **برآورده شد** — schemas/fixture و تست؛ ۲) mode resolver و عدم نشت fixture در Production/verified: **برآورده شد** — تست resolver و E2E verified؛ ۳) home/play محافظت‌شده، tier/item state، RNG/clock و fallback نقشه به گزینه: **برآورده شد** — کد و تست mapper/E2E؛ ۴) پاسخ/راهنما/بازخورد/نتیجه/commit اتمیک/ترک بدون ذخیره/پایداری: **برآورده شد** — E2E fixture و قراردادهای store؛ ۵) محدودیت تفاوت tier و اصلاح برچسب: **برآورده شد** — policy engine، CSS junior و آزمون‌های ورود؛ ۶) resolver، mapping/list/result، E2E keyboard/axe و verified-mode: **برآورده شد** — CI run فوق سبز؛ ۷) مستندات و progress: **برآورده شد** — فایل‌ها و row ۲-۵؛ ۸) PR علیه main، بدون ادغام: **برآورده شد** — PR #8 باز، green CI و Preview؛ ادغام در انتظار مالک.
-- **انحراف/محدودیت:** هیچ واقعیت جغرافیایی یا وابستگی runtime جدیدی افزوده نشد. محتوای واقعی همچنان تا GC-P1-002b غیرفعال است. کامپوننت تست اضافه نشد چون stack فعلی آن را بدون dependency جدید فراهم نمی‌کند؛ پوشش UI از E2E استفاده می‌کند.
+- **وضعیت:** PR #9 باز علیه `main` روی شاخهٔ پلتفرمی فعلی؛ Vercel Preview و Preview Comments سبزند. CI verify run `49817226958` شکست خورد در `npm run test:e2e`; اجرای محلی E2E به‌علت نبودن Chromium در sandbox ممکن نشد. PR ادغام نشده است.
+- **تغییرات:** دامنهٔ خالص ProfileStats/streak/title/achievement؛ atomic commit دو adapter با failure injection؛ Dexie v3 و lazy stats؛ BackupV2 و import V1 بدون PIN؛ use case پاداش‌ها؛ کارت عنوان/XP/استریک در خانه، صفحهٔ گذرنامه و نتایج.
+- **مستندات:** `docs/rewards.md`، `docs/tasks/GC-P3-001.md`، آرشیو `docs/reports/GC-P2-004.md`. ردیف ۲-۵ `[x]` فقط به‌دلیل ادغام PR #8 با CI سبز تغییر کرد؛ ردیف‌های ۳-۳ و ۳-۴ `[~]` با PR #9 هستند. mastery/flag/capital/Iran achievements تا محتوای تأییدشده معلق‌اند؛ مأموریت روزانه از scope خارج است. تصمیم‌ها و پاسخ‌های باز دست‌نخورده‌اند.
+- **بررسی محلی:** `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test` (۲۷ فایل، ۱۷۸ تست)، `npm run build` و تست‌های legacy ریشه (۴ تست) موفق‌اند. `git diff --check` موفق. Playwright E2E محلی اجرا نشد: executable Chromium در sandbox موجود نیست.
+- **شواهد CI/Preview:** run `49817226958`: lint، format، typecheck، Vitest و نصب Chromium موفق؛ `npm run test:e2e` ناموفق؛ build پس از شکست اجرا نشد. Vercel Preview و Preview Comments pass هستند. جزئیات log مرحلهٔ ناموفق از runner در sandbox قابل‌دریافت نبود (endpoint log با EOF پاسخ داد). پس از اصلاح assertion عدد فارسی، CI باید دوباره بررسی شود.
+- **معیارهای پذیرش:** ۱) PR/CI/E2E/axe/Preview: **ناتمام** — PR #9 و Preview موجود؛ verify قرمز است؛ ۲) همهٔ streak/title/nine achievements به‌صورت E2E و reload: **ناتمام** — E2E جدید night-owl، first-level، streak 1→2→3→reset، passport/reload را پوشش می‌دهد؛ boundary unit tests هر ۹ achievement را دارند، اما 7/30 روز و 100 مرور هنوز E2E نشده‌اند؛ ۳) commit اتمیک/failure injection هر دو adapter: **برآورده شد محلی** — shared contract پس از stage آخر بررسی می‌کند؛ CI unit tests سبز؛ ۴) migration، V1→V2، PIN exclusion و invalid no-partial-write: **برآورده شد محلی** — قرارداد مشترک و migration؛ CI unit tests سبز؛ ۵) timezone/DST/streak boundaries و E2E day advance/reset: **ناتمام** — واحد سبز؛ E2E کد نوشته شده اما CI fail/local browser unavailable؛ ۶) fictional-only/no geography: **برآورده شد** — no geographic content added; fixtures synthetic؛ ۷) docs/progress: **در حال انجام** — فایل task/rewards و این گزارش به‌روزرسانی شدند.
+- **انحراف/محدودیت:** E2E بلندمدت برای streak-7/streak-30/iron-memory و ارتقای همهٔ عنوان‌ها هنوز پیاده‌سازی/تأیید نشده است. هیچ وابستگی جدید یا تغییر محتوای جغرافیایی اضافه نشد.
 
 ---
 
 ## ۹. آرشیو گزارش‌ها
+
+### GC-P2-004 — First playable level loop (archived)
+
+گزارش کامل پیشین در `docs/reports/GC-P2-004.md` نگهداری شده است.
 
 ### GC-P1-002a — ابزار snapshot منبع و بهداشت IndexedDB
 
