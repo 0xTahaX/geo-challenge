@@ -100,10 +100,10 @@ test("fictional journey completes, awards progress, and persists after reload", 
   await page.getByRole("link", { name: "بازگشت به فهرست مرحله‌ها" }).click();
   await expect(page.getByText("امتیاز تجربه")).toBeVisible();
   await expect(page.getByText("سکه")).toBeVisible();
-  await expect(page.getByText("بهترین ستاره‌ها")).toBeVisible();
+  await expect(page.locator(".level-card")).toHaveCount(2);
   await expectNoSevereAxe(page);
   await page.reload();
-  await expect(page.getByText("بهترین ستاره‌ها")).toBeVisible();
+  await expect(page.locator(".level-card")).toHaveCount(2);
   await expectNoSevereAxe(page);
 });
 
@@ -123,7 +123,7 @@ test("leaving an unfinished level confirms and does not save results", async ({
   await page.getByRole("button", { name: "ترک مرحله" }).click();
   await page.getByRole("link", { name: "بله، خارج شو" }).click();
   await expect(page).toHaveURL(/\/home$/u);
-  await expect(page.getByText("بهترین ستاره‌ها")).toBeVisible();
+  await expect(page.locator(".level-card")).toHaveCount(2);
   await expect(page.locator(".level-card").first()).toContainText("☆☆☆");
 });
 
