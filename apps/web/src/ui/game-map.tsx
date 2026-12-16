@@ -12,6 +12,7 @@ import {
 import type { FeatureCollection } from "geojson";
 import type { CountryId } from "@/domain/geography/country";
 import type { PreparedWorldMapFeature } from "@/application/geography/map-features";
+import { messages } from "@/ui/messages";
 
 type MapView = { scale: number; x: number; y: number };
 type DragStart = {
@@ -77,7 +78,9 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
             attempt: retry,
             features: [],
             error:
-              cause instanceof Error ? cause.message : "نقشه بارگذاری نشد.",
+              cause instanceof Error
+                ? cause.message
+                : messages.map.unknownLoadError,
           });
         }
       });
@@ -207,13 +210,13 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
   }
 
   return (
-    <section aria-label="نقشهٔ تعاملی جهان" className="w-full">
+    <section aria-label={messages.map.regionLabel} className="w-full">
       {loading && (
         <p
           role="status"
           className="bg-geo-sea text-geo-ink rounded-xl px-4 py-3"
         >
-          نقشهٔ محلی در حال بارگذاری است…
+          {messages.map.loading}
         </p>
       )}
       {error && (
@@ -221,13 +224,13 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
           role="alert"
           className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-red-900"
         >
-          <p>نقشه بارگذاری نشد: {error}</p>
+          <p>{messages.map.loadError}</p>
           <button
             type="button"
             className="bg-geo-ink rounded-lg px-4 py-2 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2"
             onClick={() => setRetry((value) => value + 1)}
           >
-            تلاش دوباره
+            {messages.map.retry}
           </button>
         </div>
       )}
@@ -245,11 +248,8 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
                 zoom(event.deltaY < 0 ? 1.2 : 1 / 1.2);
               }}
             >
-              <title id={`${id}-title`}>نقشهٔ تعاملی جهان</title>
-              <desc id={`${id}-description`}>
-                برای انتخاب کشور از نشانگر یا صفحه‌کلید استفاده کنید. پس از
-                بزرگ‌نمایی می‌توانید نقشه را با کشیدن جابه‌جا کنید.
-              </desc>
+              <title id={`${id}-title`}>{messages.map.title}</title>
+              <desc id={`${id}-description`}>{messages.map.description}</desc>
               <g
                 transform={`translate(${view.x} ${view.y}) scale(${view.scale})`}
               >
@@ -286,12 +286,13 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
               </g>
             </svg>
             <div
+              role="group"
               className="absolute end-3 top-3 flex flex-col gap-2"
-              aria-label="کنترل‌های بزرگ‌نمایی"
+              aria-label={messages.map.zoomControls}
             >
               <button
                 type="button"
-                aria-label="بزرگ‌نمایی نقشه"
+                aria-label={messages.map.zoomIn}
                 className="size-10 rounded-lg bg-white text-xl font-bold shadow focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={() => zoom(1.5)}
               >
@@ -299,7 +300,7 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
               </button>
               <button
                 type="button"
-                aria-label="کوچک‌نمایی نقشه"
+                aria-label={messages.map.zoomOut}
                 className="size-10 rounded-lg bg-white text-xl font-bold shadow focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={() => zoom(1 / 1.5)}
               >
@@ -314,13 +315,12 @@ export function GameMap({ loadFeatures, onCountrySelect }: GameMapProps) {
           >
             {selected
               ? selected.countryId
-                ? `انتخاب‌شده: ${selected.label} · رکورد مرجع هنوز تأیید نشده است.`
-                : `انتخاب‌شده: ${selected.label} · در مجموعهٔ مرجع فعلی رکورد کشوری ندارد.`
-              : "برای انتخاب، روی یک کشور بزنید یا با صفحه‌کلید روی نام آن بروید."}
+                ? messages.map.selectedUnverified(selected.label)
+                : messages.map.selectedWithoutRecord(selected.label)
+              : messages.map.selectHint}
           </p>
           <p className="text-geo-ink/70 mt-2 text-xs">
-            مرزها: Natural Earth 4.1.0 · بسته‌بندی TopoJSON: world-atlas 2.0.2
-            (Michael Bostock).
+            {messages.map.attribution}
           </p>
         </>
       )}

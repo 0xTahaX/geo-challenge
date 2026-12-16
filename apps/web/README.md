@@ -30,7 +30,14 @@ npm run build
 npm run test:e2e
 ```
 
-Playwright's Chromium browser must be installed before running the browser suite (`npx playwright install chromium`). The CI workflow installs Chromium. E2E tests use only the local app and map asset.
+Playwright's Chromium browser must be installed before running the browser suite. On Linux, install the browser and its system dependencies with:
+
+```sh
+npx playwright install --with-deps chromium
+npm run test:e2e
+```
+
+The CI workflow installs Chromium before running E2E. The browser tests and axe accessibility audit use only the local app and map asset.
 
 ## Architecture boundaries
 
