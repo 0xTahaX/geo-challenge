@@ -8,6 +8,9 @@ export function decideStudentRouteAccess(
     pathname === "/home" ||
     pathname.startsWith("/home/") ||
     pathname === "/play" ||
-    pathname.startsWith("/play/");
+    pathname.startsWith("/play/") ||
+    pathname === "/demo" ||
+    pathname.startsWith("/demo/") ||
+    pathname === "/practice";
   return protectedPath && !hasValidStudentSession ? "redirect-login" : "allow";
 }

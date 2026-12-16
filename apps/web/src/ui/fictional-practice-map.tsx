@@ -61,13 +61,17 @@ export function FictionalPracticeMap({
           const stateClass =
             selectedId === null
               ? ""
-              : isSelected && isTarget
-                ? "is-correct"
-                : isSelected
-                  ? "is-incorrect"
-                  : isTarget
-                    ? "is-answer"
-                    : "";
+              : targetId === null
+                ? isSelected
+                  ? "is-selected"
+                  : ""
+                : isSelected && isTarget
+                  ? "is-correct"
+                  : isSelected
+                    ? "is-incorrect"
+                    : isTarget
+                      ? "is-answer"
+                      : "";
           return (
             <g
               aria-label={messages.practice.mapTile(item.label)}

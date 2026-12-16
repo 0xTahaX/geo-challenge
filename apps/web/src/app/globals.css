@@ -426,6 +426,24 @@ a {
   justify-content: space-between;
   gap: 1rem;
 }
+.fictional-demo-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-start: 1.25rem;
+  border: 1px solid #9fc6d5;
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  background: #edf7fb;
+}
+.fictional-demo-entry .section-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+}
+.fictional-demo-entry p {
+  margin: 0;
+}
 .wallet-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -473,7 +491,8 @@ a {
     grid-template-columns: 1fr;
   }
   .profile-row,
-  .home-header {
+  .home-header,
+  .fictional-demo-entry {
     align-items: flex-start;
     flex-direction: column;
   }
@@ -622,6 +641,10 @@ a {
   fill: #ffe08a;
   stroke: #9a4c00;
   stroke-width: 5;
+}
+.fictional-map-tile.is-selected .fictional-map-island {
+  fill: #d5e7ff;
+  stroke: #285b89;
 }
 .fictional-map-tile.is-correct .fictional-map-island,
 .fictional-map-tile.is-answer .fictional-map-island {
