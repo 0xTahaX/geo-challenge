@@ -8,11 +8,7 @@ import {
   type ContractOptions,
 } from "../storage-contracts/store-contracts";
 import { createLocalStores } from "./local-stores";
-import {
-  LocalStorageDatabase,
-  registerNoopVersion2Migration,
-  STORAGE_TABLE_SCHEMA,
-} from "./database";
+import { LocalStorageDatabase, STORAGE_TABLE_SCHEMA } from "./database";
 import type { StorageTable } from "@/infrastructure/storage-shared/adapter-utils";
 
 let databaseNumber = 0;
@@ -51,23 +47,32 @@ describe("Dexie storage factory and schema", () => {
     await bundle.close();
   });
 
-  it("opens schema v1 and preserves records through a no-op v1-to-v2 migration", async () => {
+  it("migrates legacy profiles from schema v1 to v2 with default PIN attempts", async () => {
     const name = `gc-migration-${++databaseNumber}`;
     const initial = new Dexie(name);
     initial.version(1).stores(STORAGE_TABLE_SCHEMA);
     await initial.open();
-    await initial
-      .table("profiles")
-      .put({ id: "migration-synthetic-profile", nickname: "آزمایشی" });
+    await initial.table("profiles").put({
+      id: "migration-synthetic-profile",
+      nickname: "آزمایشی",
+      avatarId: "avatar-test",
+      tier: "junior",
+      pin: null,
+      createdAt: "2026-12-16T12:00:00.000Z",
+      updatedAt: "2026-12-16T12:00:00.000Z",
+      schemaVersion: 1,
+    });
     initial.close();
 
-    const migrated = new Dexie(name);
-    registerNoopVersion2Migration(migrated);
+    const migrated = new LocalStorageDatabase(name);
     await migrated.open();
     expect(migrated.verno).toBe(2);
     expect(
-      await migrated.table("profiles").get("migration-synthetic-profile"),
-    ).toMatchObject({ id: "migration-synthetic-profile" });
+      await migrated.profiles.get("migration-synthetic-profile"),
+    ).toMatchObject({
+      schemaVersion: 2,
+      pinAttempts: { failures: 0, lockedUntil: null },
+    });
     migrated.close();
     await Dexie.delete(name);
   });
