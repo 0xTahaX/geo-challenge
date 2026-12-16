@@ -85,6 +85,12 @@ describe("level session state machine", () => {
       accuracy: 5 / 6,
       hintsUsed: 2,
       mistakes: 1,
+      answerCount: expect.any(Number),
+      correctAnswers: expect.any(Number),
+      bestCorrectRun: expect.any(Number),
+      correctRunPrefix: expect.any(Number),
+      correctRunSuffix: expect.any(Number),
+      dueReviewsSucceeded: 0,
       itemStateUpdates: expect.any(Array),
     });
     expect(outcome.itemStateUpdates).toHaveLength(6);

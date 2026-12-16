@@ -12,6 +12,7 @@ export const STORAGE_TABLE_SCHEMA = {
   levelResults: "id, profileId, levelId, &[profileId+levelId]",
   wallets: "profileId, id",
   achievements: "id, profileId, achievementId, &[profileId+achievementId]",
+  stats: "profileId",
 } as const;
 
 export interface LocalStorageDatabase extends Dexie {
@@ -20,6 +21,7 @@ export interface LocalStorageDatabase extends Dexie {
   levelResults: Table<unknown, string>;
   wallets: Table<unknown, string>;
   achievements: Table<unknown, string>;
+  stats: Table<unknown, string>;
 }
 
 /** Load Dexie only when a caller explicitly requests a database instance. */
@@ -33,6 +35,7 @@ export async function createLocalStorageDatabase(
     levelResults!: Table<unknown, string>;
     wallets!: Table<unknown, string>;
     achievements!: Table<unknown, string>;
+    stats!: Table<unknown, string>;
 
     constructor(databaseName: string) {
       super(databaseName);
@@ -46,10 +49,13 @@ export async function createLocalStorageDatabase(
 
 /** Adds the v2 profile lockout state while leaving all progress tables unchanged. */
 export function registerProfileVersion2Migration(database: Dexie): void {
-  database.version(1).stores(STORAGE_TABLE_SCHEMA);
+  const legacySchema = Object.fromEntries(
+    Object.entries(STORAGE_TABLE_SCHEMA).filter(([name]) => name !== "stats"),
+  );
+  database.version(1).stores(legacySchema);
   database
     .version(2)
-    .stores(STORAGE_TABLE_SCHEMA)
+    .stores(legacySchema)
     .upgrade(async (transaction) => {
       await transaction
         .table("profiles")
@@ -72,4 +78,5 @@ export function registerProfileVersion2Migration(database: Dexie): void {
           profile.schemaVersion = PROFILE_SCHEMA_VERSION;
         });
     });
+  database.version(3).stores(STORAGE_TABLE_SCHEMA);
 }

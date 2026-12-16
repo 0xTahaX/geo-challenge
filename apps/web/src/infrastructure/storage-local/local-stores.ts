@@ -20,14 +20,17 @@ import {
   profileUpdateSchema,
   storedItemStateSchema,
   walletDeltaSchema,
+  storedProfileStatsSchema,
   type AchievementUnlock,
   type LevelResult,
   type Profile,
   type ProfileCreate,
   type ProfileUpdate,
   type StoredItemState,
+  type StoredProfileStats,
   type Wallet,
 } from "@/domain/storage/records";
+import { createDefaultProfileStats } from "@/domain/rewards/profile-stats";
 import {
   chooseBestLevelResult,
   isNewerOrEqual,
@@ -39,6 +42,7 @@ import {
   parseItemRecord,
   parseLevelResult,
   parseProfile,
+  parseStatsRecord,
   parseWallet,
   systemClock,
   uuidGenerator,
@@ -168,11 +172,14 @@ class DexieAdapters implements ProfileStore, ProgressStore {
     const id = z.string().min(1).max(128).parse(profileId);
     return this.db.transaction(
       "rw",
-      this.db.profiles,
-      this.db.itemStates,
-      this.db.levelResults,
-      this.db.wallets,
-      this.db.achievements,
+      [
+        this.db.profiles,
+        this.db.itemStates,
+        this.db.levelResults,
+        this.db.wallets,
+        this.db.achievements,
+        this.db.stats,
+      ],
       async () => {
         const exists = await this.db.profiles.get(id);
         if (exists === undefined) return false;
@@ -182,6 +189,7 @@ class DexieAdapters implements ProfileStore, ProgressStore {
           this.db.levelResults.where("profileId").equals(id).delete(),
           this.db.wallets.where("profileId").equals(id).delete(),
           this.db.achievements.where("profileId").equals(id).delete(),
+          this.db.stats.delete(id),
         ]);
         return true;
       },
@@ -271,6 +279,23 @@ class DexieAdapters implements ProfileStore, ProgressStore {
       .sort((left, right) => left.levelId.localeCompare(right.levelId));
   }
 
+  async getStats(profileId: string) {
+    await this.requireProfile(profileId);
+    const raw = await this.db.stats.get(profileId);
+    if (raw === undefined)
+      return createDefaultProfileStats(
+        profileId,
+        new Date(this.deps.clock.now()).toISOString(),
+      );
+    return (
+      parseStatsRecord(raw, profileId, this.deps.onCorruptRecord) ??
+      createDefaultProfileStats(
+        profileId,
+        new Date(this.deps.clock.now()).toISOString(),
+      )
+    );
+  }
+
   async getWallet(profileId: string): Promise<Wallet> {
     return this.db.transaction(
       "rw",
@@ -342,20 +367,45 @@ class DexieAdapters implements ProfileStore, ProgressStore {
   async commitLevelCompletion(
     profileId: string,
     input: LevelCompletionCommit,
-  ): Promise<{ levelResult: LevelResult; wallet: Wallet }> {
-    const parsed: LevelCompletionCommit = {
+  ): Promise<{
+    levelResult: LevelResult;
+    wallet: Wallet;
+    stats: StoredProfileStats;
+  }> {
+    const parsed = {
       levelResult: levelResultInputSchema.parse(input.levelResult),
       itemStates: z.array(itemStateSchema).parse(input.itemStates),
       walletDelta: walletDeltaSchema.parse(input.walletDelta),
+      achievementCoins: z
+        .number()
+        .int()
+        .nonnegative()
+        .parse(input.achievementCoins ?? 0),
+      stats: storedProfileStatsSchema.parse(
+        input.stats ??
+          createDefaultProfileStats(
+            profileId,
+            new Date(this.deps.clock.now()).toISOString(),
+          ),
+      ),
+      newAchievements: z
+        .array(z.string().min(1).max(128))
+        .parse(input.newAchievements ?? []),
     };
     return this.db.transaction(
       "rw",
-      this.db.profiles,
-      this.db.itemStates,
-      this.db.levelResults,
-      this.db.wallets,
+      [
+        this.db.profiles,
+        this.db.itemStates,
+        this.db.levelResults,
+        this.db.wallets,
+        this.db.stats,
+        this.db.achievements,
+      ],
       async () => {
         await this.requireProfile(profileId);
+        if (parsed.stats.profileId !== profileId)
+          throw new Error("Stats profile mismatch.");
         for (const state of parsed.itemStates) {
           const keyId = itemKeyId(state.key);
           const existing = await this.item(profileId, keyId);
@@ -387,6 +437,20 @@ class DexieAdapters implements ProfileStore, ProgressStore {
         await this.db.levelResults.put(result);
         this.deps.onCommitStage?.("after-level-result");
 
+        const newlyInsertedAchievementIds: string[] = [];
+        for (const achievementId of parsed.newAchievements) {
+          const raw = await this.db.achievements
+            .where("[profileId+achievementId]")
+            .equals(compound(profileId, achievementId))
+            .first();
+          if (!parseAchievement(raw, this.deps.onCorruptRecord))
+            newlyInsertedAchievementIds.push(achievementId);
+        }
+        const achievementCoinValue = parsed.newAchievements.length
+          ? parsed.achievementCoins / parsed.newAchievements.length
+          : 0;
+        const earnedAchievementCoins =
+          achievementCoinValue * newlyInsertedAchievementIds.length;
         const currentWallet = parseWallet(
           await this.db.wallets.get(profileId),
           this.deps.onCorruptRecord,
@@ -396,11 +460,29 @@ class DexieAdapters implements ProfileStore, ProgressStore {
           xp: (currentWallet?.xp ?? 0) + parsed.walletDelta.xp,
           coins:
             (currentWallet?.coins ?? 0) +
-            (existingLevel ? 0 : parsed.walletDelta.coins),
+            (existingLevel ? 0 : parsed.walletDelta.coins) +
+            earnedAchievementCoins,
         });
         await this.db.wallets.put(wallet);
         this.deps.onCommitStage?.("after-wallet");
-        return { levelResult: result, wallet };
+        await this.db.stats.put(parsed.stats);
+        for (const achievementId of newlyInsertedAchievementIds) {
+          const existingAchievement = await this.db.achievements
+            .where("[profileId+achievementId]")
+            .equals(compound(profileId, achievementId))
+            .first();
+          if (!existingAchievement)
+            await this.db.achievements.add(
+              makeAchievement(
+                profileId,
+                achievementId,
+                parsed.levelResult.completedAt,
+                this.deps,
+              ),
+            );
+        }
+        this.deps.onCommitStage?.("after-rewards");
+        return { levelResult: result, wallet, stats: parsed.stats };
       },
     );
   }
@@ -419,16 +501,28 @@ class DexieAdapters implements ProfileStore, ProgressStore {
         })
         .parse(input.wallet),
       achievements: z.array(achievementUnlockSchema).parse(input.achievements),
+      stats: storedProfileStatsSchema.parse(
+        input.stats ??
+          createDefaultProfileStats(
+            profileId,
+            new Date(this.deps.clock.now()).toISOString(),
+          ),
+      ),
     };
     await this.db.transaction(
       "rw",
-      this.db.profiles,
-      this.db.itemStates,
-      this.db.levelResults,
-      this.db.wallets,
-      this.db.achievements,
+      [
+        this.db.profiles,
+        this.db.itemStates,
+        this.db.levelResults,
+        this.db.wallets,
+        this.db.achievements,
+        this.db.stats,
+      ],
       async () => {
         await this.requireProfile(profileId);
+        if (parsed.stats.profileId !== profileId)
+          throw new Error("Backup stats profile mismatch.");
         for (const incoming of parsed.itemStates) {
           if (incoming.profileId !== profileId)
             throw new Error("Backup item state profile mismatch.");
@@ -492,6 +586,61 @@ class DexieAdapters implements ProfileStore, ProgressStore {
             this.deps.onCorruptRecord,
           );
           if (!existing) await this.db.achievements.put(incoming);
+        }
+        const rawStats = await this.db.stats.get(profileId);
+        const existingStats = parseStatsRecord(
+          rawStats,
+          profileId,
+          this.deps.onCorruptRecord,
+        );
+        const incomingStats = parsed.stats;
+        if (rawStats === undefined) await this.db.stats.put(incomingStats);
+        else if (existingStats) {
+          const current = existingStats;
+          const latest =
+            (incomingStats.lastActiveDay ?? "").localeCompare(
+              current.lastActiveDay ?? "",
+            ) >= 0
+              ? incomingStats
+              : current;
+          await this.db.stats.put(
+            storedProfileStatsSchema.parse({
+              ...latest,
+              completedLevels: Math.max(
+                current.completedLevels,
+                incomingStats.completedLevels,
+              ),
+              answersTotal: Math.max(
+                current.answersTotal,
+                incomingStats.answersTotal,
+              ),
+              answersCorrect: Math.max(
+                current.answersCorrect,
+                incomingStats.answersCorrect,
+              ),
+              bestCorrectRun: Math.max(
+                current.bestCorrectRun,
+                incomingStats.bestCorrectRun,
+              ),
+              correctRunCurrent: Math.max(
+                current.correctRunCurrent,
+                incomingStats.correctRunCurrent,
+              ),
+              noHintLevels: Math.max(
+                current.noHintLevels,
+                incomingStats.noHintLevels,
+              ),
+              successfulDueReviews: Math.max(
+                current.successfulDueReviews,
+                incomingStats.successfulDueReviews,
+              ),
+              streakBest: Math.max(
+                current.streakBest,
+                incomingStats.streakBest,
+              ),
+              streakCurrent: latest.streakCurrent,
+            }),
+          );
         }
       },
     );

@@ -142,3 +142,79 @@ test("verified mode displays no fixture entities or levels", async ({
   await expect(page.getByRole("link", { name: "شروع مرحله" })).toHaveCount(0);
   await expectNoSevereAxe(page);
 });
+
+async function completeCurrentLevel(page: Page) {
+  let actions = 0;
+  while (
+    !(await page.getByRole("heading", { name: "مرحله تمام شد!" }).count()) &&
+    actions < 16
+  ) {
+    const next = page.getByRole("button", { name: "ادامه", exact: true });
+    if (await next.count()) {
+      await next.click();
+      continue;
+    }
+    const choices = page.locator(".choice-option input[type=radio]");
+    await expect(choices.first()).toBeVisible();
+    await choices.first().check();
+    await page.getByRole("button", { name: "ثبت پاسخ" }).click();
+    actions += 1;
+  }
+  await expect(
+    page.getByRole("heading", { name: "مرحله تمام شد!" }),
+  ).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByText("پیشرفت ذخیره شد.")).toBeVisible({
+    timeout: 20_000,
+  });
+  await expectNoSevereAxe(page);
+}
+
+test("rewards persist to the protected passport across local-day advances", async ({
+  page,
+}) => {
+  test.skip(
+    process.env.NEXT_PUBLIC_CONTENT_MODE === "verified",
+    "fictional fixture rewards are hidden in verified mode",
+  );
+  await page.clock.install({ time: new Date("2026-12-16T21:30:00") });
+  await createAndEnterProfile(page);
+  await page.getByRole("link", { name: "گذرنامهٔ دستاوردها" }).click();
+  await expect(
+    page.getByRole("heading", { name: "گذرنامهٔ سفر" }),
+  ).toBeVisible();
+  await expect(page.getByText("شب‌زنده‌دار")).toHaveCount(0);
+  await expectNoSevereAxe(page);
+  await page.getByRole("link", { name: "بازگشت به خانه" }).click();
+
+  for (const [date, expectedStreak] of [
+    ["2026-12-16T21:30:00", "۱"],
+    ["2026-12-17T12:00:00", "۲"],
+    ["2026-12-18T12:00:00", "۳"],
+    ["2026-12-20T12:00:00", "۱"],
+  ] as const) {
+    await page.clock.setFixedTime(new Date(date));
+    await page.getByRole("link", { name: "شروع مرحله" }).first().click();
+    await completeCurrentLevel(page);
+    await page.getByRole("link", { name: "بازگشت به فهرست مرحله‌ها" }).click();
+    await expect(page.locator(".streak-grid dd").first()).toHaveText(
+      expectedStreak,
+    );
+    await expectNoSevereAxe(page);
+    await page.reload();
+  }
+
+  await page.getByRole("link", { name: "گذرنامهٔ دستاوردها" }).click();
+  await expect(page.getByText("شب‌زنده‌دار")).toBeVisible();
+  await expect(page.getByText("گام نخست")).toBeVisible();
+  await expect(page.getByText("پیوسته")).toBeVisible();
+  await expectNoSevereAxe(page);
+  await page.reload();
+  await expect(page.getByText("شب‌زنده‌دار")).toBeVisible();
+});
+
+test("passport redirects visitors without a student session", async ({
+  page,
+}) => {
+  await page.goto("/passport");
+  await expect(page).toHaveURL(/\/login$/u, { timeout: 20_000 });
+});

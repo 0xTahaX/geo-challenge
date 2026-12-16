@@ -15,6 +15,7 @@ import {
   BackupImportError,
 } from "@/application/storage/backup";
 import { STORAGE_USE_CASE_CONFIG } from "@/application/storage/config";
+import { createDefaultProfileStats } from "@/domain/rewards/profile-stats";
 import { completeLevel } from "@/application/storage/complete-level";
 import { getDueItems } from "@/application/storage/get-due-items";
 import {
@@ -250,7 +251,7 @@ export function runProgressStoreContract(
 
     it("commits level result, item states and wallet atomically on injected mid-commit failure", async () => {
       const onCommitStage = (stage: string) => {
-        if (stage === "after-level-result")
+        if (stage === "after-rewards")
           throw new Error("injected commit failure");
       };
       const bundle = await factory({
@@ -264,6 +265,15 @@ export function runProgressStoreContract(
             levelResult: makeSyntheticLevelResult("level-atomic", 3, 0.95),
             itemStates: [asNewer()],
             walletDelta: { xp: 100, coins: 15 },
+            achievementCoins: 10,
+            stats: {
+              ...(await bundle.stores.progress.getStats(profile.id)),
+              completedLevels: 1,
+              streakCurrent: 1,
+              streakBest: 1,
+              lastActiveDay: "2026-12-16",
+            },
+            newAchievements: ["atomic-achievement"],
           }),
         ).rejects.toThrow("injected commit failure");
         expect(await bundle.stores.progress.getItemStates(profile.id)).toEqual(
@@ -278,6 +288,12 @@ export function runProgressStoreContract(
         expect(
           await bundle.stores.progress.getWallet(profile.id),
         ).toMatchObject({ xp: 0, coins: 0 });
+        expect(
+          (await bundle.stores.progress.getStats(profile.id)).completedLevels,
+        ).toBe(0);
+        expect(
+          await bundle.stores.progress.getUnlockedAchievements(profile.id),
+        ).toEqual([]);
       } finally {
         await bundle.close();
       }
@@ -310,6 +326,60 @@ export function runProgressStoreContract(
       }
     });
 
+    it("does not double-award achievement coins when an unlock is repeated", async () => {
+      const bundle = await factory({ clock: fixedClock() });
+      try {
+        const profile = await addProfile(bundle);
+        const input = {
+          levelResult: makeSyntheticLevelResult(
+            "level-achievement-coins",
+            0,
+            0,
+          ),
+          itemStates: [],
+          walletDelta: { xp: 0, coins: 0 },
+          achievementCoins: 10,
+          newAchievements: ["achievement-coins-test"],
+        };
+        await bundle.stores.progress.commitLevelCompletion(profile.id, input);
+        await bundle.stores.progress.commitLevelCompletion(profile.id, input);
+        expect((await bundle.stores.progress.getWallet(profile.id)).coins).toBe(
+          10,
+        );
+        expect(
+          await bundle.stores.progress.getUnlockedAchievements(profile.id),
+        ).toHaveLength(1);
+      } finally {
+        await bundle.close();
+      }
+    });
+
+    it("skips invalid stats records, reports them, and keeps defaults in memory only", async () => {
+      const onCorruptRecord = vi.fn();
+      const bundle = await factory({ clock: fixedClock(), onCorruptRecord });
+      try {
+        const profile = await addProfile(bundle);
+        await bundle.injectCorruptRecord("stats", {
+          profileId: profile.id,
+          schemaVersion: 99,
+        });
+        expect(
+          (await bundle.stores.progress.getStats(profile.id)).completedLevels,
+        ).toBe(0);
+        expect(
+          (await bundle.stores.progress.getStats(profile.id)).completedLevels,
+        ).toBe(0);
+        expect(onCorruptRecord).toHaveBeenCalledTimes(2);
+        expect(onCorruptRecord).toHaveBeenCalledWith(
+          "stats",
+          expect.anything(),
+          expect.anything(),
+        );
+      } finally {
+        await bundle.close();
+      }
+    });
+
     it("awards engine XP on each completion and coins only on first completion", async () => {
       const bundle = await factory({ clock: fixedClock() });
       try {
@@ -331,7 +401,7 @@ export function runProgressStoreContract(
         );
         expect(
           await bundle.stores.progress.getWallet(profile.id),
-        ).toMatchObject({ xp: result.xp * 2, coins: 15 });
+        ).toMatchObject({ xp: result.xp * 2, coins: 45 });
       } finally {
         await bundle.close();
       }
@@ -489,6 +559,124 @@ export function runBackupContract(
           (await destination.stores.progress.getItemStates(profile.id))[0]
             ?.state.updatedAt,
         ).toBe(BASE_TIME + 2000);
+      } finally {
+        await source.close();
+        await destination.close();
+      }
+    });
+
+    it("imports V1 backups as default V2 stats without importing PIN material", async () => {
+      const source = await factory({ clock: fixedClock() });
+      const destination = await factory({ clock: fixedClock() });
+      try {
+        const profile = await source.stores.profiles.create({
+          ...defaultProfile,
+          pin: { salt: "opaque-salt", hash: "opaque-hash", iterations: 5000 },
+        });
+        const backup = JSON.parse(
+          await exportBackup(profile.id, {
+            profileStore: source.stores.profiles,
+            progressStore: source.stores.progress,
+            clock: fixedClock(),
+          }),
+        ) as Record<string, unknown>;
+        delete backup.stats;
+        backup.version = 1;
+        await importBackup(JSON.stringify(backup), {
+          profileStore: destination.stores.profiles,
+          progressStore: destination.stores.progress,
+          clock: fixedClock(),
+        });
+        expect(
+          (await destination.stores.profiles.get(profile.id))?.pin,
+        ).toBeNull();
+        expect(
+          await destination.stores.progress.getStats(profile.id),
+        ).toMatchObject({
+          completedLevels: 0,
+          lastActiveDay: null,
+          profileId: profile.id,
+        });
+      } finally {
+        await source.close();
+        await destination.close();
+      }
+    });
+
+    it("merges stats counters by max and active streak by latest local day", async () => {
+      const source = await factory({ clock: fixedClock() });
+      const destination = await factory({ clock: fixedClock() });
+      try {
+        const profile = await source.stores.profiles.create(defaultProfile);
+        const base = createDefaultProfileStats(
+          profile.id,
+          new Date(BASE_TIME).toISOString(),
+        );
+        await source.stores.progress.commitLevelCompletion(profile.id, {
+          levelResult: makeSyntheticLevelResult("level-stats-merge", 1, 0.5),
+          itemStates: [],
+          walletDelta: { xp: 0, coins: 0 },
+          stats: {
+            ...base,
+            completedLevels: 5,
+            answersTotal: 30,
+            answersCorrect: 25,
+            bestCorrectRun: 10,
+            correctRunCurrent: 4,
+            noHintLevels: 7,
+            successfulDueReviews: 100,
+            streakCurrent: 2,
+            streakBest: 10,
+            lastActiveDay: "2026-12-18",
+          },
+          newAchievements: [],
+        });
+        await destination.stores.profiles.create(defaultProfile);
+        const current = {
+          ...base,
+          completedLevels: 8,
+          answersTotal: 20,
+          answersCorrect: 15,
+          bestCorrectRun: 6,
+          correctRunCurrent: 3,
+          noHintLevels: 3,
+          successfulDueReviews: 40,
+          streakCurrent: 4,
+          streakBest: 6,
+          lastActiveDay: "2026-12-17",
+        };
+        await destination.stores.progress.commitLevelCompletion(profile.id, {
+          levelResult: makeSyntheticLevelResult("level-local-stats", 1, 0.5),
+          itemStates: [],
+          walletDelta: { xp: 0, coins: 0 },
+          stats: current,
+          newAchievements: [],
+        });
+        await importBackup(
+          await exportBackup(profile.id, {
+            profileStore: source.stores.profiles,
+            progressStore: source.stores.progress,
+            clock: fixedClock(),
+          }),
+          {
+            profileStore: destination.stores.profiles,
+            progressStore: destination.stores.progress,
+            clock: fixedClock(),
+          },
+        );
+        expect(
+          await destination.stores.progress.getStats(profile.id),
+        ).toMatchObject({
+          completedLevels: 8,
+          answersTotal: 30,
+          answersCorrect: 25,
+          bestCorrectRun: 10,
+          noHintLevels: 7,
+          successfulDueReviews: 100,
+          lastActiveDay: "2026-12-18",
+          streakCurrent: 2,
+          streakBest: 10,
+        });
       } finally {
         await source.close();
         await destination.close();

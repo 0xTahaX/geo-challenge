@@ -47,10 +47,12 @@ describe("Dexie storage factory and schema", () => {
     await bundle.close();
   });
 
-  it("migrates legacy profiles from schema v1 to v2 with default PIN attempts", async () => {
+  it("migrates schema v2 to v3 by adding the stats table without repairing old profiles", async () => {
     const name = `gc-migration-${++databaseNumber}`;
     const initial = new Dexie(name);
-    initial.version(1).stores(STORAGE_TABLE_SCHEMA);
+    const legacySchema = { ...STORAGE_TABLE_SCHEMA };
+    delete (legacySchema as { stats?: string }).stats;
+    initial.version(2).stores(legacySchema);
     await initial.open();
     await initial.table("profiles").put({
       id: "migration-synthetic-profile",
@@ -60,13 +62,17 @@ describe("Dexie storage factory and schema", () => {
       pin: null,
       createdAt: "2026-12-16T12:00:00.000Z",
       updatedAt: "2026-12-16T12:00:00.000Z",
-      schemaVersion: 1,
+      pinAttempts: { failures: 0, lockedUntil: null },
+      schemaVersion: 2,
     });
     initial.close();
 
     const migrated = await createLocalStorageDatabase(name);
     await migrated.open();
-    expect(migrated.verno).toBe(2);
+    expect(migrated.verno).toBe(3);
+    expect(
+      await migrated.stats.get("migration-synthetic-profile"),
+    ).toBeUndefined();
     expect(
       await migrated.profiles.get("migration-synthetic-profile"),
     ).toMatchObject({

@@ -7,6 +7,7 @@ import {
   PROFILE_SCHEMA_VERSION,
   EMPTY_PIN_ATTEMPTS,
   storedItemStateSchema,
+  storedProfileStatsSchema,
   walletSchema,
   type AchievementUnlock,
   type LevelResult,
@@ -14,6 +15,7 @@ import {
   type Profile,
   type ProfileCreate,
   type StoredItemState,
+  type StoredProfileStats,
   type Wallet,
 } from "@/domain/storage/records";
 import {
@@ -23,7 +25,12 @@ import {
 } from "@/domain/game/model";
 
 export type StorageTable =
-  "profiles" | "itemStates" | "levelResults" | "wallets" | "achievements";
+  | "profiles"
+  | "itemStates"
+  | "levelResults"
+  | "wallets"
+  | "achievements"
+  | "stats";
 
 export type CorruptRecordHandler = (
   table: StorageTable,
@@ -31,8 +38,28 @@ export type CorruptRecordHandler = (
   error: z.ZodError,
 ) => void;
 
+export function parseStatsRecord(
+  value: unknown,
+  profileId: string,
+  onCorruptRecord?: CorruptRecordHandler,
+): StoredProfileStats | null {
+  const parsed = storedProfileStatsSchema.safeParse(value);
+  if (parsed.success && parsed.data.profileId === profileId) return parsed.data;
+  const error = parsed.success
+    ? new z.ZodError([
+        {
+          code: "custom",
+          path: ["profileId"],
+          message: "Stored stats profile mismatch.",
+        },
+      ])
+    : parsed.error;
+  onCorruptRecord?.("stats", value, error);
+  return null;
+}
+
 export type CommitStage =
-  "after-item-states" | "after-level-result" | "after-wallet";
+  "after-item-states" | "after-level-result" | "after-wallet" | "after-rewards";
 export type CommitStageHook = (stage: CommitStage) => void;
 
 export interface StorageDependencies {

@@ -42,6 +42,12 @@ export const levelResultSchema = z.strictObject({
   accuracy: z.number().min(0).max(1),
   hintsUsed: z.number().int().nonnegative(),
   mistakes: z.number().int().nonnegative(),
+  answerCount: z.number().int().nonnegative(),
+  correctAnswers: z.number().int().nonnegative(),
+  bestCorrectRun: z.number().int().nonnegative(),
+  correctRunPrefix: z.number().int().nonnegative(),
+  correctRunSuffix: z.number().int().nonnegative(),
+  dueReviewsSucceeded: z.number().int().nonnegative(),
   itemStateUpdates: z.array(itemStateSchema),
 });
 export type LevelResult = z.infer<typeof levelResultSchema>;
@@ -331,12 +337,45 @@ function finishTransition(
     );
   }, 0);
 
+  let run = 0;
+  let bestCorrectRun = 0;
+  for (const answer of parsedState.answers) {
+    run = answer.correct ? run + 1 : 0;
+    bestCorrectRun = Math.max(bestCorrectRun, run);
+  }
+  let correctRunPrefix = 0;
+  for (const answer of parsedState.answers) {
+    if (!answer.correct) break;
+    correctRunPrefix += 1;
+  }
+  let correctRunSuffix = 0;
+  for (const answer of [...parsedState.answers].reverse()) {
+    if (!answer.correct) break;
+    correctRunSuffix += 1;
+  }
+  const dueReviewsSucceeded = parsedState.initialQuestions.filter(
+    (question) => {
+      const prior = initialStateByKey.get(itemKeyId(question.key));
+      return (
+        prior !== undefined &&
+        prior.dueAt <= ctx.now &&
+        firstAnswers.get(itemKeyId(question.key)) === true
+      );
+    },
+  ).length;
   const result = levelResultSchema.parse({
     stars,
     xp,
     accuracy,
     hintsUsed: parsedState.totalHintsUsed,
     mistakes: parsedState.answers.filter((answer) => !answer.correct).length,
+    answerCount: parsedState.answers.length,
+    correctAnswers: parsedState.answers.filter((answer) => answer.correct)
+      .length,
+    bestCorrectRun,
+    correctRunPrefix,
+    correctRunSuffix,
+    dueReviewsSucceeded,
     itemStateUpdates,
   });
   const finishedState = sessionStateSchema.parse({
