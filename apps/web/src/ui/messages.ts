@@ -178,7 +178,11 @@ export const messages = {
     coins: "سکه",
     switchProfile: "تعویض پروفایل",
     comingSoon: "به‌زودی",
-    journey: "سفر دور دنیا",
+    journey: "مسیر سفر",
+    journeyLocked:
+      "با گرفتن دست‌کم یک ستاره در مرحلهٔ پیشین، این مرحله باز می‌شود.",
+    journeyAvailable: "آمادهٔ بازی",
+    journeyCompleted: "این مرحله را با موفقیت گذرانده‌ای.",
     mapPractice: "تمرین نقشه",
     dailyPuzzle: "معمای روزانه",
     detective: "کارآگاه جغرافیا",
@@ -192,6 +196,9 @@ export const messages = {
     bestStars: "بهترین ستاره‌ها",
     stars: "ستاره",
     levelMissing: "این مرحله پیدا نشد.",
+    levelLockedTitle: "این مرحله هنوز باز نشده است.",
+    levelLockedDescription:
+      "برای باز شدن این مرحله، مرحلهٔ پیشین را با دست‌کم یک ستاره بگذران.",
     loading: "در حال آماده‌سازی مرحله…",
     leave: "ترک مرحله",
     leaveTitle: "از مرحله خارج می‌شوی؟",

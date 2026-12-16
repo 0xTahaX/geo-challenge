@@ -5,6 +5,7 @@ import {
   entitiesForLevel,
   presentQuestion,
   resultSummary,
+  selectJourney,
   selectLevels,
 } from "./level-view";
 
@@ -49,6 +50,45 @@ describe("playable level views", () => {
       bestStars: 3,
       regionNameFa: "منطقهٔ خیالی ابرهای آبی",
     });
+  });
+  it("groups the fictional route in content order and locks later levels until one star", () => {
+    const [firstLevel, secondLevel] = fixtureContent.levels;
+    expect(firstLevel).toBeDefined();
+    expect(secondLevel).toBeDefined();
+    const worlds = selectJourney(fixtureContent, []);
+    expect(worlds).toHaveLength(1);
+    expect(worlds[0]?.titleFa).toBe("جهان داستان‌های خیالی");
+    expect(worlds[0]?.regions.map(({ id }) => id)).toEqual([
+      "region-cloud",
+      "region-lantern",
+    ]);
+    expect(worlds[0]?.regions[0]?.levels[0]?.access).toBe("available");
+    expect(worlds[0]?.regions[1]?.levels[0]?.access).toBe("locked");
+
+    const zeroStarResult = {
+      id: "result-zero",
+      profileId: "profile-a",
+      levelId: firstLevel!.id,
+      stars: 0,
+      xp: 0,
+      accuracy: 0,
+      hintsUsed: 0,
+      mistakes: 1,
+      completedAt: "2026-01-01T00:00:00.000Z",
+      attempts: 1,
+      createdAt: "2026-01-01T00:00:00.000Z",
+      updatedAt: "2026-01-01T00:00:00.000Z",
+      schemaVersion: 1 as const,
+    };
+    expect(
+      selectJourney(fixtureContent, [zeroStarResult])[0]?.regions[1]?.levels[0]
+        ?.access,
+    ).toBe("locked");
+
+    const oneStarResult = { ...zeroStarResult, stars: 1 };
+    const clearedRoute = selectJourney(fixtureContent, [oneStarResult]);
+    expect(clearedRoute[0]?.regions[0]?.levels[0]?.access).toBe("completed");
+    expect(clearedRoute[0]?.regions[1]?.levels[0]?.access).toBe("available");
   });
   it("falls back from locate map modes to fictional choices", () => {
     const level = fixtureContent.levels[0];

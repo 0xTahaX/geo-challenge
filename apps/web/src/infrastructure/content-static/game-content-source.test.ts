@@ -4,6 +4,7 @@ import {
   emptyVerifiedContent,
 } from "@/infrastructure/content-static/fixture-content";
 import {
+  gameContentSchema,
   resolveContentMode,
   resolveGameContent,
 } from "@/domain/ports/game-content-source";
@@ -34,6 +35,16 @@ describe("content mode resolution", () => {
       }),
     ).toThrow();
   });
+  it("rejects regions that reference a missing world", () => {
+    expect(() =>
+      gameContentSchema.parse({
+        ...fixtureContent,
+        regions: fixtureContent.regions.map((region, index) =>
+          index === 0 ? { ...region, worldId: "missing-world" } : region,
+        ),
+      }),
+    ).toThrow();
+  });
   it("keeps verified empty and fixture-only material out of verified resolution", () => {
     expect(
       resolveGameContent({
@@ -41,7 +52,7 @@ describe("content mode resolution", () => {
         fixture: fixtureContent,
         verified: emptyVerifiedContent,
       }),
-    ).toEqual({ entities: [], regions: [], levels: [] });
+    ).toEqual({ entities: [], worlds: [], regions: [], levels: [] });
     expect(fixtureContent.entities).toHaveLength(12);
     expect(fixtureContent.regions).toHaveLength(3);
     expect(

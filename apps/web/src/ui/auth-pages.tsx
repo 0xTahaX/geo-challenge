@@ -18,7 +18,7 @@ import { useStores } from "./stores-context";
 import { messages } from "./messages";
 import { suggestNickname } from "@/domain/auth/suggest-nickname";
 import { useGameContent } from "./game-content-context";
-import { selectLevels } from "@/application/game/level-view";
+import { selectJourney } from "@/application/game/level-view";
 import { progressToNextTitle, type ProfileStats } from "@/domain/rewards";
 
 function LoadingState() {
@@ -611,15 +611,7 @@ export function HomePage() {
   );
   const [stats, setStats] = useState<ProfileStats | null>(null);
   const numberFormat = useMemo(() => new Intl.NumberFormat("fa"), []);
-  const [levels, setLevels] = useState<
-    Array<{
-      id: string;
-      titleFa: string;
-      descriptionFa: string;
-      regionNameFa: string;
-      bestStars: number;
-    }>
-  >([]);
+  const [journey, setJourney] = useState<ReturnType<typeof selectJourney>>([]);
   const { mode, content } = useGameContent();
   const [failed, setFailed] = useState(false);
 
@@ -658,7 +650,7 @@ export function HomePage() {
           setProfile(currentProfile);
           setWallet({ xp: currentWallet.xp, coins: currentWallet.coins });
           setStats(currentStats);
-          setLevels(selectLevels(content, results));
+          setJourney(selectJourney(content, results));
         }
       } catch {
         if (active) setFailed(true);
@@ -783,30 +775,72 @@ export function HomePage() {
           </h2>
           {mode === "verified" ? (
             <p className="empty-state">{messages.play.verifiedSoon}</p>
-          ) : levels.length === 0 ? (
+          ) : journey.length === 0 ? (
             <p className="empty-state">{messages.play.noLevels}</p>
           ) : (
-            <ul className="level-list">
-              {levels.map((level) => (
-                <li className="level-card" key={level.id}>
-                  <div>
-                    <h3>{level.titleFa}</h3>
-                    <p>
-                      {level.regionNameFa} · {level.descriptionFa}
-                    </p>
-                    <p>
-                      {messages.play.bestStars}:{" "}
-                      <span
-                        aria-label={`${level.bestStars} ${messages.play.stars}`}
-                      >
-                        {"★".repeat(level.bestStars)}
-                        {"☆".repeat(3 - level.bestStars)}
-                      </span>
-                    </p>
-                  </div>
-                  <Link className="button-primary" href={`/play/${level.id}`}>
-                    {messages.play.start}
-                  </Link>
+            <ul className="journey-world-list">
+              {journey.map((world) => (
+                <li className="journey-world" key={world.id}>
+                  <article aria-labelledby={`journey-world-${world.id}`}>
+                    <h3
+                      className="section-title"
+                      id={`journey-world-${world.id}`}
+                    >
+                      {world.titleFa}
+                    </h3>
+                    <p>{world.descriptionFa}</p>
+                    <ol className="journey-region-list">
+                      {world.regions.map((region) => (
+                        <li className="journey-region" key={region.id}>
+                          <h4>{region.nameFa}</h4>
+                          <ol className="journey-level-list">
+                            {region.levels.map((level) => (
+                              <li
+                                className={`level-card journey-node journey-node-${level.access}`}
+                                key={level.id}
+                              >
+                                <div className="journey-node-copy">
+                                  <h5>{level.titleFa}</h5>
+                                  <p>{level.descriptionFa}</p>
+                                  <p>
+                                    {messages.play.bestStars}:{" "}
+                                    <span
+                                      aria-label={`${messages.play.bestStars} ${numberFormat.format(level.bestStars)} ${messages.play.stars}`}
+                                    >
+                                      {"★".repeat(level.bestStars)}
+                                      {"☆".repeat(3 - level.bestStars)}
+                                    </span>
+                                  </p>
+                                  <p className="journey-node-state">
+                                    {level.access === "locked"
+                                      ? messages.home.journeyLocked
+                                      : level.access === "completed"
+                                        ? messages.home.journeyCompleted
+                                        : messages.home.journeyAvailable}
+                                  </p>
+                                </div>
+                                {level.access === "locked" ? (
+                                  <span
+                                    className="journey-lock-mark"
+                                    aria-hidden="true"
+                                  >
+                                    ◇
+                                  </span>
+                                ) : (
+                                  <Link
+                                    className="button-primary"
+                                    href={`/play/${level.id}`}
+                                  >
+                                    {messages.play.start}
+                                  </Link>
+                                )}
+                              </li>
+                            ))}
+                          </ol>
+                        </li>
+                      ))}
+                    </ol>
+                  </article>
                 </li>
               ))}
             </ul>

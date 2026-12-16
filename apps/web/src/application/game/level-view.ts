@@ -23,6 +23,83 @@ export function selectLevels(
   }));
 }
 
+export type JourneyLevelAccess = "available" | "completed" | "locked";
+
+export interface JourneyLevelNode {
+  id: string;
+  titleFa: string;
+  descriptionFa: string;
+  bestStars: number;
+  attempts: number;
+  access: JourneyLevelAccess;
+}
+
+export interface JourneyRegionNode {
+  id: string;
+  nameFa: string;
+  levels: JourneyLevelNode[];
+}
+
+export interface JourneyWorldNode {
+  id: string;
+  titleFa: string;
+  descriptionFa: string;
+  regions: JourneyRegionNode[];
+}
+
+/**
+ * Builds an ordered journey path from content and saved best-star results.
+ * The first level is open; each following level opens after its predecessor
+ * earns at least one star. Replay access is retained for completed levels.
+ */
+export function selectJourney(
+  content: GameContent,
+  results: readonly StoredLevelResult[],
+): JourneyWorldNode[] {
+  let previousLevelCleared = true;
+  const worlds = content.worlds.map((world) => ({
+    id: world.id,
+    titleFa: world.titleFa,
+    descriptionFa: world.descriptionFa,
+    regions: content.regions
+      .filter((region) => region.worldId === world.id)
+      .map((region) => ({
+        id: region.id,
+        nameFa: region.nameFa,
+        levels: content.levels
+          .filter((level) => level.regionId === region.id)
+          .map((level) => {
+            const matchingResults = results.filter(
+              (result) => result.levelId === level.id,
+            );
+            const bestStars = matchingResults.reduce(
+              (best, result) => Math.max(best, result.stars),
+              0,
+            );
+            const node: JourneyLevelNode = {
+              id: level.id,
+              titleFa: level.titleFa,
+              descriptionFa: level.descriptionFa,
+              bestStars,
+              attempts: matchingResults.reduce(
+                (total, result) => total + result.attempts,
+                0,
+              ),
+              access: !previousLevelCleared
+                ? "locked"
+                : bestStars > 0
+                  ? "completed"
+                  : "available",
+            };
+            previousLevelCleared = previousLevelCleared && bestStars >= 1;
+            return node;
+          }),
+      }))
+      .filter((region) => region.levels.length > 0),
+  }));
+  return worlds.filter((world) => world.regions.length > 0);
+}
+
 export function entitiesForLevel(
   content: GameContent,
   level: GameLevel,
