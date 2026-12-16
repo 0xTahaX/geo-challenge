@@ -1,6 +1,6 @@
 # GC-P1-001 geography data coverage
 
-This report records the join and consistency state of the existing import and bundled map without changing either source.
+This report records the join and consistency state of the existing import and bundled map without changing either source. Following GC-P1-001d, the map's DRAFT inclusion list renders the 174 geometries with ISO numeric IDs out of 177 source geometries; the three ID-less geometries below are now excluded from rendering and selection. See `docs/GC-P1-001d-map-report.md` for the complete count and owner-review list.
 
 ## Legacy-country to map coverage
 

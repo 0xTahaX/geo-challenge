@@ -1,3 +1,13 @@
+# `apps/web` guidance addendum
+
+The repository-root `AGENTS.md` is authoritative; follow its required reading, rules, report format, and PR process. This file adds only app-specific context.
+
+- Keep new application code under `apps/web`; preserve the root legacy app and its data. Within this app, keep domain TypeScript pure and wire infrastructure at the composition root.
+- Geography joins use ISO numeric IDs only. Follow the root content policy for inclusion lists, sourcing, verification, and sensitive or disputed geography; never infer missing facts or match by name.
+- Keep Persian UI strings in `src/ui/messages.ts` and use CSS logical layout properties. Do not add student personal data, free-text chat, analytics, or third-party trackers.
+- Local setup: from `apps/web`, run `npm ci`; use `npm run dev` for the app. Validate with `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test`, `npx playwright install --with-deps chromium`, `npm run test:e2e`, and `npm run build`. The legacy root tests are `npm test` from the repository root.
+- Map/content importer: `npm run data:import:legacy` (from `apps/web`). Review generated data diffs; do not modify imported facts or provenance unless explicitly authorized.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

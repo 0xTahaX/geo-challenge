@@ -7,6 +7,7 @@ import {
   parseWorldAtlasTopology,
 } from "./world-atlas-topology";
 import { loadLegacyCountryReference } from "./legacy-country-reference";
+import { loadMapInclusionList } from "./map-inclusion-list";
 
 const assetPath = fileURLToPath(
   new URL("../../../public/maps/countries-110m.json", import.meta.url),
@@ -32,6 +33,25 @@ describe("local world-atlas topology", () => {
     expect(() => parseWorldAtlasTopology(input)).toThrow(
       /Duplicate ISO numeric map identifier/,
     );
+  });
+
+  it("includes exactly every geometry with an ISO numeric ID in the DRAFT list", async () => {
+    const input: unknown = JSON.parse(await readFile(assetPath, "utf8"));
+    const features = parseWorldAtlasTopology(input);
+    const included = loadMapInclusionList();
+    const geometryIds = features.flatMap((item) =>
+      item.mapId ? [item.mapId] : [],
+    );
+    expect(features).toHaveLength(177);
+    expect(geometryIds).toHaveLength(174);
+    expect(included.size).toBe(174);
+    expect([...included].sort()).toEqual([...geometryIds].sort());
+    expect(
+      features
+        .filter((item) => item.mapId === null)
+        .map(({ englishName }) => englishName)
+        .sort(),
+    ).toEqual(["Kosovo", "N. Cyprus", "Somaliland"]);
   });
 
   it("has an ISO numeric map feature for each imported legacy record", async () => {

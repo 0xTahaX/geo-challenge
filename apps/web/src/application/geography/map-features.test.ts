@@ -6,6 +6,7 @@ import {
 import {
   geographyCountrySchema,
   type GeographyCountry,
+  type IsoNumericCode,
 } from "@/domain/geography/country";
 
 const provenance = {
@@ -49,8 +50,10 @@ const geometry: RawWorldMapFeature["geometry"] = {
   ],
 };
 
+const included = (...ids: string[]) => new Set(ids as IsoNumericCode[]);
+
 describe("prepareWorldMapFeatures", () => {
-  it("joins ISO numeric geometry IDs to the matching country ID and uses its Persian label", () => {
+  it("joins included ISO numeric geometry IDs to country records and uses Persian labels", () => {
     const result = prepareWorldMapFeatures(
       [
         {
@@ -60,6 +63,7 @@ describe("prepareWorldMapFeatures", () => {
         },
       ],
       [country("IR", "364", "ایران")],
+      included("364"),
     );
     expect(result[0].properties).toEqual({
       mapId: "364",
@@ -68,7 +72,7 @@ describe("prepareWorldMapFeatures", () => {
     });
   });
 
-  it("preserves map-only features without manufacturing a geography record", () => {
+  it("preserves an included map-only geometry without manufacturing a geography record", () => {
     const result = prepareWorldMapFeatures(
       [
         {
@@ -78,6 +82,7 @@ describe("prepareWorldMapFeatures", () => {
         },
       ],
       [country("IR", "364", "ایران")],
+      included("840"),
     );
     expect(result[0].properties).toEqual({
       mapId: "840",
@@ -86,11 +91,27 @@ describe("prepareWorldMapFeatures", () => {
     });
   });
 
-  it("leaves features without a map ID unlinked", () => {
+  it("filters out geometries outside the inclusion list even when their names look familiar", () => {
+    const result = prepareWorldMapFeatures(
+      [
+        {
+          mapId: "840" as RawWorldMapFeature["mapId"],
+          englishName: "Iran",
+          geometry,
+        },
+      ],
+      [country("IR", "364", "ایران")],
+      included("364"),
+    );
+    expect(result).toEqual([]);
+  });
+
+  it("excludes geometries without an ISO numeric ID", () => {
     const result = prepareWorldMapFeatures(
       [{ mapId: null, englishName: "Unresolved map geometry", geometry }],
       [],
+      included(),
     );
-    expect(result[0].properties.countryId).toBeNull();
+    expect(result).toEqual([]);
   });
 });
