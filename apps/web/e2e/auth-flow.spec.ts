@@ -87,7 +87,7 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
       ).toBeVisible();
     }
   }
-  await expect(page.getByText(/زمان باقی‌مانده/u)).toBeVisible();
+  await expect(page.locator("#pin-feedback")).toContainText(/زمان باقی‌مانده/u);
   await expectNoSevereAxe(page);
   await page.clock.fastForward(30_100);
   await pinInput.focus();
