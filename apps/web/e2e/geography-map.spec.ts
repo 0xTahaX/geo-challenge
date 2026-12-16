@@ -57,7 +57,7 @@ async function expectMapReady(page: Page) {
 test("renders only the DRAFT inclusion-list geometries and selects by pointer", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto("/map");
   await expectMapReady(page);
   const mapSvg = page.locator('svg[id$="-svg"]');
   await expect(mapSvg.locator("path")).toHaveCount(174);
@@ -82,7 +82,7 @@ test("renders only the DRAFT inclusion-list geometries and selects by pointer", 
 test("supports keyboard focus and keyboard country selection", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto("/map");
   await expectMapReady(page);
 
   const iran = page.getByRole("button", { name: "ایران" });
@@ -97,7 +97,7 @@ test("supports keyboard focus and keyboard country selection", async ({
 });
 
 test("supports zoom controls and pointer panning", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/map");
   await expectMapReady(page);
 
   const mapGroup = page.locator("svg g").first();
@@ -134,7 +134,7 @@ test("announces loading until the local map asset is available", async ({
     await route.continue();
   });
 
-  const navigation = page.goto("/");
+  const navigation = page.goto("/map");
   await expect(page.getByRole("status")).toContainText(
     "نقشهٔ محلی در حال بارگذاری است",
   );
@@ -158,7 +158,7 @@ test("shows a map load error and retries successfully", async ({ page }) => {
     await route.continue();
   });
 
-  await page.goto("/");
+  await page.goto("/map");
   await expect
     .poll(() => attempts, { timeout: 15_000 })
     .toBeGreaterThanOrEqual(2);
@@ -176,7 +176,7 @@ test("shows a map load error and retries successfully", async ({ page }) => {
 test("has no serious or critical axe accessibility violations on the map page", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto("/map");
   await expectMapReady(page);
 
   const results = await new AxeBuilder({ page }).analyze();

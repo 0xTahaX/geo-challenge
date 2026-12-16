@@ -50,6 +50,7 @@ export async function exportBackup(
       nickname: profile.nickname,
       avatarId: profile.avatarId,
       tier: profile.tier,
+      pinAttempts: profile.pinAttempts,
       createdAt: profile.createdAt,
       updatedAt: profile.updatedAt,
       schemaVersion: profile.schemaVersion,
@@ -95,6 +96,7 @@ export async function importBackup(
       avatarId: backup.profile.avatarId,
       tier: backup.profile.tier,
       pin: null,
+      pinAttempts: backup.profile.pinAttempts,
       createdAt: backup.profile.createdAt,
       updatedAt: backup.profile.updatedAt,
     });

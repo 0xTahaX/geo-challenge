@@ -4,6 +4,8 @@ import {
   achievementUnlockSchema,
   levelResultSchema,
   profileSchema,
+  PROFILE_SCHEMA_VERSION,
+  EMPTY_PIN_ATTEMPTS,
   storedItemStateSchema,
   walletSchema,
   type AchievementUnlock,
@@ -105,7 +107,7 @@ export function parseAchievement(
 
 export function parseCreateProfile(
   input: ProfileCreate,
-): Pick<Profile, "nickname" | "avatarId" | "tier" | "pin"> &
+): Pick<Profile, "nickname" | "avatarId" | "tier" | "pin" | "pinAttempts"> &
   Partial<Pick<Profile, "id" | "createdAt" | "updatedAt">> {
   return z
     .strictObject({
@@ -114,6 +116,7 @@ export function parseCreateProfile(
       avatarId: profileSchema.shape.avatarId,
       tier: profileSchema.shape.tier,
       pin: profileSchema.shape.pin.default(null),
+      pinAttempts: profileSchema.shape.pinAttempts.default(EMPTY_PIN_ATTEMPTS),
       createdAt: profileSchema.shape.createdAt.optional(),
       updatedAt: profileSchema.shape.updatedAt.optional(),
     })
@@ -132,9 +135,10 @@ export function makeProfile(
     avatarId: parsed.avatarId,
     tier: parsed.tier,
     pin: parsed.pin,
+    pinAttempts: parsed.pinAttempts,
     createdAt: parsed.createdAt ?? now,
     updatedAt: parsed.updatedAt ?? now,
-    schemaVersion: 1,
+    schemaVersion: PROFILE_SCHEMA_VERSION,
   });
 }
 

@@ -17,6 +17,8 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    env:
+      SESSION_SECRET: "ci-only-secret-not-for-production-use-32-bytes"
     defaults:
       run:
         working-directory: apps/web

@@ -36,7 +36,7 @@ The memory adapter serializes writes and stages map changes before replacing liv
 
 Every record returned from IndexedDB is parsed through its table's Zod schema. Invalid records are omitted and, when supplied, reported to `onCorruptRecord(table, value, error)`. A reporting callback that itself throws is contained so it cannot turn a read into an application exception. No silent coercion or field repair is performed.
 
-The current Dexie database schema is version 1. `registerNoopVersion2Migration()` is a tested template showing how to register a future v1→v2 upgrade; production opens v1 only. Record `schemaVersion` values remain separate from Dexie's database version.
+The current Dexie database schema is version 2. Its tested v1→v2 migration adds `pinAttempts: { failures: 0, lockedUntil: null }` to existing profiles and bumps their profile `schemaVersion` to 2; other tables keep their own record version. Record `schemaVersion` values remain separate from Dexie's database version.
 
 `createLocalStores()` is asynchronous and must be called client-side from a composition root, never at module import time or during SSR. It explicitly tests IndexedDB availability/opening. If `indexedDB` is absent or opening fails (including private-mode restrictions), it returns the in-memory adapter with `persistent: false`; otherwise it returns the Dexie stores with `persistent: true`. No UI warning is implemented here.
 

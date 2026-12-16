@@ -9,11 +9,22 @@ import {
 } from "../game/model";
 
 export const RECORD_SCHEMA_VERSION = 1 as const;
+export const PROFILE_SCHEMA_VERSION = 2 as const;
 export const isoTimestampSchema = z.iso.datetime();
+
+export const pinAttemptsSchema = z.strictObject({
+  failures: z.number().int().nonnegative(),
+  lockedUntil: isoTimestampSchema.nullable(),
+});
+export type PinAttempts = z.infer<typeof pinAttemptsSchema>;
+export const EMPTY_PIN_ATTEMPTS: PinAttempts = {
+  failures: 0,
+  lockedUntil: null,
+};
 
 const persianNicknameCharacters =
   /^[\u0621-\u063A\u0641-\u064A\u067E\u0686\u0698\u06A9\u06AF\u06CC\u06BE\u06C0\u06C1\u06F0-\u06F9\u0660-\u0669 \u200c]+$/u;
-const nicknameSchema = z
+export const nicknameSchema = z
   .string()
   .refine(
     (value) =>
@@ -42,6 +53,8 @@ export const opaquePinSchema = z.strictObject({
   salt: z.string().min(1).max(256),
   hash: z.string().min(1).max(512),
   iterations: z.number().int().positive().max(10_000_000),
+  /** Optional only for GC-P2-002 opaque legacy records; new hashes always include it. */
+  algorithm: z.literal("PBKDF2-HMAC-SHA-256").optional(),
 });
 export type OpaquePin = z.infer<typeof opaquePinSchema>;
 
@@ -51,9 +64,10 @@ export const profileSchema = z.strictObject({
   avatarId: z.string().min(1).max(128),
   tier: tierSchema,
   pin: opaquePinSchema.nullable(),
+  pinAttempts: pinAttemptsSchema,
   createdAt: isoTimestampSchema,
   updatedAt: isoTimestampSchema,
-  schemaVersion: z.literal(RECORD_SCHEMA_VERSION),
+  schemaVersion: z.literal(PROFILE_SCHEMA_VERSION),
 });
 export type Profile = z.infer<typeof profileSchema>;
 
@@ -63,6 +77,7 @@ export const profileCreateSchema = z.strictObject({
   avatarId: z.string().min(1).max(128),
   tier: tierSchema,
   pin: opaquePinSchema.nullable().default(null),
+  pinAttempts: pinAttemptsSchema.default(EMPTY_PIN_ATTEMPTS),
   createdAt: isoTimestampSchema.optional(),
   updatedAt: isoTimestampSchema.optional(),
 });
@@ -74,6 +89,7 @@ export const profileUpdateSchema = z
     avatarId: z.string().min(1).max(128).optional(),
     tier: tierSchema.optional(),
     pin: opaquePinSchema.nullable().optional(),
+    pinAttempts: pinAttemptsSchema.optional(),
   })
   .refine((value) => Object.keys(value).length > 0, {
     message: "At least one profile field must be updated.",
