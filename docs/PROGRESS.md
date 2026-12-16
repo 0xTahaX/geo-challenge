@@ -168,7 +168,7 @@
 | ۲۰۲۶-۱۲-۱۶ | PR #6 برای GC-P2-003 به‌دست مالک در `2026-12-16 12:23 UTC` با merge commit `28ead3ebbb52b6a771190a0a0c530ff2ebf79e3a` ادغام شد؛ CI run `49795173236` سبز بود. | GC-P2-003 در `main` تأیید شد. | وضعیت PR و CI با `gh` بررسی شد. | تأییدشده |
 | ۲۰۲۶-۱۲-۱۶ | تلاش نخست GC-P1-002 به‌دلیل دسترسی‌نداشتن sandbox ایجنت به UN و Wikidata متوقف شد. | هیچ داده یا واقعیتی تغییر نکرد. | پس از شکست اتصال HTTPS به endpointهای رسمی، طبق دستور توقف شد؛ این task ابزار fetch دستی/runner را فراهم می‌کند. | متوقف‌شده |
 | ۲۰۲۶-۱۲-۱۶ | در کارت پروفایل دانش‌آموز، برچسب دکمه «دانش‌آموزم» عمل را توضیح نمی‌دهد؛ باید به عبارتی مثل «انتخاب» تغییر کند. | متن رابط برای GC-P2-004 پیگیری شود. | مورد گزارش شد؛ در این task هیچ UIای تغییر نمی‌کند. | باز |
-| ۲۰۲۶-۱۲-۱۶ | PR #7 برای GC-P1-002a علیه `main` باز شد؛ CI run `49801425222` سبز و Vercel Preview Comments موفق است. | ابزار snapshot و بهداشت SSR آمادهٔ بازبینی‌اند؛ دریافت داده هنوز دستی و اجرا‌نشده است. | پس از ادغام، workflow باید توسط مالک از Actions اجرا شود؛ این PR ادغام نشده است. | در حال انجام |
+| ۲۰۲۶-۱۲-۱۶ | PR #7 برای GC-P1-002a علیه `main` باز شد؛ CI run `49801923754` سبز و Vercel Preview Comments موفق است. | ابزار snapshot و بهداشت SSR آمادهٔ بازبینی‌اند؛ دریافت داده هنوز دستی و اجرا‌نشده است. | پس از ادغام، workflow باید توسط مالک از Actions اجرا شود؛ این PR ادغام نشده است. | در حال انجام |
 
 ---
 
@@ -189,13 +189,13 @@
 
 ### GC-P1-002a — ابزار snapshot منبع و بهداشت IndexedDB
 
-- **وضعیت:** پیاده‌سازی و بررسی محلی تکمیل؛ PR #7 باز علیه `main`؛ CI run `49801425222` همهٔ مراحل را سبز کرد (از جمله ۹ تست Playwright/axe و build) و Vercel Preview Comments موفق است. workflow دریافت منابع فقط پس از ادغام و dispatch مالک از `main` قابل اجراست و تا اولین اجرای مالک **آزموده‌نشده** است.
+- **وضعیت:** پیاده‌سازی و بررسی محلی تکمیل؛ PR #7 باز علیه `main`؛ CI run `49801923754` همهٔ مراحل را سبز کرد (از جمله ۹ تست Playwright/axe و build) و Vercel Preview Comments موفق است. workflow دریافت منابع فقط پس از ادغام و dispatch مالک از `main` قابل اجراست و تا اولین اجرای مالک **آزموده‌نشده** است.
 - **تغییرات:** fetch سریالی با timeout/حداکثر سه retry، queryهای ثبت‌شدهٔ Wikidata، manifest با SHA-256/اندازه/مجوز evidence، inbox دستی اعتبارسنجی‌شده با Zod، workflow dispatch-only و مستندات فارسی. manifest اولیه خالی است تا snapshot واقعی را مالک از workflow بگیرد؛ هیچ واقعیت جغرافیایی یا inclusion-list تغییر نکرد.
 - **بهداشت SSR:** Dexie اکنون lazy-load می‌شود؛ تست با getter پرتاب‌کننده ثابت می‌کند import storage و render سمت سرور `indexedDB` را نمی‌خوانند و factory فقط هنگام فراخوانی آن را می‌سنجد.
-- **تأیید محلی:** `npm run data:import:legacy` (۶۹ رکورد، ۰ رد، بدون diff داده)، lint، format، typecheck، `npm test` (۲۴ فایل، ۱۳۹ تست) و build سبز شدند. fixtureهای منبع synthetic و غیرجغرافیایی‌اند؛ dependency جدیدی افزوده نشد.
+- **تأیید محلی:** `npm run data:import:legacy` (۶۹ رکورد، ۰ رد، بدون diff داده)، lint، format، typecheck، `npm test` (۲۴ فایل، ۱۴۰ تست) و build سبز شدند. fixtureهای منبع synthetic و غیرجغرافیایی‌اند؛ dependency جدیدی افزوده نشد.
 - **workflow هنوز اجرا نشده:** پس از اولین owner run، در log بررسی شود: branch `data-snapshots/<UTC-date>-<run-id>`؛ هفت snapshot و HTTP statusهای موفق؛ JSON نتیجه‌ها؛ license evidence خام و مقدار `unknown` در صورت ابهام؛ زمان، اندازه و SHA-256 هر مدخل manifest؛ خلاصهٔ job؛ و این‌که branch فقط `apps/web/data/sources/**` دارد و در شکست هیچ pushی رخ نداده است.
 - **گام بعدی:** ادغام پس از CI سبز → مالک از Actions، `Fetch sources` را روی `main` اجرا و branch/log را بازبینی کند → GC-P1-002b. مالک همچنین `SESSION_SECRET` را در Vercel برای Production و Preview تنظیم، Redeploy کند و ورود سایت مستقرشده را تأیید کند.
-- **معیارهای این task:** ۱) PR جدید و CI سبز: **برآورده شد** — PR #7 / run `49801425222`؛ ۲) scripts/query/manifest/inbox/workflow: **پیاده‌سازی شد**؛ ۳) تست‌های synthetic: **موفق**؛ ۴) تست IndexedDB SSR: **موفق**؛ ۵) Progress: **به‌روزرسانی شد**؛ ۶) docs/task: **ایجاد شد**؛ ۷) آزموده‌نشده‌بودن workflow و log checks: **مستند شد، اجرای واقعی در انتظار مالک**.
+- **معیارهای این task:** ۱) PR جدید و CI سبز: **برآورده شد** — PR #7 / run `49801923754`؛ ۲) scripts/query/manifest/inbox/workflow: **پیاده‌سازی شد**؛ ۳) تست‌های synthetic: **موفق**؛ ۴) تست IndexedDB SSR: **موفق**؛ ۵) Progress: **به‌روزرسانی شد**؛ ۶) docs/task: **ایجاد شد**؛ ۷) آزموده‌نشده‌بودن workflow و log checks: **مستند شد، اجرای واقعی در انتظار مالک**.
 - **انحراف/محدودیت:** runner هنوز snapshot واقعی نگرفته است؛ در این task fetch شبکه‌ای اجرا نشد. هر منبع/مجوز نامشخص تا ثبت evidence رسمی `unknown` می‌ماند.
 
 ---
