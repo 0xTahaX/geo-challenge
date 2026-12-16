@@ -242,7 +242,7 @@ export const messages = {
     backHome: "بازگشت به فهرست مرحله‌ها",
     unknown: "چنین مرحله‌ای در محتوای فعال وجود ندارد.",
     empty: "محتوای این مرحله کامل نیست و نمی‌توان آن را شروع کرد.",
-    questionPrompt: (number: number, total: number) =>
+    questionPrompt: (number: number | string, total: number | string) =>
       `چالش ${number} از ${total}`,
   },
   practice: {

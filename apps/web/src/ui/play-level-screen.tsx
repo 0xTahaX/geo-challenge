@@ -365,8 +365,8 @@ export function PlayLevelScreen() {
                   ? messages.play.resultTitle
                   : question
                     ? messages.play.questionPrompt(
-                        session.cursor + 1,
-                        session.queue.length,
+                        numberFormat.format(session.cursor + 1),
+                        numberFormat.format(session.queue.length),
                       )
                     : messages.play.resultTitle}
             </h1>
