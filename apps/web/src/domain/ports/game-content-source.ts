@@ -1,8 +1,15 @@
 import { z } from "zod";
 import { gameEntitySchema } from "../game/model";
 
+export const gameWorldSchema = z.strictObject({
+  id: z.string().min(1).max(80),
+  titleFa: z.string().min(1).max(120),
+  descriptionFa: z.string().min(1).max(240),
+});
+
 export const fictionalRegionSchema = z.strictObject({
   id: z.string().min(1).max(80),
+  worldId: z.string().min(1).max(80),
   nameFa: z.string().min(1).max(120),
 });
 
@@ -28,11 +35,13 @@ export type GameLevel = z.infer<typeof gameLevelSchema>;
 export const gameContentSchema = z
   .strictObject({
     entities: z.array(playableEntitySchema),
+    worlds: z.array(gameWorldSchema),
     regions: z.array(fictionalRegionSchema),
     levels: z.array(gameLevelSchema),
   })
-  .superRefine(({ entities, regions, levels }, ctx) => {
+  .superRefine(({ entities, worlds, regions, levels }, ctx) => {
     const entityIds = new Set(entities.map(({ id }) => id));
+    const worldIds = new Set(worlds.map(({ id }) => id));
     const regionIds = new Set(regions.map(({ id }) => id));
     if (entityIds.size !== entities.length)
       ctx.addIssue({
@@ -40,12 +49,26 @@ export const gameContentSchema = z
         path: ["entities"],
         message: "Entity IDs must be unique.",
       });
+    if (worldIds.size !== worlds.length)
+      ctx.addIssue({
+        code: "custom",
+        path: ["worlds"],
+        message: "World IDs must be unique.",
+      });
     if (regionIds.size !== regions.length)
       ctx.addIssue({
         code: "custom",
         path: ["regions"],
         message: "Region IDs must be unique.",
       });
+    regions.forEach((region, index) => {
+      if (!worldIds.has(region.worldId))
+        ctx.addIssue({
+          code: "custom",
+          path: ["regions", index, "worldId"],
+          message: "Unknown world.",
+        });
+    });
     if (new Set(levels.map(({ id }) => id)).size !== levels.length)
       ctx.addIssue({
         code: "custom",

@@ -8,6 +8,7 @@ import {
   entityForQuestion,
   entitiesForLevel,
   presentQuestion,
+  selectJourney,
 } from "@/application/game/level-view";
 import {
   createGameContext,
@@ -51,6 +52,7 @@ export function PlayLevelScreen() {
   const [answer, setAnswer] = useState("");
   const [leaving, setLeaving] = useState(false);
   const [loadFailed, setLoadFailed] = useState(false);
+  const [levelLocked, setLevelLocked] = useState(false);
   const [finalResult, setFinalResult] = useState<LevelResult | null>(null);
   const [completion, setCompletion] = useState<Awaited<
     ReturnType<typeof completeLevel>
@@ -81,6 +83,7 @@ export function PlayLevelScreen() {
     void (async () => {
       try {
         const response = await fetch("/api/session", { cache: "no-store" });
+        if (active) setLevelLocked(false);
         if (!response.ok) {
           router.replace("/login");
           return;
@@ -99,6 +102,18 @@ export function PlayLevelScreen() {
         const currentProfile = await stores.profiles.get(identity.profileId);
         if (!currentProfile || !level) {
           if (active && !currentProfile) setLoadFailed(true);
+          return;
+        }
+        const levelResults = await stores.progress.getLevelResults(
+          currentProfile.id,
+        );
+        const route = selectJourney(content, levelResults);
+        const routeNode = route
+          .flatMap((world) => world.regions)
+          .flatMap((region) => region.levels)
+          .find((node) => node.id === level.id);
+        if (!routeNode || routeNode.access === "locked") {
+          if (active) setLevelLocked(true);
           return;
         }
         const levelEntities = entitiesForLevel(content, level);
@@ -234,6 +249,21 @@ export function PlayLevelScreen() {
         {fixtureNotice}
         <section className="content-card">
           <h1 className="section-title">{messages.play.levelMissing}</h1>
+          <Link href="/home" className="button-primary">
+            {messages.play.backHome}
+          </Link>
+        </section>
+      </main>
+    );
+  if (levelLocked)
+    return (
+      <main className="page-frame">
+        {fixtureNotice}
+        <section className="content-card" aria-labelledby="locked-level-title">
+          <h1 id="locked-level-title" className="section-title">
+            {messages.play.levelLockedTitle}
+          </h1>
+          <p>{messages.play.levelLockedDescription}</p>
           <Link href="/home" className="button-primary">
             {messages.play.backHome}
           </Link>

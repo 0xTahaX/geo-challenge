@@ -51,7 +51,7 @@ test("fictional journey completes, awards progress, and persists after reload", 
     "fixture content is intentionally hidden in verified mode",
   );
   await createAndEnterProfile(page);
-  await expect(page.getByRole("link", { name: "شروع مرحله" })).toHaveCount(2);
+  await expect(page.getByRole("link", { name: "شروع مرحله" })).toHaveCount(1);
   await expect(page.locator(".wallet-grid dd").first()).toHaveText("۰");
   await expectNoSevereAxe(page);
   await page.getByRole("link", { name: "شروع مرحله" }).first().click();
@@ -423,4 +423,46 @@ test("fixture gameplay unlocks the complete achievement catalog and every title"
   await expectNoSevereAxe(page);
   await page.reload();
   await expect(page.locator(".achievement-tile.is-unlocked")).toHaveCount(9);
+});
+
+test("fictional journey unlocks the next route node after a completed level", async ({
+  page,
+}) => {
+  test.skip(
+    process.env.NEXT_PUBLIC_CONTENT_MODE === "verified",
+    "fictional fixture journey is hidden in verified mode",
+  );
+  await createAndEnterProfile(page);
+  const journeyNodes = page.locator(".journey-node");
+  await expect(journeyNodes).toHaveCount(2);
+  await expect(journeyNodes.nth(0)).toHaveClass(/journey-node-available/u);
+  await expect(journeyNodes.nth(1)).toHaveClass(/journey-node-locked/u);
+  await expect(
+    journeyNodes.nth(1).getByRole("link", { name: "شروع مرحله" }),
+  ).toHaveCount(0);
+  await expectNoSevereAxe(page);
+  await page.goto("/play/level-lanterns");
+  await expect(
+    page.getByRole("heading", { name: "این مرحله هنوز باز نشده است." }),
+  ).toBeVisible();
+  await expectNoSevereAxe(page);
+  await page.getByRole("link", { name: "بازگشت به فهرست مرحله‌ها" }).click();
+
+  await activateByKeyboard(
+    page,
+    page.getByRole("link", { name: "شروع مرحله" }).first(),
+  );
+  await completeLevelLearningAnswers(page);
+  await expect(page.locator(".result-stars")).toContainText("★★★");
+  await page.getByRole("link", { name: "بازگشت به فهرست مرحله‌ها" }).click();
+  await expect(journeyNodes.nth(0)).toHaveClass(/journey-node-completed/u);
+  await expect(journeyNodes.nth(1)).toHaveClass(/journey-node-available/u);
+  await expect(
+    journeyNodes.nth(1).getByRole("link", { name: "شروع مرحله" }),
+  ).toBeVisible();
+  await expectNoSevereAxe(page);
+  await page.reload();
+  await expect(page.locator(".journey-node").nth(1)).toHaveClass(
+    /journey-node-available/u,
+  );
 });

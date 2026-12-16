@@ -483,6 +483,13 @@ a {
   .profile-actions > * {
     flex: 1;
   }
+  .journey-node {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .journey-node .button-primary {
+    width: 100%;
+  }
   .avatar-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
@@ -522,6 +529,59 @@ a {
 .level-card h3,
 .level-card p {
   margin: 0.2rem 0;
+}
+.journey-world-list,
+.journey-region-list,
+.journey-level-list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+}
+.journey-world-list,
+.journey-level-list {
+  padding: 0;
+  list-style: none;
+}
+.journey-world {
+  border: 1px solid #b8cbd6;
+  border-radius: 1.2rem;
+  padding: 1rem;
+  background: #f6fafc;
+}
+.journey-region-list {
+  margin-block-start: 1rem;
+  padding-inline-start: 1.5rem;
+}
+.journey-region h4 {
+  margin-block: 0.75rem;
+}
+.journey-level-list {
+  margin-block-start: 0.75rem;
+}
+.journey-node {
+  align-items: flex-start;
+}
+.journey-node-copy {
+  flex: 1;
+}
+.journey-node-locked {
+  border-style: dashed;
+  border-color: #526574;
+  background: #f0f3f5;
+}
+.journey-node-state {
+  color: #344a5a;
+  font-weight: 700;
+}
+.journey-lock-mark {
+  display: grid;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  color: #344a5a;
+  font-size: 1.25rem;
 }
 .fixture-banner {
   margin-block-end: 1.25rem;
