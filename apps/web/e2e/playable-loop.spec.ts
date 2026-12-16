@@ -52,7 +52,7 @@ test("fictional journey completes, awards progress, and persists after reload", 
   );
   await createAndEnterProfile(page);
   await expect(page.getByRole("link", { name: "شروع مرحله" })).toHaveCount(2);
-  await expect(page.locator(".wallet-grid dd").first()).toHaveText("۰");
+  await expect(page.locator(".wallet-grid dd").first()).toHaveText("0");
   await expectNoSevereAxe(page);
   await page.getByRole("link", { name: "شروع مرحله" }).first().click();
   await expect(page.getByText("نسخهٔ آزمایشی: محتوای ساختگی")).toBeVisible();
