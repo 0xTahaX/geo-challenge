@@ -239,6 +239,31 @@ export const messages = {
     questionPrompt: (number: number, total: number) =>
       `چالش ${number} از ${total}`,
   },
+  practice: {
+    title: "تمرین نقشهٔ خیالی",
+    introduction:
+      "در این تمرین، جایگاه سرزمین‌های کاملاً ساختگی را روی یک نقشهٔ داستانی پیدا کن.",
+    fixtureBanner: "نسخهٔ آزمایشی: نقشه و سرزمین‌ها ساختگی‌اند",
+    mapLabel: "نقشهٔ داستانی سرزمین‌های خیالی",
+    mapTile: (name: string) => `سرزمین ساختگی ${name}`,
+    questionProgress: (number: string, total: string) =>
+      `پرسش ${number} از ${total}`,
+    targetPrompt: (name: string) => `روی نقشه، «${name}» را پیدا کن.`,
+    correct: "آفرین! جایگاه را درست پیدا کردی.",
+    incorrect: "این بار جای دیگری را انتخاب کردی.",
+    correctLocation: (name: string) => `جایگاه درست: ${name}`,
+    continue: "پرسش بعدی",
+    resultTitle: "تمرین به پایان رسید",
+    score: (correct: string, total: string) =>
+      `پاسخ درست: ${correct} از ${total}`,
+    saved: "تمرین ذخیره شد و مرور جایگاه‌ها به‌روز شد.",
+    saveError: "ذخیرهٔ مرورها انجام نشد. دوباره تلاش کن.",
+    saveRetry: "تلاش دوباره برای ذخیره",
+    restart: "شروع تمرین تازه",
+    backHome: "بازگشت به خانه",
+    loading: "در حال آماده‌سازی نقشهٔ داستانی…",
+    noItems: "برای این تمرین دست‌کم دو جایگاه ساختگی لازم است.",
+  },
   screen: {
     phase: "مرحلهٔ یک · پایهٔ جغرافیا",
     brand: "Geo Challenge",

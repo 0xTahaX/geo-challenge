@@ -33,6 +33,18 @@ export type { LevelResult, SessionState } from "./session";
 export { sessionActionSchema } from "./session-actions";
 export type { SessionAction } from "./session-actions";
 export {
+  answerMapPractice,
+  continueMapPractice,
+  currentMapPracticeTarget,
+  mapPracticeSessionSchema,
+  startMapPractice,
+} from "./map-practice";
+export type {
+  MapPracticeAnswer,
+  MapPracticeItem,
+  MapPracticeSession,
+} from "./map-practice";
+export {
   answerModeSchema,
   choiceSchema,
   gameEntitySchema,
