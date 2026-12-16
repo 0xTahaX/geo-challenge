@@ -63,7 +63,7 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
   await expect(page.getByText("پلنگ کنجکاو")).toBeVisible();
   await expectNoSevereAxe(page);
   const backLink = page.getByRole("link", { name: "بازگشت به ورود" });
-  const selectProfile = page.getByRole("button", { name: "دانش‌آموزم" });
+  const selectProfile = page.getByRole("button", { name: "انتخاب" });
   await page.keyboard.press("Tab");
   await expect(backLink).toBeFocused();
   await page.keyboard.press("Tab");
@@ -155,7 +155,7 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
   await expect(page).toHaveURL(/\/login(?:\?.*)?$/u);
 
   await page.goto("/login/student");
-  await page.getByRole("button", { name: "دانش‌آموزم" }).click();
+  await page.getByRole("button", { name: "انتخاب" }).click();
   await page.getByLabel("پین چهاررقمی", { exact: true }).fill("1234");
   await page.getByRole("button", { name: "ادامه" }).click();
   await expect(page).toHaveURL(/\/home$/u, { timeout: 20_000 });
@@ -187,7 +187,7 @@ test("a profile without a PIN enters directly", async ({ page }) => {
   ).toBeVisible();
   await page.getByRole("link", { name: "رفتن به فهرست پروفایل‌ها" }).click();
   await expect(page.locator(".profile-name")).toHaveCount(1);
-  await page.getByRole("button", { name: "دانش‌آموزم" }).click();
+  await page.getByRole("button", { name: "انتخاب" }).click();
   await expect(page).toHaveURL(/\/home$/u, { timeout: 20_000 });
   await expectNoSevereAxe(page);
 });

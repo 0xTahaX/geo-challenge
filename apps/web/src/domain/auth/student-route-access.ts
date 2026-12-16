@@ -4,6 +4,10 @@ export function decideStudentRouteAccess(
   pathname: string,
   hasValidStudentSession: boolean,
 ): StudentRouteDecision {
-  const protectedPath = pathname === "/home" || pathname.startsWith("/home/");
+  const protectedPath =
+    pathname === "/home" ||
+    pathname.startsWith("/home/") ||
+    pathname === "/play" ||
+    pathname.startsWith("/play/");
   return protectedPath && !hasValidStudentSession ? "redirect-login" : "allow";
 }

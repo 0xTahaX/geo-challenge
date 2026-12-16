@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { messages } from "@/ui/messages";
 import { StoresProvider } from "./stores-provider";
+import { GameContentProvider } from "./game-content-provider";
 
 export const metadata: Metadata = {
   title: messages.metadata.title,
@@ -14,7 +15,9 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl">
       <body className="font-sans antialiased">
-        <StoresProvider>{children}</StoresProvider>
+        <GameContentProvider>
+          <StoresProvider>{children}</StoresProvider>
+        </GameContentProvider>
       </body>
     </html>
   );
