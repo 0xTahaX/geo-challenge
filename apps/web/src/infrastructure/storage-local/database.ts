@@ -1,4 +1,5 @@
-import Dexie, { type Table } from "dexie";
+import type Dexie from "dexie";
+import type { Table } from "dexie";
 import {
   EMPTY_PIN_ATTEMPTS,
   PROFILE_SCHEMA_VERSION,
@@ -13,17 +14,34 @@ export const STORAGE_TABLE_SCHEMA = {
   achievements: "id, profileId, achievementId, &[profileId+achievementId]",
 } as const;
 
-export class LocalStorageDatabase extends Dexie {
-  profiles!: Table<unknown, string>;
-  itemStates!: Table<unknown, string>;
-  levelResults!: Table<unknown, string>;
-  wallets!: Table<unknown, string>;
-  achievements!: Table<unknown, string>;
+export interface LocalStorageDatabase extends Dexie {
+  profiles: Table<unknown, string>;
+  itemStates: Table<unknown, string>;
+  levelResults: Table<unknown, string>;
+  wallets: Table<unknown, string>;
+  achievements: Table<unknown, string>;
+}
 
-  constructor(name: string) {
-    super(name);
-    registerProfileVersion2Migration(this);
+/** Load Dexie only when a caller explicitly requests a database instance. */
+export async function createLocalStorageDatabase(
+  name: string,
+): Promise<LocalStorageDatabase> {
+  const { default: DexieConstructor } = await import("dexie");
+  class ConfiguredLocalStorageDatabase extends DexieConstructor {
+    profiles!: Table<unknown, string>;
+    itemStates!: Table<unknown, string>;
+    levelResults!: Table<unknown, string>;
+    wallets!: Table<unknown, string>;
+    achievements!: Table<unknown, string>;
+
+    constructor(databaseName: string) {
+      super(databaseName);
+      registerProfileVersion2Migration(this);
+    }
   }
+  return new ConfiguredLocalStorageDatabase(
+    name,
+  ) as ConfiguredLocalStorageDatabase & LocalStorageDatabase;
 }
 
 /** Adds the v2 profile lockout state while leaving all progress tables unchanged. */

@@ -1,0 +1,20 @@
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+
+SELECT ?alpha2 ?neighborAlpha2 WHERE {
+  # INJECT_LEGACY_ALPHA2_SCOPE
+  ?country p:P297 ?alpha2Statement ; p:P47 ?neighborStatement .
+  ?neighborStatement ps:P47 ?neighbor .
+  FILTER NOT EXISTS { ?neighborStatement pq:P582 ?borderEndTime . }
+  ?alpha2Statement ps:P297 ?alpha2 .
+  FILTER(?alpha2 = ?scopeAlpha2)
+  FILTER NOT EXISTS { ?alpha2Statement pq:P582 ?alpha2EndTime . }
+  FILTER NOT EXISTS { ?country wdt:P576 ?dissolvedAt . }
+  ?neighbor p:P297 ?neighborAlpha2Statement .
+  ?neighborAlpha2Statement ps:P297 ?neighborAlpha2 .
+  FILTER NOT EXISTS { ?neighborAlpha2Statement pq:P582 ?neighborAlpha2EndTime . }
+  FILTER NOT EXISTS { ?neighbor wdt:P576 ?neighborDissolvedAt . }
+}
+ORDER BY ?alpha2 ?neighborAlpha2

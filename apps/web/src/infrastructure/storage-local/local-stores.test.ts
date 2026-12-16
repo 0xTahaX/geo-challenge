@@ -8,7 +8,7 @@ import {
   type ContractOptions,
 } from "../storage-contracts/store-contracts";
 import { createLocalStores } from "./local-stores";
-import { LocalStorageDatabase, STORAGE_TABLE_SCHEMA } from "./database";
+import { createLocalStorageDatabase, STORAGE_TABLE_SCHEMA } from "./database";
 import type { StorageTable } from "@/infrastructure/storage-shared/adapter-utils";
 
 let databaseNumber = 0;
@@ -23,7 +23,7 @@ const localFactory = async (options: ContractOptions = {}) => {
       await Dexie.delete(databaseName);
     },
     injectCorruptRecord: async (table: StorageTable, value: unknown) => {
-      const injector = new LocalStorageDatabase(databaseName);
+      const injector = await createLocalStorageDatabase(databaseName);
       await injector.open();
       await injector.table(table).put(value);
       injector.close();
@@ -64,7 +64,7 @@ describe("Dexie storage factory and schema", () => {
     });
     initial.close();
 
-    const migrated = new LocalStorageDatabase(name);
+    const migrated = await createLocalStorageDatabase(name);
     await migrated.open();
     expect(migrated.verno).toBe(2);
     expect(
@@ -77,7 +77,7 @@ describe("Dexie storage factory and schema", () => {
     await Dexie.delete(name);
   });
 
-  it("does not instantiate a database until the client-side factory is called", () => {
-    expect(LocalStorageDatabase).toBeDefined();
+  it("exposes a lazy database constructor without instantiating IndexedDB at import time", () => {
+    expect(createLocalStorageDatabase).toBeDefined();
   });
 });

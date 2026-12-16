@@ -17,6 +17,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "data:import:legacy": "tsx scripts/import-legacy-geography.ts",
+    "sources:fetch": "tsx scripts/fetch-sources.ts",
+    "sources:inbox": "tsx scripts/import-source-inbox.ts",
     "test:e2e": "playwright test"
   },
   "dependencies": {
