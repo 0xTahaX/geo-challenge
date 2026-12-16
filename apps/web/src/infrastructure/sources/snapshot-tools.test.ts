@@ -195,6 +195,22 @@ SELECT ?id WHERE {
     expect(sleeps).toEqual([500, 1000]);
   });
 
+  it("reports a URL and explicit missing HTTP status after network failures", async () => {
+    let calls = 0;
+    const fetchImpl: FetchLike = async () => {
+      calls += 1;
+      throw new Error("ECONNRESET synthetic fixture");
+    };
+    await expect(
+      fetchWithRetry("https://example.invalid/network-failure", fetchImpl, {
+        sleep: async () => undefined,
+      }),
+    ).rejects.toThrow(
+      "https://example.invalid/network-failure after 3 attempts: no HTTP status (network error): ECONNRESET synthetic fixture",
+    );
+    expect(calls).toBe(3);
+  });
+
   it("validates inbox metadata before moving and hashes manually supplied synthetic files", async () => {
     const root = await temporaryDirectory();
     const inbox = path.join(root, "inbox");
