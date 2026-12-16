@@ -520,6 +520,7 @@ test("fictional map practice answers, saves locate review, and survives reload",
       throw new Error(`Cannot read fictional map prompt: ${prompt}`);
     const target = page.getByRole("button", {
       name: `سرزمین ساختگی ${targetName}`,
+      exact: true,
     });
     if (question === 0) {
       await target.focus();
