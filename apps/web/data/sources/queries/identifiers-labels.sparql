@@ -1,0 +1,20 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?item ?alpha2 ?alpha3 ?numeric ?labelFa ?labelEn WHERE {
+  # INJECT_LEGACY_ALPHA2_SCOPE
+  ?item p:P297 ?alpha2Statement .
+  ?alpha2Statement ps:P297 ?alpha2 .
+  FILTER(?alpha2 = ?scopeAlpha2)
+  FILTER NOT EXISTS { ?alpha2Statement pq:P582 ?alpha2EndTime . }
+  FILTER NOT EXISTS { ?item wdt:P576 ?dissolvedAt . }
+  OPTIONAL { ?item wdt:P298 ?alpha3 . }
+  OPTIONAL { ?item wdt:P299 ?numeric . }
+  OPTIONAL { ?item rdfs:label ?labelFa . FILTER(LANG(?labelFa) = "fa") }
+  OPTIONAL { ?item rdfs:label ?labelEn . FILTER(LANG(?labelEn) = "en") }
+}
+ORDER BY ?alpha2

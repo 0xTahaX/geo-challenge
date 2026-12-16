@@ -1,0 +1,66 @@
+name: Fetch sources
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - name: Require main branch dispatch
+        working-directory: .
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "Dispatch this workflow from main; refusing ref $GITHUB_REF."
+            exit 1
+          fi
+      - uses: actions/checkout@v7
+        with:
+          token: ${{ github.token }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - name: Fetch official source snapshots
+        run: npm run sources:fetch
+      - name: Commit and push snapshot-only branch
+        working-directory: .
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          branch="data-snapshots/$(date -u +%F)-${RUN_ID}"
+          git switch --create "$branch"
+          git add apps/web/data/sources/
+          if git diff --cached --quiet; then
+            echo "No source snapshot changes were produced; refusing to push an empty branch."
+            exit 1
+          fi
+          if git diff --cached --name-only | grep -qv '^apps/web/data/sources/'; then
+            echo "Refusing to commit files outside apps/web/data/sources/."
+            exit 1
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "data: refresh source snapshots"
+          git push origin "$branch"
+          echo "Snapshot branch: \`$branch\`" >> "$GITHUB_STEP_SUMMARY"
+          echo
+          echo '### Manifest summary' >> "$GITHUB_STEP_SUMMARY"
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const manifest = JSON.parse(readFileSync("apps/web/data/sources/manifest.json", "utf8"));
+            const totalBytes = manifest.files.reduce((sum, row) => sum + row.byteSize, 0);
+            console.log(`Files: ${manifest.files.length}`);
+            console.log(`Total bytes: ${totalBytes}`);
+            console.log("| File | Source | HTTP | License | Bytes | SHA-256 |");
+            console.log("| --- | --- | ---: | --- | ---: | --- |");
+            for (const row of manifest.files) console.log(`| ${row.file} | ${row.sourceName} | ${row.httpStatus ?? "unknown"} | ${row.license} | ${row.byteSize} | \`${row.sha256}\` |`);
+          ' >> "$GITHUB_STEP_SUMMARY"

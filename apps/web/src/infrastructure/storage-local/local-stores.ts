@@ -1,4 +1,3 @@
-import Dexie from "dexie";
 import { z } from "zod";
 import {
   itemKeyId,
@@ -49,7 +48,10 @@ import {
   createMemoryStores,
   type MemoryStoreOptions,
 } from "@/infrastructure/storage-memory/memory-stores";
-import { LocalStorageDatabase } from "./database";
+import {
+  createLocalStorageDatabase,
+  type LocalStorageDatabase,
+} from "./database";
 
 export interface LocalStores extends MemoryStoreOptions {
   databaseName?: string;
@@ -512,7 +514,7 @@ export async function createLocalStores(
     return memoryFallback(options);
   }
   const name = options.databaseName ?? "geo-challenge-v1";
-  const db = new LocalStorageDatabase(name);
+  const db = await createLocalStorageDatabase(name);
   try {
     await db.open();
     const adapters = new DexieAdapters(db, options);
@@ -526,7 +528,8 @@ export async function createLocalStores(
   } catch {
     db.close();
     try {
-      await Dexie.delete(name);
+      const { default: DexieConstructor } = await import("dexie");
+      await DexieConstructor.delete(name);
     } catch {
       // A blocked/private IndexedDB implementation may not permit cleanup.
     }

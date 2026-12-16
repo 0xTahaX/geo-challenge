@@ -1,0 +1,17 @@
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?alpha2 ?capital ?capitalFa ?capitalEn WHERE {
+  # INJECT_LEGACY_ALPHA2_SCOPE
+  ?country p:P297 ?alpha2Statement ; wdt:P36 ?capital .
+  ?alpha2Statement ps:P297 ?alpha2 .
+  FILTER(?alpha2 = ?scopeAlpha2)
+  FILTER NOT EXISTS { ?alpha2Statement pq:P582 ?alpha2EndTime . }
+  FILTER NOT EXISTS { ?country wdt:P576 ?dissolvedAt . }
+  OPTIONAL { ?capital rdfs:label ?capitalFa . FILTER(LANG(?capitalFa) = "fa") }
+  OPTIONAL { ?capital rdfs:label ?capitalEn . FILTER(LANG(?capitalEn) = "en") }
+}
+ORDER BY ?alpha2 ?capital
