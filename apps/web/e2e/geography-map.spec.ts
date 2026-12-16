@@ -3,21 +3,53 @@ import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 
 const MAP_ASSET = "**/maps/countries-110m.json";
+const browserDiagnostics = new WeakMap<Page, string[]>();
+
+test.beforeEach(({ page }) => {
+  const diagnostics: string[] = [];
+  browserDiagnostics.set(page, diagnostics);
+  page.on("pageerror", (error) =>
+    diagnostics.push(`pageerror: ${error.stack}`),
+  );
+  page.on("console", (message) => {
+    if (message.type() === "error")
+      diagnostics.push(`console: ${message.text()}`);
+  });
+  page.on("requestfailed", (request) => {
+    diagnostics.push(
+      `requestfailed: ${request.url()} ${request.failure()?.errorText ?? ""}`,
+    );
+  });
+});
 
 async function expectMapReady(page: Page) {
   const iranFeature = page.locator('path[data-country-id="IR"]');
   const iranButton = page.getByRole("button", { name: "ایران" });
   const alert = page.getByRole("alert");
-  await expect
-    .poll(
-      async () => {
-        if ((await iranFeature.count()) > 0) return "ready";
-        const error = await alert.getAttribute("data-map-error");
-        return error ? `load-error: ${error}` : "loading";
-      },
-      { timeout: 15_000 },
-    )
-    .toBe("ready");
+  let lastState = "loading";
+  try {
+    await expect
+      .poll(
+        async () => {
+          if ((await iranFeature.count()) > 0) return (lastState = "ready");
+          const error = await alert.getAttribute("data-map-error");
+          lastState = error ? `load-error: ${error}` : "loading";
+          return lastState;
+        },
+        { timeout: 15_000 },
+      )
+      .toBe("ready");
+  } catch (cause) {
+    const body = await page
+      .locator("body")
+      .innerText()
+      .catch(() => "<unavailable>");
+    const diagnostics = browserDiagnostics.get(page)?.join("\\n") || "none";
+    throw new Error(
+      `Map not ready (${lastState}); page text: ${body}; browser diagnostics: ${diagnostics}`,
+      { cause },
+    );
+  }
   await expect(iranFeature).toBeVisible();
   await expect(iranButton).toBeVisible();
 }
