@@ -112,6 +112,7 @@ export function StudentProfilesPage() {
     }
     if (result.status === "locked") {
       setSelected(result.profile);
+      setClockNow(Date.now());
       setPinError(messages.auth.pinLocked);
       return;
     }
