@@ -1,6 +1,6 @@
 # AGENTS.md — Geo Challenge
 
-> **Version 1.1 | 2026-12-16**
+> **Version 1.2 | 2026-12-16**
 > **خلاصهٔ فارسی برای مالک:** قواعد کار ایجنت کدنویسی. به انگلیسی نوشته شده چون ایجنت‌ها با دستور انگلیسی دقیق‌تر عمل می‌کنند؛ متن‌های رابط بازی فارسی‌اند. نسبت به نسخهٔ ۱٫۰: مدیر بسته `npm` و ساختار `apps/web` پذیرفته شد، قاعدهٔ شاخه و PR اضافه شد، و تصمیم‌های مرز و نام (`docs/content-policy.md`) وارد شد. «برای کار روی چه چیزی»: پلن. «چگونه کار کنیم»: همین فایل.
 
 ---
@@ -100,6 +100,7 @@ Content/map/importer scripts: list the real names in your first report that touc
 - Open a PR against `main` with: purpose, what changed, how verified, what could not be verified, and links to relevant docs.
 - **Never merge a PR yourself.** The owner merges after review.
 - Do not claim CI passed unless you saw it pass. Report the actual status.
+- At the end of each task, update docs/PROGRESS.md in the same PR (status, checklist, last report, events, decisions the owner gave). Use `[x]` only for work already merged into main with green CI; otherwise `[~]` and the PR number. Never change decisions or answers to open questions on your own.
 
 ## 9. Coding conventions
 
@@ -170,5 +171,6 @@ The plan is a living document. You may propose changes, but proposals go through
 ---
 
 ### Change log
+- **1.2 (2026-12-16):** Added the requirement to update `docs/PROGRESS.md` in each task PR and clarified checklist completion status.
 - **1.1 (2026-12-16):** `npm` + `apps/web` adopted; repo layout section added; git/PR workflow added (platform-assigned branch, no self-merge); content-policy decisions (disputed regions not displayed; «خلیج فارس» kept) integrated; commands made repo-driven.
 - **1.0 (2026-12-15):** initial version.
