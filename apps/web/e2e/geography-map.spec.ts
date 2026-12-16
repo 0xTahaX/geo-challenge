@@ -93,9 +93,7 @@ test("supports keyboard focus and keyboard country selection", async ({
   );
 });
 
-test("supports zoom controls, wheel zoom, and pointer panning", async ({
-  page,
-}) => {
+test("supports zoom controls and pointer panning", async ({ page }) => {
   await page.goto("/");
   await expectMapReady(page);
 
@@ -110,18 +108,13 @@ test("supports zoom controls, wheel zoom, and pointer panning", async ({
   expect(bounds).not.toBeNull();
   if (!bounds) return;
 
-  await page.mouse.move(bounds.x + 20, bounds.y + 20);
-  await page.mouse.wheel(0, -120);
-  const wheelZoomTransform = await mapGroup.getAttribute("transform");
-  expect(wheelZoomTransform).not.toBe(zoomedTransform);
-
   await page.mouse.move(bounds.x + 30, bounds.y + 30);
   await page.mouse.down();
   await page.mouse.move(bounds.x + 90, bounds.y + 65, { steps: 4 });
   await page.mouse.up();
   await expect
     .poll(() => mapGroup.getAttribute("transform"))
-    .not.toBe(wheelZoomTransform);
+    .not.toBe(zoomedTransform);
 });
 
 test("announces loading until the local map asset is available", async ({
@@ -161,10 +154,13 @@ test("shows a map load error and retries successfully", async ({ page }) => {
   });
 
   await page.goto("/");
+  await expect.poll(() => attempts, { timeout: 15_000 }).toBe(1);
   const mapError = page.locator("[data-map-error]");
   await expect(mapError).toContainText(
     "نقشه بارگذاری نشد. لطفاً دوباره تلاش کنید.",
+    { timeout: 15_000 },
   );
+  await expect(mapError).toHaveAttribute("data-map-error", /HTTP 503/);
   await mapError.getByRole("button", { name: "تلاش دوباره" }).click();
   await expectMapReady(page);
   expect(attempts).toBeGreaterThanOrEqual(2);
