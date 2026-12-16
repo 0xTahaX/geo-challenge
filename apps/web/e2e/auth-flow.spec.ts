@@ -82,7 +82,9 @@ test("student profile, PIN lockout, session, home, logout, deletion and teacher 
     await page.keyboard.type("0000");
     await page.keyboard.press("Enter");
     if (attempt < 5) {
-      await expect(page.getByRole("alert")).toContainText("پین درست نیست");
+      await expect(
+        page.getByText("پین درست نیست. دوباره تلاش کن."),
+      ).toBeVisible();
     }
   }
   await expect(page.getByText(/زمان باقی‌مانده/u)).toBeVisible();
